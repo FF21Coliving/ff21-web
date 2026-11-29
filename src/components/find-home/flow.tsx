@@ -57,6 +57,8 @@ type Answers = {
   visitType: VisitType;
   source?: Source;
   referralCode?: string;
+  // Typed on the first page, sent with every save so Zoho keeps it.
+  couponCode?: string;
 };
 
 // Picklist values Zoho expects, in words people use.
@@ -511,6 +513,7 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
     visitType: a.visitType,
     source: a.source,
     referralCode: a.referralCode,
+    couponCode: a.couponCode,
   });
 
   // Saved in the background on every move forward; never blocks the visitor.
@@ -559,10 +562,12 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
+        // The answers so far first, so what was just typed here (the coupon
+        // code too) wins over them.
+        ...fields(answers),
         ...c,
         id: idFor(),
         step: "you",
-        ...fields(answers),
         attribution: readAttribution(),
         page: window.location.pathname + window.location.search,
         elapsedMs: since(startedAt.current),
@@ -589,6 +594,7 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
       track("form_start", { form: "find-my-home" });
     }
     setContact(c);
+    update({ couponCode: c.couponCode?.trim() || undefined });
     goTo(resumeStep);
   }
 
@@ -1071,6 +1077,7 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
                         onCheck={setFieldError}
                       />
                       <TextField name="email" label="Email" type="email" maxLength={120} inputMode="email" autoComplete="email" placeholder="name@example.com" defaultValue={contact?.email} error={errors.email} onCheck={setFieldError} />
+                      <TextField name="couponCode" label="Coupon code" optional maxLength={30} autoComplete="off" autoCapitalize="characters" spellCheck={false} defaultValue={contact?.couponCode} />
                       {/* Hidden from people; bots fill it in. */}
                       <div aria-hidden className="absolute left-[-9999px] h-px w-px overflow-hidden">
                         <label htmlFor="website">Website</label>

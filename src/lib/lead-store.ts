@@ -18,6 +18,7 @@ export type LeadRow = {
   email?: string;
   source?: string;
   referral_code?: string;
+  coupon_code?: string;
   places?: string[];
   move_in?: string;
   stay?: string;

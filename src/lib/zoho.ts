@@ -50,6 +50,7 @@ const zohoInputFor = (lead: Lead, source: string | undefined): ZohoLeadInput => 
   cameFrom: cameFromOf(lead.attribution),
   heardVia: lead.source && lead.source !== source ? lead.source : undefined,
   referralCode: lead.referralCode,
+  couponCode: lead.couponCode,
   property: lead.property,
   gender: lead.gender,
   stay: lead.stay,

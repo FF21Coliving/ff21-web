@@ -46,6 +46,7 @@ export async function POST(request: Request) {
       email: lead.email || undefined,
       source: lead.source,
       referral_code: lead.referralCode,
+      coupon_code: lead.couponCode,
       places: lead.places,
       move_in: lead.moveIn,
       stay: lead.stay,
