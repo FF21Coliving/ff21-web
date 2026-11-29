@@ -29,6 +29,18 @@ test("pages fit a phone screen @smoke", async ({ page }, info) => {
   }
 });
 
+// The opener used to be a collage that opened as you scrolled; visitors left
+// before seeing what FF21 is. Now they land on the headline and the way to
+// book (29 Nov 2026).
+test("the homepage opens straight on the headline and Book now @smoke", async ({ page }) => {
+  await page.goto("/");
+  const hero = page.getByRole("region", { name: "Welcome to FF21" });
+  await expect(hero.getByText("Your home in Bangalore.")).toBeInViewport();
+  await expect(hero.getByRole("link", { name: "Book now" })).toBeInViewport();
+  await expect(page.locator("h1")).toHaveText("Coliving & PGs in Bangalore");
+  await expect(page.getByRole("button", { name: "Scroll down" })).toHaveCount(0);
+});
+
 test("homepage states the facts @smoke", async ({ page }) => {
   await page.goto("/");
   // textContent, not innerText: sections below the first screen aren't

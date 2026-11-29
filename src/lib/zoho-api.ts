@@ -66,6 +66,8 @@ export type ZohoLeadInput = {
   email?: string;
   source?: string;
   referralCode?: string;
+  // Zoho has no coupon field, so the code leads the Description (29 Nov 2026).
+  couponCode?: string;
   property?: string; // site slug
   gender?: string;
   stay?: string;
@@ -119,7 +121,7 @@ export function toZoho(i: ZohoLeadInput): Record<string, string> {
     Visit_Type: i.visitDay ? i.visitType : undefined,
     Lead_Qualification: i.qualification,
     Description:
-      [i.scoreNote, i.summary, i.cameFrom && `Came from: ${i.cameFrom}`, i.heardVia && `Told us they heard via: ${i.heardVia}`].filter(Boolean).join(" | ") || undefined,
+      [i.couponCode && `Coupon code: ${i.couponCode}`, i.scoreNote, i.summary, i.cameFrom && `Came from: ${i.cameFrom}`, i.heardVia && `Told us they heard via: ${i.heardVia}`].filter(Boolean).join(" | ") || undefined,
     Campaign_Source1: i.utm?.source,
     Campaign_Medium: i.utm?.medium,
     Campaign_Name: i.utm?.campaign,

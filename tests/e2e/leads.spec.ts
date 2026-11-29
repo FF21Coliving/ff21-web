@@ -215,3 +215,43 @@ test("a bot's quiet yes is not counted as a lead", async ({ page }) => {
   const counted = await page.evaluate(() => ((window as unknown as { dataLayer?: { event?: string }[] }).dataLayer ?? []).filter((e) => e.event === "contact_lead").length);
   expect(counted).toBe(0);
 });
+
+// A coupon code on the first page (29 Nov 2026) goes with the contact step
+// and every later save, so the lead's Zoho notes keep it on each update.
+test("a coupon code typed on the first page goes with every save", async ({ page }) => {
+  const saves: Record<string, unknown>[] = [];
+  await page.route("**/api/lead/progress", async (route) => {
+    saves.push(JSON.parse(route.request().postData() ?? "{}"));
+    await route.fulfill({ json: { ok: true, lead: true } });
+  });
+  await page.goto("/find-my-home");
+  await page.getByLabel("First name").fill("Test");
+  await page.locator('input[name="phone"]').fill("9876543210");
+  await page.getByLabel("Email").fill("test@example.com");
+  await page.getByLabel("Coupon code (optional)").fill("ff21 save");
+  await page.getByRole("button", { name: "Save & continue" }).click();
+  // Opening the form is saved too ("open"); the answers come after it.
+  const answers = () => saves.filter((s) => s.step !== "open");
+  await expect.poll(() => answers().length).toBeGreaterThan(0);
+  expect(answers()[0]).toMatchObject({ step: "you", couponCode: "ff21 save" });
+  // The next question, answered or skipped, carries the code too.
+  const skip = page.getByRole("button", { name: "Skip for now" });
+  if (await skip.isVisible()) await skip.click();
+  else await page.locator('[id^="find-home-next-"]').click();
+  await expect.poll(() => answers().length).toBeGreaterThan(1);
+  expect(answers()[1]).toMatchObject({ couponCode: "ff21 save" });
+});
+
+test("the coupon code is saved in capitals without spaces, and is optional", async ({ request }) => {
+  const { couponOf, validateContact } = await import("../../src/lib/lead");
+  expect(couponOf(" ff21 save ")).toBe("FF21SAVE");
+  expect(couponOf("")).toBeUndefined();
+  const contact = { firstName: "Test", phone: "9876543210", email: "test@example.com" };
+  const withCode = validateContact({ ...contact, couponCode: "welcome 10" });
+  expect(withCode.ok && withCode.contact.couponCode).toBe("WELCOME10");
+  const without = validateContact(contact);
+  expect(without.ok && without.contact.couponCode).toBeUndefined();
+  // The final form accepts it too.
+  const res = await request.post("/api/lead", { data: { ...lead, couponCode: "WELCOME10" } });
+  expect(res.status()).toBe(200);
+});

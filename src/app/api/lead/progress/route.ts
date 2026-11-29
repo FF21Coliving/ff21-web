@@ -1,4 +1,4 @@
-import { cameFromOf, cleanAttribution, genders, isLeadId, leadSourceFor, sources, stays, summarize, utmOf, validateContact, visitOf, type Attribution, type Stay, type VisitType, type VisitWindow } from "@/lib/lead";
+import { cameFromOf, cleanAttribution, couponOf, genders, isLeadId, leadSourceFor, sources, stays, summarize, utmOf, validateContact, visitOf, type Attribution, type Stay, type VisitType, type VisitWindow } from "@/lib/lead";
 import { ownerForLead } from "@/lib/lead-owner";
 import { saveLead, saveOpen, type LeadRow } from "@/lib/lead-store";
 import { scoreFields, scoreLead } from "@/lib/lead-score";
@@ -66,6 +66,7 @@ export async function POST(request: Request) {
     property: property && properties.some((p) => p.slug === property) ? property : undefined,
     source: source && (sources as readonly string[]).includes(source) ? source : undefined,
     referral_code: str(b.referralCode, 40),
+    coupon_code: couponOf(b.couponCode),
     visit_day: visit.visitDay,
     visit_window: visit.visitWindow,
     visit_type: visit.visitDay ? visit.visitType : undefined,
@@ -100,6 +101,7 @@ export async function POST(request: Request) {
       stay: row.stay,
       room: row.room,
       referralCode: row.referral_code,
+      couponCode: row.coupon_code,
       cameFrom,
       visitDay: row.visit_day,
       visitType: row.visit_type,

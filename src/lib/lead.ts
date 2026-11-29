@@ -80,6 +80,8 @@ export type Lead = {
   visitType?: VisitType;
   source: Source;
   referralCode?: string;
+  // A coupon code typed on the first page of Find my home (29 Nov 2026).
+  couponCode?: string;
   page?: string;
   attribution: Attribution;
 };
@@ -137,7 +139,10 @@ function cleanTouch(v: unknown): Touch | undefined {
 // phone is required, so only an email can be unverified now).
 export type Unverified = { phone?: string; email?: string };
 
-export type Contact = Pick<Lead, "firstName" | "lastName" | "phone" | "email" | "referralCode" | "unverified"> & { source?: Source };
+export type Contact = Pick<Lead, "firstName" | "lastName" | "phone" | "email" | "referralCode" | "couponCode" | "unverified"> & { source?: Source };
+
+// A coupon code as typed, in capitals and without spaces ("ff21 save" → "FF21SAVE").
+export const couponOf = (v: unknown) => (typeof v === "string" ? v.replace(/\s+/g, "").toUpperCase().slice(0, 30) : "") || undefined;
 
 export const isLeadId = (v: unknown): v is string => typeof v === "string" && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(v);
 
@@ -177,6 +182,7 @@ export function validateContact(body: unknown): { ok: true; contact: Contact } |
       ...(Object.keys(unverified).length ? { unverified } : {}),
       source: source || undefined,
       referralCode: str(b.referralCode, 40) || undefined,
+      couponCode: couponOf(b.couponCode),
     },
   };
 }
@@ -198,7 +204,7 @@ export function validateLead(body: unknown): { ok: true; lead: Lead } | { ok: fa
   if (checked.ok && !checked.contact.source) errors.source = "Please tell us how you heard about us.";
 
   if (!checked.ok || Object.keys(errors).length) return { ok: false, errors };
-  const { firstName, lastName, phone, email, referralCode, unverified } = checked.contact;
+  const { firstName, lastName, phone, email, referralCode, couponCode, unverified } = checked.contact;
   const source = checked.contact.source!;
 
   const attribution = (b.attribution ?? {}) as Record<string, unknown>;
@@ -222,6 +228,7 @@ export function validateLead(body: unknown): { ok: true; lead: Lead } | { ok: fa
       ...visit,
       source,
       referralCode,
+      couponCode,
       page: str(b.page, 300) || undefined,
       attribution: { first: cleanTouch(attribution.first), last: cleanTouch(attribution.last) },
     },

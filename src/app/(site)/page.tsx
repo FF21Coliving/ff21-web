@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { HomesExplorer } from "@/components/homes-explorer";
-import { ScrollExpandHero } from "@/components/scroll-expand-hero";
+import { HomeHero } from "@/components/home-hero";
 import { StoryVideos } from "@/components/story-videos";
 import { ValueProps } from "@/components/value-props";
 import {
@@ -71,13 +71,7 @@ export default function Home() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
 
-      <ScrollExpandHero
-        frames={frames}
-        left={{ inner: [{ photo: photos.partyFriends, grow: 1.25 }, { photo: photos.loungeBright }], outer: { photo: photos.diwali } }}
-        right={{ inner: [{ photo: photos.poolGame }, { photo: photos.diningHall, grow: 1.25 }], outer: { photo: photos.holi } }}
-        founded={site.founded}
-        rent={rent}
-      />
+      <HomeHero frames={frames} founded={site.founded} rent={rent} />
 
       {/* Below the opening, each block renders as it scrolls near (cv-children). */}
       <div className="cv-children">
