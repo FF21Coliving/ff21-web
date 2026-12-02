@@ -1,5 +1,6 @@
 import type { Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
+import { metaCalls } from "../../src/lib/meta-events";
 
 // The lead form is the site's job. These run only on our own build (never
 // against the live site): there LEADS_MODE is unset, so leads are checked
@@ -199,6 +200,41 @@ test("every step's button has its own text and id", async ({ page }) => {
   await expect(page.locator("#find-home-book")).toHaveText("Book now");
   expect(new Set(seen).size).toBe(seen.length);
   expect(seen.every((t) => t.startsWith("Next: "))).toBe(true);
+});
+
+// Meta's "Save & continue" event used to be a button-click rule in Meta's
+// Events Manager, so a press with errors on the page counted too (2 Dec 2026).
+// It now goes with contact_lead: only once the server says the details are
+// saved, with the lead's id so Meta drops a repeat.
+test("Meta gets FindHome_SaveContinue only with a saved lead, under its id", () => {
+  expect(metaCalls("contact_lead", { form: "find-my-home", lead_id: "abc" })).toEqual([["trackCustom", "FindHome_SaveContinue", { form: "find-my-home" }, { eventID: "abc" }]]);
+  expect(metaCalls("generate_lead", { form: "find-my-home" })).toEqual([["track", "Lead", { form: "find-my-home" }]]);
+  for (const event of ["form_start", "find_home_step", "video_play"] as const) expect(metaCalls(event)).toEqual([]);
+});
+
+test("Save & continue with errors on the page counts nothing", async ({ page }) => {
+  let calls = 0;
+  await page.route("**/api/lead/progress", (route) => {
+    // The form's "opened" ping isn't a save.
+    if (JSON.parse(route.request().postData() ?? "{}").step === "open") return route.fulfill({ json: { ok: true } });
+    calls++;
+    return route.fulfill({ status: 422, json: { ok: false, errors: { phone: "Enter a 10-digit mobile number." } } });
+  });
+  await page.goto("/find-my-home");
+  const counted = () => page.evaluate(() => ((window as unknown as { dataLayer?: { event?: string }[] }).dataLayer ?? []).filter((e) => e.event === "contact_lead").length);
+  // Nothing typed: the page shows the errors and nothing is sent.
+  await page.getByRole("button", { name: "Save & continue" }).click();
+  await expect(page.locator("#phone-error")).toBeVisible();
+  expect(calls).toBe(0);
+  // Passes the page's checks, but the server refuses it.
+  await page.getByLabel("First name").fill("Test");
+  await page.locator('input[name="phone"]').fill("9876543210");
+  await page.getByLabel("Email").fill("test@example.com");
+  const replied = page.waitForResponse("**/api/lead/progress");
+  await page.getByRole("button", { name: "Save & continue" }).click();
+  await replied;
+  await page.waitForTimeout(300);
+  expect(await counted()).toBe(0);
 });
 
 test("a bot's quiet yes is not counted as a lead", async ({ page }) => {

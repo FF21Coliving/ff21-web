@@ -1,5 +1,6 @@
 "use client";
 
+import { metaCalls } from "./meta-events";
 import { logEvent } from "./site-log";
 
 type Params = Record<string, string | number | undefined>;
@@ -17,13 +18,6 @@ declare global {
 const mode = process.env.NEXT_PUBLIC_TAG_MODE ?? "off";
 const adsId = process.env.NEXT_PUBLIC_GADS_ID;
 const adsLeadLabel = process.env.NEXT_PUBLIC_GADS_LEAD_LABEL;
-
-const metaEvents: Partial<Record<TrackEvent, string>> = {
-  generate_lead: "Lead",
-  whatsapp_click: "Contact",
-  call_click: "Contact",
-  view_property: "ViewContent",
-};
 
 // Every event goes to the dataLayer and FF21's own log. In "gtm" mode the GTM container decides
 // where it goes; in "direct" mode we also call GA4, Google Ads and Meta here.
@@ -43,6 +37,6 @@ export function track(event: TrackEvent, params: Params = {}) {
   if (event === "contact_lead" && adsId && adsLeadLabel) {
     window.gtag?.("event", "conversion", { send_to: `${adsId}/${adsLeadLabel}`, transaction_id: params.lead_id });
   }
-  const metaEvent = metaEvents[event];
-  if (metaEvent) window.fbq?.("track", metaEvent, params);
+  // Meta gets the same lead at the same moment (lib/meta-events.ts).
+  for (const call of metaCalls(event, params)) window.fbq?.(...call);
 }
