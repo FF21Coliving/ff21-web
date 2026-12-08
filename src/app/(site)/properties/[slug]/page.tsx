@@ -27,20 +27,15 @@ export function generateStaticParams() {
   return properties.map((p) => ({ slug: p.slug }));
 }
 
-// The home's area, and the wider area people search for when it differs:
-// "Whiterose Layout, Whitefield", "Kundanahalli, Marathahalli".
-function placeName(p: Property) {
-  const zone = zones.find((z) => z.id === p.zone)?.label;
-  return zone && zone !== p.area && !p.area.includes(zone) ? `${p.area}, ${zone}` : p.area;
-}
-
 export async function generateMetadata({ params }: PageProps<"/properties/[slug]">): Promise<Metadata> {
   const { slug } = await params;
   const p = getProperty(slug);
   if (!p) return {};
   return {
-    title: `FF21 ${p.code}: coliving in ${placeName(p)}`,
-    description: `${p.tagline}. Furnished rooms with meals, WiFi and housekeeping from ${rentAt(p)} a month. Visit any day, 9am to 8pm.`,
+    // Wording from House of ALT's SEO plan (Dec 2026); the rent and places
+    // come from the home's own data.
+    title: { absolute: `FF21 ${p.code}: Coliving PG in ${p.area}, Bangalore | ${rentAt(p)}` },
+    description: `FF21 ${p.code} coliving in ${p.area}, ${p.tagline[0].toLowerCase()}${p.tagline.slice(1)}. Meals, WiFi and housekeeping from ${rentAt(p)}/month. Visit any day, 9am–8pm.`,
     alternates: { canonical: `/properties/${p.slug}` },
     openGraph: { images: [{ url: ogImage(p.hero), width: 1200, height: 630, alt: p.hero.alt }] },
   };
@@ -132,7 +127,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
         <div className="mt-3 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <h1 className="text-[30px] font-extrabold leading-[34px] tracking-[-0.03em] text-ink md:text-[44px] md:leading-[48px]">
-              FF21 {p.code} · <Accent>{p.area}</Accent>
+              FF21 {p.code}: Coliving PG in <Accent>{p.area}</Accent>, Bangalore
             </h1>
             <p className="mt-2 text-[17px] text-ink-2">{p.tagline}</p>
             <div className="no-scrollbar -mx-6 mt-4 flex gap-2 overflow-x-auto px-6 md:mx-0 md:flex-wrap md:px-0">
@@ -221,7 +216,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
             </section>
 
             <section id="rooms" aria-labelledby="rooms-title" className="scroll-mt-40 py-12">
-              <h2 id="rooms-title" className={listingTitle}>Rooms at FF21 {p.code}</h2>
+              <h2 id="rooms-title" className={listingTitle}>Rooms and prices at FF21 {p.code}</h2>
               <p className="mt-1 text-[15px] text-ink-2">Per person, per month. Meals, taxes and charges included.</p>
               {shownRooms(p).length ? (
                 <ul className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -260,7 +255,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
             </section>
 
             <section id="offers" aria-labelledby="offers-title" className="cv-auto scroll-mt-40 py-12">
-              <h2 id="offers-title" className={listingTitle}>What every FF21 home offers</h2>
+              <h2 id="offers-title" className={listingTitle}>What&apos;s included in your rent</h2>
               <div className="mt-7">
                 <AmenityList meals={p.weekendMeals ? "Breakfast and dinner every day, weekends included, in the rent." : undefined} />
               </div>
@@ -293,7 +288,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
             )}
 
             <section id="where" aria-labelledby="where-title" className="cv-auto scroll-mt-40 py-12">
-              <h2 id="where-title" className={listingTitle}>Where you&apos;ll be</h2>
+              <h2 id="where-title" className={listingTitle}>Location: what is near FF21 {p.code}</h2>
               <a
                 href={p.maps}
                 target="_blank"
@@ -329,7 +324,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
             </section>
 
             <section id="know" aria-labelledby="know-title" className="cv-auto scroll-mt-40 py-12">
-              <h2 id="know-title" className={listingTitle}>Things to know</h2>
+              <h2 id="know-title" className={listingTitle}>Things to know before you book</h2>
               <dl className="mt-7 grid gap-x-10 gap-y-7 sm:grid-cols-2">
                 {terms.map((t) => {
                   const Icon = termIcons[t.label];
@@ -363,7 +358,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
           eyebrow="FFers on FF21"
           title={
             <>
-              In their own <Accent>words</Accent>.
+              What residents <Accent>say</Accent>.
             </>
           }
         />
@@ -376,7 +371,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
       </section>
 
       <section aria-labelledby="more" className={`cv-auto ${container} pb-28 md:pb-24`}>
-        <SectionHeader id="more" eyebrow="Keep exploring" title={`More homes near ${zone.label}.`} lead="And across Bangalore." />
+        <SectionHeader id="more" eyebrow="Keep exploring" title={`More PGs and coliving near ${zone.label}.`} lead="And across Bangalore." />
         <div className="mt-10 grid grid-cols-1 gap-x-6 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
           {others.map((o) => (
             <HomeCard key={o.slug} property={o} sizes="(min-width: 1024px) 22vw, (min-width: 640px) 46vw, 92vw" />

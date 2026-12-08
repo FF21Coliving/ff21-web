@@ -10,7 +10,7 @@ import { WixCopy } from "@/components/wix-copy";
 import { ogImage, photos } from "@/lib/photos";
 import { whatsappLink } from "@/lib/site";
 import { breadcrumbs, homesList, ldScript } from "@/lib/schema";
-import { getLanding, homesFor, landingName, landingPages, nearbyAreaPages, type Landing } from "@/lib/wix-content";
+import { getLanding, homesFor, landingName, landingPages, nearbyAreaPages, seoOf, type Landing } from "@/lib/wix-content";
 
 // The "PG near X" and "coliving in Y" pages from the Wix site, at the same
 // URLs and with the same titles, descriptions and copy, so their search
@@ -29,15 +29,16 @@ export async function generateMetadata({ params }: PageProps<"/[landing]">): Pro
   const { landing } = await params;
   const l = getLanding(landing);
   if (!l) return {};
+  const seo = seoOf(l);
   return {
-    title: { absolute: l.title },
-    description: l.description ?? undefined,
+    title: { absolute: seo.title },
+    description: seo.description ?? undefined,
     alternates: { canonical: l.url },
     // Wix gave every area page the same picture, on Wix's image service; the
     // site's own link-preview photo replaces it.
     openGraph: {
-      title: l.title,
-      description: l.description ?? undefined,
+      title: seo.title,
+      description: seo.description ?? undefined,
       url: l.url,
       images: [{ url: ogImage(photos.rooftopSunset), width: 1200, height: 630, alt: photos.rooftopSunset.alt }],
     },
@@ -64,7 +65,7 @@ function LandingContent({ l }: { l: Landing }) {
       />
       <section className={`${container} pt-10 md:pt-14`}>
         <Eyebrow>FF21 Coliving · Bangalore</Eyebrow>
-        <h1 className={`rise mt-5 max-w-4xl ${pageTitle}`}>{l.h1 ?? name}</h1>
+        <h1 className={`rise mt-5 max-w-4xl ${pageTitle}`}>{seoOf(l).h1 ?? name}</h1>
         <div className="rise-2 mt-7">
           <IncludedTags size="sm" />
         </div>

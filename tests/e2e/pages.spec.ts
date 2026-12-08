@@ -2,7 +2,7 @@ import { expect, test } from "./fixtures";
 import { homes, keyPages, openClean } from "./helpers";
 import { stories, storiesFor } from "../../src/lib/content";
 import { photos } from "../../src/lib/photos";
-import { getProperty, highestShownRent, properties, rentShown, shownRooms } from "../../src/lib/properties";
+import { getProperty, highestShownRent, properties, rentAt, rentShown, shownRooms } from "../../src/lib/properties";
 import landing from "../../src/content/wix/landing.json";
 import { prices } from "../../src/lib/site";
 
@@ -120,7 +120,7 @@ test("every home's page shows its own starting rent @smoke", async ({ page }) =>
   for (const p of properties) {
     await page.goto(`/properties/${p.slug}`);
     await expect(page.getByText(`From ${sheet[p.code]} a month, per person`), p.code).toBeVisible();
-    expect(await page.locator('meta[name="description"]').getAttribute("content"), p.code).toContain(`from ${sheet[p.code]} a month`);
+    expect(await page.locator('meta[name="description"]').getAttribute("content"), p.code).toContain(`from ${sheet[p.code]}/month`);
   }
 });
 
@@ -273,6 +273,46 @@ test("a home's structured data lists its rooms and rents, and says what its page
   const { html, lodging: wfd } = await home("wfd-whitefield");
   expect(wfd.description).toContain("every day");
   expect(html).not.toContain("Breakfast and dinner on weekdays, in the rent.");
+});
+
+// House of ALT's titles, descriptions and H1s (Dec 2026) on every area page:
+// filled in from the page's homes (no {home}/{rent} left), each rent one the
+// page itself shows, no two pages alike, and still no "student PG".
+test("area pages carry the SEO plan's titles, with rents from their own homes @smoke", async ({ request }) => {
+  const titles = new Set<string>();
+  const descriptions = new Set<string>();
+  for (const { path } of landing as { path: string }[]) {
+    const res = await request.get(path, { maxRedirects: 0 });
+    if (res.status() !== 200) continue; // ITP pages and duplicates redirect
+    const html = await res.text();
+    const title = html.match(/<title>([^<]*)<\/title>/)![1].replace(/&amp;/g, "&");
+    const description = html.match(/<meta name="description" content="([^"]*)"/)![1].replace(/&amp;/g, "&");
+    const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]+>/g, ""));
+    expect(h1s, path).toHaveLength(1);
+    for (const text of [title, description, h1s[0]]) expect(text, path).not.toMatch(/[{}]|student pg/i);
+    expect(title.length, `${path} title "${title}"`).toBeLessThanOrEqual(65);
+    const body = html.replace(/<head>[\s\S]*?<\/head>/, "");
+    for (const price of `${title} ${description}`.match(/₹[\d,]+/g) ?? []) expect(body, `${path} ${price}`).toContain(price);
+    expect(titles.has(title), `${path} title repeats`).toBe(false);
+    expect(descriptions.has(description), `${path} description repeats`).toBe(false);
+    titles.add(title);
+    descriptions.add(description);
+  }
+  expect(titles.size).toBeGreaterThan(70);
+});
+
+// Keyword-led headings from the SEO plan, with the creative lines kept as
+// the big text under them.
+test("home and homepage headings name what each section is about", async ({ request }) => {
+  const headings = async (path: string) =>
+    [...(await (await request.get(path)).text()).matchAll(/<h([12])[^>]*>([\s\S]*?)<\/h\1>/g)].map((m) => `h${m[1]} ${m[2].replace(/<[^>]+>/g, "").replace(/&#x27;|&apos;/g, "'").replace(/&amp;/g, "&").trim()}`);
+  const home = await headings("/");
+  for (const h of ["h1 Coliving & PGs in Bangalore", "h2 Why choose FF21 coliving", "h2 How to book in four steps", "h2 FF21 homes near where you work", "h2 Who lives at FF21", "h2 Virtual tours", "h2 Community, events and festivals", "h2 What residents say.", "h2 FAQs: rent, food, booking and moving out."]) expect(home, h).toContain(h);
+  const wfd = await headings("/properties/wfd-whitefield");
+  for (const h of ["h1 FF21 WFD: Coliving PG in Whitefield, Bangalore", "h2 Rooms and prices at FF21 WFD", "h2 What's included in your rent", "h2 Location: what is near FF21 WFD", "h2 Things to know before you book"]) expect(wfd, h).toContain(h);
+  expect(await headings("/properties")).toContain("h1 FF21 Coliving Homes Across Bangalore");
+  const page = await (await request.get("/properties/kdh-kundanahalli")).text();
+  expect(page).toContain(`<title>FF21 KDH: Coliving PG in Kundanahalli, Bangalore | ${rentAt(getProperty("kdh-kundanahalli")!)}</title>`);
 });
 
 test("search basics: title, description, canonical @smoke", async ({ page }) => {

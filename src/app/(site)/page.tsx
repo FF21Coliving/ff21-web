@@ -25,6 +25,7 @@ import { faqs } from "@/lib/content";
 import { photos } from "@/lib/photos";
 import { rent, site } from "@/lib/site";
 import { homesList } from "@/lib/schema";
+import { properties } from "@/lib/properties";
 
 // The teal lounge (from FF21 ITP, closed 5 Nov 2026) opens the film: Madhvik's pick for the best first photo (28 Oct 2026).
 const frames = [photos.loungeTeal, photos.rooftopSunset, photos.diningFamily, photos.rooftopDusk, photos.workspace];
@@ -67,8 +68,9 @@ const jsonLd = {
 // Title and description name what FF21 is and where (House of ALT's audit,
 // 23 Oct 2026); Wix's were brand-first and said "Forget PGs".
 export const metadata: Metadata = {
-  title: { absolute: "Coliving & PGs in Bangalore with Meals & WiFi | FF21" },
-  description: "Coliving rooms in Whitefield, Marathahalli, Mahadevapura, Koramangala, HBR Layout and Sarjapur from ₹14,000 a month, with meals, WiFi and housekeeping included.",
+  // Wording from House of ALT's SEO plan (Dec 2026).
+  title: { absolute: "Coliving & PG in Bangalore with Meals & WiFi | FF21" },
+  description: `Fully furnished coliving and PGs in Bangalore from ${rent}/month: meals, WiFi, housekeeping and zero-deposit option. ${properties.length} homes near tech parks. Book a visit.`,
   alternates: { canonical: "/" },
 };
 
@@ -89,7 +91,8 @@ export default function Home() {
           <div className={container}>
             <SectionHeader
               id="how-title"
-              eyebrow="Moving in"
+              eyebrow="How to book in four steps"
+              labelHeading
               title={
                 <>
                   Four steps, and you&apos;re <Accent>home</Accent>.
@@ -106,7 +109,8 @@ export default function Home() {
         <section aria-labelledby="homes" className={`${container} ${sectionY}`}>
           <SectionHeader
             id="homes"
-            eyebrow="The homes"
+            eyebrow="FF21 homes near where you work"
+            labelHeading
             title={
               <>
                 A <Accent>home</Accent> near where you work.
@@ -163,7 +167,7 @@ export default function Home() {
               eyebrow="FFers on FF21"
               title={
                 <>
-                  In their own <Accent>words</Accent>.
+                  What residents <Accent>say</Accent>.
                 </>
               }
             />
@@ -185,7 +189,7 @@ export default function Home() {
                 eyebrow="Questions"
                 title={
                   <>
-                    Rent, food, booking and <Accent>moving out</Accent>.
+                    FAQs: rent, food, booking and <Accent>moving out</Accent>.
                   </>
                 }
                 lead="In plain words. Anything else, ask us on WhatsApp."

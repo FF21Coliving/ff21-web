@@ -35,14 +35,17 @@ import { button, container, lead, sectionTitle, sectionY } from "./ui";
 
 type Tone = "default" | "light" | "onBlue";
 
-// The logo's yellow door, then a short uppercase label.
-export function Eyebrow({ children, tone = "default" }: { children: React.ReactNode; tone?: Tone }) {
+// The logo's yellow door, then a short uppercase label. Where the label says
+// what a section is about in search words, it is the section's heading (`as`)
+// and the big line under it is a paragraph that looks the same, as on the
+// homepage's opening (House of ALT's SEO plan, Dec 2026).
+export function Eyebrow({ children, tone = "default", as: Tag = "p", id }: { children: React.ReactNode; tone?: Tone; as?: "p" | "h1" | "h2"; id?: string }) {
   const color = tone === "light" ? "text-white/85" : tone === "onBlue" ? "text-ink" : "text-blue-ink";
   return (
-    <p className={`flex items-center gap-2.5 text-[12.5px] font-semibold uppercase leading-5 tracking-[0.14em] ${color}`}>
+    <Tag id={id} className={`flex items-center gap-2.5 text-[12.5px] font-semibold uppercase leading-5 tracking-[0.14em] ${color}`}>
       <span aria-hidden className="door" />
       {children}
-    </p>
+    </Tag>
   );
 }
 
@@ -59,16 +62,21 @@ type HeaderProps = {
   lead?: string;
   id?: string;
   action?: React.ReactNode;
+  // The label is the heading, and the title a paragraph styled the same.
+  labelHeading?: boolean;
 };
 
-export function SectionHeader({ eyebrow, title, lead: text, id, action }: HeaderProps) {
+export function SectionHeader({ eyebrow, title, lead: text, id, action, labelHeading }: HeaderProps) {
+  const Title = labelHeading ? "p" : "h2";
   return (
     <div className="flex flex-col gap-7 md:flex-row md:items-end md:justify-between">
       <div className="max-w-3xl">
-        <Eyebrow>{eyebrow}</Eyebrow>
-        <h2 id={id} className={`mt-5 ${sectionTitle}`}>
+        <Eyebrow as={labelHeading ? "h2" : "p"} id={labelHeading ? id : undefined}>
+          {eyebrow}
+        </Eyebrow>
+        <Title id={labelHeading ? undefined : id} className={`mt-5 ${sectionTitle}`}>
           {title}
-        </h2>
+        </Title>
         {text && <p className={`mt-5 max-w-2xl ${lead}`}>{text}</p>}
       </div>
       {action && <div className="shrink-0">{action}</div>}
@@ -259,7 +267,8 @@ export function WhoLivesHere() {
       <div className={container}>
         <SectionHeader
           id="who-title"
-          eyebrow="Who lives here"
+          eyebrow="Who lives at FF21"
+          labelHeading
           title={
             <>
               Techies, couples, friends and <Accent>first-timers</Accent>.
@@ -318,7 +327,7 @@ export function PhotoMoment({ photo, eyebrow, title, body }: { photo: PhotoType;
       <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[rgb(12_24_26/0.96)] via-[rgb(12_24_26/0.55)] via-45% to-transparent md:from-[rgb(12_24_26/0.85)] md:via-[rgb(12_24_26/0.15)] md:to-[rgb(12_24_26/0.25)]" />
       <div className={`${container} relative flex h-full flex-col justify-end pb-14 md:pb-28`}>
         <Eyebrow tone="light">{eyebrow}</Eyebrow>
-        <h2 className="mt-4 max-w-5xl text-[36px] font-extrabold leading-[39px] md:mt-5 tracking-[-0.035em] text-white md:text-[88px] md:leading-[88px]">{title}</h2>
+        <p className="mt-4 max-w-5xl text-[36px] font-extrabold leading-[39px] md:mt-5 tracking-[-0.035em] text-white md:text-[88px] md:leading-[88px]">{title}</p>
         <p className="mt-4 max-w-lg text-[16px] leading-[25px] text-white/90 md:mt-6 md:text-[19px] md:leading-[31px]">{body}</p>
       </div>
     </section>
@@ -339,10 +348,12 @@ export function FindHomeBand() {
       <span aria-hidden className="pebble absolute -bottom-48 left-[38%] h-[360px] w-[380px] bg-white/10" />
       <div className={`${container} relative grid items-center gap-16 pb-16 pt-20 md:pb-20 md:pt-28 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-20`}>
         <div>
-          <Eyebrow tone="onBlue">Find my home</Eyebrow>
-          <h2 id="find-title" className="mt-5 text-[40px] font-extrabold leading-[42px] tracking-[-0.035em] text-ink md:text-[62px] md:leading-[62px]">
+          <Eyebrow tone="onBlue" as="h2" id="find-title">
+            Find a PG near your office
+          </Eyebrow>
+          <p className="mt-5 text-[40px] font-extrabold leading-[42px] tracking-[-0.035em] text-ink md:text-[62px] md:leading-[62px]">
             Tell us where you work. We&apos;ll find your <Accent tone="onBlue">home</Accent>.
-          </h2>
+          </p>
           <p className="mt-6 max-w-lg text-[17px] leading-[28px] text-ink md:text-[19px] md:leading-[31px]">
             About a minute: where you work, when you&apos;re moving and your budget. We match you with an FF21 home and set up a visit.
           </p>
@@ -436,7 +447,8 @@ export function ToursSection({ list = properties.filter((p) => p.tour) }: { list
         header={
           <SectionHeader
             id="tours-title"
-            eyebrow="Home tours"
+            eyebrow="Virtual tours"
+            labelHeading
             title={
               <>
                 Walk through before you <Accent>visit</Accent>.
@@ -476,10 +488,12 @@ export function LifeSection() {
     <section id="life" aria-labelledby="life-title" className={`scroll-mt-24 bg-mist ${sectionY}`}>
       <div className={`${container} grid gap-10 md:gap-14 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20`}>
         <div className="lg:sticky lg:top-32 lg:self-start">
-          <Eyebrow>Life at FF21</Eyebrow>
-          <h2 id="life-title" className={`mt-5 ${sectionTitle}`}>
+          <Eyebrow as="h2" id="life-title">
+            Community, events and festivals
+          </Eyebrow>
+          <p className={`mt-5 ${sectionTitle}`}>
             You come for the room. You stay for the <Accent>people</Accent>.
-          </h2>
+          </p>
           <p className={`mt-5 max-w-md ${lead}`}>
             Festivals, game rooms and a rooftop to end the day on. Residents also get the FF21 app, with community spaces, collabs and offers.
           </p>
@@ -778,10 +792,12 @@ export function VisitInvite({ photo = photos.rooftopDusk }: { photo?: PhotoType 
       <span aria-hidden className="absolute inset-0 hidden bg-gradient-to-r from-[rgb(12_24_26/0.82)] via-[rgb(12_24_26/0.4)] to-transparent md:block" />
       <span aria-hidden className="absolute inset-0 bg-gradient-to-t from-[rgb(12_24_26/0.96)] via-[rgb(12_24_26/0.6)] via-45% to-transparent md:from-[rgb(12_24_26/0.6)] md:via-transparent" />
       <div className={`${container} relative flex h-full flex-col justify-end pb-24 md:pb-28`}>
-        <Eyebrow tone="light">Visits {site.visitHours}</Eyebrow>
-        <h2 id="visit-title" className="mt-4 max-w-3xl text-[38px] font-extrabold leading-[41px] tracking-[-0.035em] text-white md:mt-5 md:text-[88px] md:leading-[88px]">
+        <Eyebrow tone="light" as="h2" id="visit-title">
+          Book a visit · {site.visitHours}
+        </Eyebrow>
+        <p className="mt-4 max-w-3xl text-[38px] font-extrabold leading-[41px] tracking-[-0.035em] text-white md:mt-5 md:text-[88px] md:leading-[88px]">
           Come see it for <Accent tone="light">yourself</Accent>.
-        </h2>
+        </p>
         <p className="mt-4 max-w-md text-[16px] leading-[25px] text-white/90 md:mt-6 md:text-[19px] md:leading-[31px]">In person, or on a video call if you&apos;re moving from another city.</p>
         <div className="mt-7 flex gap-3 md:mt-9">
           <Link href="/find-my-home" className={`${button.onMediaPrimary} flex-1 md:flex-none`}>

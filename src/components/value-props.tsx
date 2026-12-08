@@ -48,10 +48,12 @@ function Panel({ label, title, props, className }: { label: string; title: strin
 export function ValueProps() {
   return (
     <section id="why" aria-labelledby="why-title" className={`relative scroll-mt-24 overflow-hidden ${container} ${sectionY}`}>
-      <Eyebrow>Why FF21</Eyebrow>
-      <h2 id="why-title" className={`mt-5 max-w-4xl ${sectionTitle}`}>
+      <Eyebrow as="h2" id="why-title">
+        Why choose FF21 coliving
+      </Eyebrow>
+      <p className={`mt-5 max-w-4xl ${sectionTitle}`}>
         Life, handled. Friends, <Accent>built in</Accent>.
-      </h2>
+      </p>
       <p className={`mt-5 max-w-2xl ${lead}`}>The everyday work of a home is taken care of, so your evenings and weekends are for the people around you.</p>
       <div className="relative mt-10 grid gap-5 md:mt-14 lg:grid-cols-2 lg:gap-6">
         <Splash className="absolute -right-8 -top-10 h-28 w-28 rotate-12 md:-right-14 md:-top-16 md:h-40 md:w-40" />
