@@ -13,9 +13,9 @@ import { site } from "@/lib/site";
 import { articles, getArticle, homesForArticle, relatedArticles, type Article } from "@/lib/wix-content";
 
 // Blog articles carried over from the Wix site, at the same /blog/… and
-// /post/… URLs, with the same titles and words.
+// /post/… URLs (the /post/ ones now under /blog/, Dec 2026), with the same titles and words.
 
-type Prefix = "blog" | "post";
+type Prefix = "blog";
 
 export const articleParams = (prefix: Prefix) =>
   articles.filter((a) => a.path.startsWith(`/${prefix}/`)).map((a) => ({ slug: a.path.slice(prefix.length + 2) }));

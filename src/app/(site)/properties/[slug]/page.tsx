@@ -55,7 +55,7 @@ function jsonLd(p: Property) {
         "@type": "LodgingBusiness",
         "@id": `${url}#home`,
         name: `FF21 ${p.code}, ${p.area}`,
-        description: `${p.tagline}. Coliving with meals, WiFi and housekeeping included.`,
+        description: `${p.tagline}. Coliving with meals, WiFi and housekeeping included. ${mealsAt(p)}`,
         url,
         // Structured data needs a full URL; the site's own photos are paths.
         image: new URL(ogImage(p.hero), site.url).href,
@@ -64,7 +64,23 @@ function jsonLd(p: Property) {
         address: { "@type": "PostalAddress", addressLocality: `${p.area}, Bangalore`, addressRegion: "Karnataka", addressCountry: "IN" },
         ...(pins[p.slug] ? { geo: { "@type": "GeoCoordinates", latitude: pins[p.slug][0], longitude: pins[p.slug][1] }, hasMap: p.maps } : {}),
         amenityFeature: included.map((i) => ({ "@type": "LocationFeatureSpecification", name: i.label, value: true })),
-        parentOrganization: { "@type": "Organization", name: site.name, url: site.url },
+        // Visiting hours, the hours the page names (House of ALT's schema, Dec 2026).
+        openingHoursSpecification: {
+          "@type": "OpeningHoursSpecification",
+          dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          opens: "09:00",
+          closes: "20:00",
+        },
+        // Each room the page shows, at the starting rent it shows: a month per
+        // person, all-inclusive. Built from the same data, so it can't drift.
+        makesOffer: shownRooms(p).map((r) => ({
+          "@type": "Offer",
+          name: r.name,
+          itemOffered: { "@type": "Accommodation", name: `${r.name} at FF21 ${p.code}` },
+          priceSpecification: { "@type": "UnitPriceSpecification", price: r.from, priceCurrency: "INR", unitText: "month, per person", description: "Starting rent, including meals, WiFi, housekeeping, taxes and charges" },
+          url,
+        })),
+        parentOrganization: { "@type": "Organization", "@id": `${site.url}/#organization`, name: site.name, url: site.url },
       },
       {
         "@type": "BreadcrumbList",
@@ -246,7 +262,7 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
             <section id="offers" aria-labelledby="offers-title" className="cv-auto scroll-mt-40 py-12">
               <h2 id="offers-title" className={listingTitle}>What every FF21 home offers</h2>
               <div className="mt-7">
-                <AmenityList />
+                <AmenityList meals={p.weekendMeals ? "Breakfast and dinner every day, weekends included, in the rent." : undefined} />
               </div>
             </section>
 

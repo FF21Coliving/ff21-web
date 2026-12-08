@@ -46,11 +46,38 @@ test.describe("URLs", () => {
     expect(bad, "sitemap URLs that don't answer 200").toEqual([]);
   });
 
+  // House of ALT's SEO plan (Dec 2026): duplicate area pages go to the page
+  // they copied, Wix's /post/ posts live under /blog/, and addresses with no
+  // page yet go somewhere useful, for now (temporary redirects).
+  test("duplicate, /post/ and missing pages redirect where the SEO plan says @smoke", async ({ request }) => {
+    const cases: [string, string, number][] = [
+      ["/pg-in-kundanhalli-bangalore", "/pg-in-kundanahalli", 308],
+      ["/pgs-near-prestige-tech-park", "/pg-near-prestige-tech-park", 308],
+      ["/post/quick-tips-to-find-your-perfect-pg-in-bangalore", "/blog/quick-tips-to-find-your-perfect-pg-in-bangalore", 308],
+      ["/post/top-10-biryani-spots-in-bangalore-that-hit-every-time", "/blog/top-10-biryani-spots-in-bangalore-that-hit-every-time", 308],
+      ["/contact", "/find-my-home", 307],
+      ["/contact-us", "/find-my-home", 307],
+      ["/faq", "/#faq", 307],
+      ["/pricing", "/properties", 307],
+    ];
+    for (const [from, to, status] of cases) {
+      const res = await request.get(from, { maxRedirects: 0 });
+      expect(res.status(), from).toBe(status);
+      expect(res.headers()["location"], from).toBe(to);
+    }
+    const moved = await request.get("/blog/quick-tips-to-find-your-perfect-pg-in-bangalore");
+    expect(moved.status()).toBe(200);
+    const sitemap = await (await request.get("/sitemap.xml")).text();
+    for (const gone of ["/post/", "/pg-in-kundanhalli-bangalore<", "/pgs-near-prestige-tech-park<"]) expect(sitemap, gone).not.toContain(gone);
+  });
+
   test("robots.txt matches where the site runs @smoke", async ({ request }) => {
     const robots = await (await request.get("/robots.txt")).text();
     if (process.env.EXPECT_INDEXABLE === "1") {
       expect(robots).toContain("Allow: /");
       expect(robots).toContain("Sitemap: https://www.ff21.in/sitemap.xml");
+      // AI crawlers are named and allowed, each kept out of /api/ (Dec 2026).
+      for (const bot of ["GPTBot", "PerplexityBot", "ClaudeBot", "Google-Extended"]) expect(robots, bot).toMatch(new RegExp(`User-Agent: ${bot}\nAllow: /\nDisallow: /api/`));
     } else {
       expect(robots).toContain("Disallow: /");
     }

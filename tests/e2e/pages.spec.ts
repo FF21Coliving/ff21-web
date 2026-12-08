@@ -2,7 +2,7 @@ import { expect, test } from "./fixtures";
 import { homes, keyPages, openClean } from "./helpers";
 import { stories, storiesFor } from "../../src/lib/content";
 import { photos } from "../../src/lib/photos";
-import { highestShownRent, properties, rentShown } from "../../src/lib/properties";
+import { getProperty, highestShownRent, properties, rentShown, shownRooms } from "../../src/lib/properties";
 import landing from "../../src/content/wix/landing.json";
 import { prices } from "../../src/lib/site";
 
@@ -254,6 +254,25 @@ test("structured data parses on key pages @smoke", async ({ page }) => {
     expect(blocks.length, `${path} has structured data`).toBeGreaterThan(0);
     for (const b of blocks) expect(() => JSON.parse(b), `${path} JSON-LD`).not.toThrow();
   }
+});
+
+// Each home's structured data names its rooms at the rents the page shows,
+// and its visiting hours; FF21 WFD's says meals every day, like its page
+// (House of ALT's schema review, Dec 2026).
+test("a home's structured data lists its rooms and rents, and says what its page says about meals", async ({ request }) => {
+  const home = async (slug: string) => {
+    const html = await (await request.get(`/properties/${slug}`)).text();
+    const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)![1]);
+    return { html, lodging: ld["@graph"].find((n: { "@type": string }) => n["@type"] === "LodgingBusiness") };
+  };
+  const { lodging: kdh } = await home("kdh-kundanahalli");
+  const rents = kdh.makesOffer.map((o: { name: string; priceSpecification: { price: number; priceCurrency: string } }) => [o.name, o.priceSpecification.price, o.priceSpecification.priceCurrency]);
+  expect(rents).toEqual(shownRooms(getProperty("kdh-kundanahalli")!).map((r) => [r.name, r.from, "INR"]));
+  expect(kdh.openingHoursSpecification).toMatchObject({ opens: "09:00", closes: "20:00" });
+  expect(kdh.parentOrganization["@id"]).toBe("https://www.ff21.in/#organization");
+  const { html, lodging: wfd } = await home("wfd-whitefield");
+  expect(wfd.description).toContain("every day");
+  expect(html).not.toContain("Breakfast and dinner on weekdays, in the rent.");
 });
 
 test("search basics: title, description, canonical @smoke", async ({ page }) => {

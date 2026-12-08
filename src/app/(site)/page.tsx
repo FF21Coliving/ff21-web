@@ -37,6 +37,8 @@ const jsonLd = {
       "@type": "Organization",
       "@id": `${site.url}/#organization`,
       name: site.name,
+      alternateName: "FF21",
+      legalName: site.owner,
       url: site.url,
       logo: `${site.url}/brand/ff21-logo.png`,
       email: site.email,
@@ -45,7 +47,11 @@ const jsonLd = {
       description: `Coliving homes for young professionals and students in Bangalore since ${site.founded}: furnished rooms with meals, WiFi, housekeeping and laundry in one rent.`,
       sameAs: [site.instagram, site.facebook, site.linkedin, site.youtube],
       areaServed: { "@type": "City", name: "Bangalore" },
-      contactPoint: { "@type": "ContactPoint", telephone: site.phone, email: site.email, contactType: "sales", areaServed: "IN", availableLanguage: ["en", "hi", "kn"] },
+      contactPoint: [
+        { "@type": "ContactPoint", telephone: site.phone, email: site.email, contactType: "sales", areaServed: "IN", availableLanguage: ["en", "hi", "kn"] },
+        // WhatsApp, as its own number (schema.org has no "WhatsApp" option).
+        { "@type": "ContactPoint", telephone: `+${site.whatsapp}`, contactType: "customer service", name: "WhatsApp", areaServed: "IN" },
+      ],
       address: { "@type": "PostalAddress", streetAddress: "672, Ferns Paradise", addressLocality: "Bangalore", addressRegion: "Karnataka", postalCode: "560037", addressCountry: "IN" },
     },
     { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, url: site.url, publisher: { "@id": `${site.url}/#organization` }, inLanguage: "en-IN" },

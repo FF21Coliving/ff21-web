@@ -39,6 +39,13 @@ const nextConfig: NextConfig = {
       { source: "/favicon.ico", destination: "/brand/ff21-favicon-48.ico", permanent: true },
       // The old register page now opens Find my home (query string kept).
       { source: "/register", destination: "/find-my-home", permanent: false },
+      // Addresses people and search engines try that the site has no page for
+      // yet. Temporary, so the Contact, FAQ and Pricing pages in House of ALT's
+      // SEO plan can take them over later.
+      { source: "/contact", destination: "/find-my-home", permanent: false },
+      { source: "/contact-us", destination: "/find-my-home", permanent: false },
+      { source: "/faq", destination: "/#faq", permanent: false },
+      { source: "/pricing", destination: "/properties", permanent: false },
       // Redirects the Wix site already had, and its thin duplicate pages
       // (checked against www.ff21.in on 17 Oct 2026).
       ...[
@@ -53,6 +60,14 @@ const nextConfig: NextConfig = {
         ["/team-ff21", "/about"],
         ["/blog-1", "/blog"],
         ["/post/____a", "/blog"],
+        // Wix's /post/ posts are served under /blog/ (Dec 2026); the one that
+        // copied a /blog/ post goes to that post.
+        ["/post/top-10-biryani-spots-in-bangalore-that-hit-every-time", "/blog/top-10-biryani-spots-in-bangalore-that-hit-every-time"],
+        ["/post/:slug", "/blog/:slug"],
+        // Duplicate area pages (House of ALT's SEO plan, Dec 2026): each goes
+        // to the page it copied (duplicatePages in wix-content.ts).
+        ["/pg-in-kundanhalli-bangalore", "/pg-in-kundanahalli"],
+        ["/pgs-near-prestige-tech-park", "/pg-near-prestige-tech-park"],
         // In the old site's menu (not in its sitemap), and its blog feed.
         ["/best-coliving-spaces-bangalore", "/properties"],
         ["/blog-feed.xml", "/blog"],
