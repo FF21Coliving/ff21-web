@@ -289,7 +289,7 @@ test("area pages carry the SEO plan's titles, with rents from their own homes @s
     const description = html.match(/<meta name="description" content="([^"]*)"/)![1].replace(/&amp;/g, "&");
     const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/g)].map((m) => m[1].replace(/<[^>]+>/g, ""));
     expect(h1s, path).toHaveLength(1);
-    for (const text of [title, description, h1s[0]]) expect(text, path).not.toMatch(/[{}]|student pg/i);
+    for (const text of [title, description, h1s[0]]) expect(text, path).not.toMatch(/[{}]|student pg|\b1 FF21 home/i);
     expect(title.length, `${path} title "${title}"`).toBeLessThanOrEqual(65);
     const body = html.replace(/<head>[\s\S]*?<\/head>/, "");
     for (const price of `${title} ${description}`.match(/₹[\d,]+/g) ?? []) expect(body, `${path} ${price}`).toContain(price);

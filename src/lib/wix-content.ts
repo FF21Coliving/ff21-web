@@ -428,7 +428,8 @@ export function homesForArticle(a: Article, limit = 3): { place: string; homes: 
 // {home}, {area}, {rent} and {homes} and filled from the page's own homes,
 // so they never disagree with the page or drift when prices change: {home}
 // is the page's first home, {rent} that home's starting rent (or, with no
-// home named, the lowest on the page), {homes} "9 FF21 homes".
+// home named, the lowest on the page), {homes} "9 FF21 homes", or the home's
+// name when the page has only one ("at FF21 LIT in Bangalore").
 // /bangalore-student-pg says "Affordable PGs", not "student PG" (Madhvik,
 // 28 Oct 2026).
 const areaSeo = areaSeoData as Record<string, { title: string; description: string; h1: string }>;
@@ -443,7 +444,7 @@ export function seoOf(l: Landing): { title: string; description: string | null; 
       .replaceAll("{home}", `FF21 ${lead?.code ?? ""}`)
       .replaceAll("{area}", lead?.area ?? "")
       .replaceAll("{rent}", rent)
-      .replaceAll("{homes}", `${homes.length} FF21 home${homes.length === 1 ? "" : "s"}`);
+      .replaceAll("{homes}", homes.length === 1 ? `FF21 ${lead.code}` : `${homes.length} FF21 homes`);
   };
   return { title: fill(plan.title), description: fill(plan.description), h1: fill(plan.h1) };
 }
