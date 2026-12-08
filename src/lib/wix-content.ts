@@ -159,8 +159,12 @@ const withFixes = (blocks: Block[], page: string | null): Block[] => {
   });
 };
 
+// Duplicate area pages that competed with another page for the same search
+// (House of ALT's SEO plan, Dec 2026): next.config.ts sends each to the page
+// it copied, so only that one is served and listed in the sitemap.
+export const duplicatePages = new Set(["/pg-in-kundanhalli-bangalore", "/pgs-near-prestige-tech-park"]);
 export const landingPages = (landingData as unknown as Landing[])
-  .filter((l) => !itpPages.has(l.path))
+  .filter((l) => !itpPages.has(l.path) && !duplicatePages.has(l.path))
   .map((l) => ({ ...l, blocks: withFixes(withoutItp(l.blocks), pageHome[l.path] ?? "") }))
   .map(tidy)
   .map(notStudent);
@@ -176,7 +180,18 @@ export const takenDown = new Set([
 // public/blog-photos under the first part of their Wix id, built by
 // scripts/photos/build-blog.py; the image loader picks the width.
 const local = (id: string) => `/blog-photos/${id.split("~")[0]}`;
-export const articles = (blogData as unknown as Article[]).filter((a) => !takenDown.has(a.path)).map((a) => {
+// Four posts lived under /post/ on Wix. They are served under /blog/ like the
+// rest (Dec 2026), and next.config.ts sends /post/... to /blog/...; one was a
+// copy of a /blog/ post with the same name, so only that one is kept.
+const allPosts = blogData as unknown as Article[];
+const underBlog = (a: Article): Article => {
+  if (!a.path.startsWith("/post/")) return a;
+  const path = a.path.replace("/post/", "/blog/");
+  return { ...a, path, url: a.url.replace("/post/", "/blog/") };
+};
+const blogPaths = new Set(allPosts.filter((a) => a.path.startsWith("/blog/")).map((a) => a.path));
+const posts = allPosts.filter((a) => !(a.path.startsWith("/post/") && blogPaths.has(underBlog(a).path))).map(underBlog);
+export const articles = posts.filter((a) => !takenDown.has(a.path)).map((a) => {
   const blocks = withFixes(withAlts(a.blocks.filter((b) => !(b.t === "img" && retired.has(b.id)))), null);
   const image = a.image && retired.has(a.image) ? firstPhoto(blocks) : a.image;
   return {
@@ -197,7 +212,7 @@ const safeDecode = (s: string) => {
 };
 
 export const getLanding = (slug: string) => landingPages.find((l) => l.path === `/${safeDecode(slug)}`);
-export const getArticle = (prefix: "blog" | "post", slug: string) => articles.find((a) => a.path === `/${prefix}/${safeDecode(slug)}`);
+export const getArticle = (prefix: "blog", slug: string) => articles.find((a) => a.path === `/${prefix}/${safeDecode(slug)}`);
 
 // Which homes each landing page shows, nearest first. Pages about Bangalore
 // in general show every home; "studio" pages show homes with studios.

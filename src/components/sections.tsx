@@ -585,10 +585,12 @@ function IconTile({ icon, title, body }: { icon: AmenityIcon; title: string; bod
 }
 
 // A plain list for a home's own page.
-export function AmenityList() {
+// `meals` replaces the meals line for a home that serves them differently
+// (FF21 WFD, every day), so its page doesn't say both (Dec 2026).
+export function AmenityList({ meals }: { meals?: string } = {}) {
   return (
     <ul className="grid gap-x-10 gap-y-7 sm:grid-cols-2">
-      {amenities.map((a) => {
+      {amenities.map((a) => (a.icon === "meals" && meals ? { ...a, body: meals } : a)).map((a) => {
         const Icon = amenityIcons[a.icon];
         return (
           <li key={a.title} className="flex gap-4">
