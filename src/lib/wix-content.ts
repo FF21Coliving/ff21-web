@@ -3,6 +3,7 @@ import altData from "@/content/wix/alt-text.json";
 import blogData from "@/content/wix/blog.json";
 import landingData from "@/content/wix/landing.json";
 import metaData from "@/content/wix/meta.json";
+import areaSeoData from "@/content/seo/area-pages.json";
 import { homesNear, places, properties, rentAt, rentShown, roomKinds, type Property } from "./properties";
 import { inr, rent } from "./site";
 
@@ -420,4 +421,29 @@ export function homesForArticle(a: Article, limit = 3): { place: string; homes: 
     if (homes.length) return { place, homes: homes.slice(0, limit) };
   }
   return null;
+}
+
+// Each area page's title, description and H1 from House of ALT's SEO plan
+// (Dec 2026), in place of Wix's. The plan's homes and rents are written as
+// {home}, {area}, {rent} and {homes} and filled from the page's own homes,
+// so they never disagree with the page or drift when prices change: {home}
+// is the page's first home, {rent} that home's starting rent (or, with no
+// home named, the lowest on the page), {homes} "9 FF21 homes".
+// /bangalore-student-pg says "Affordable PGs", not "student PG" (Madhvik,
+// 28 Oct 2026).
+const areaSeo = areaSeoData as Record<string, { title: string; description: string; h1: string }>;
+export function seoOf(l: Landing): { title: string; description: string | null; h1: string | null } {
+  const plan = areaSeo[l.path];
+  if (!plan) return { title: l.title, description: l.description ?? null, h1: l.h1 ?? null };
+  const homes = homesFor(l.path);
+  const lead = homes[0];
+  const fill = (s: string) => {
+    const rent = s.includes("{home}") && lead ? rentAt(lead) : inr(Math.min(...homes.map((p) => p.from)));
+    return s
+      .replaceAll("{home}", `FF21 ${lead?.code ?? ""}`)
+      .replaceAll("{area}", lead?.area ?? "")
+      .replaceAll("{rent}", rent)
+      .replaceAll("{homes}", `${homes.length} FF21 home${homes.length === 1 ? "" : "s"}`);
+  };
+  return { title: fill(plan.title), description: fill(plan.description), h1: fill(plan.h1) };
 }

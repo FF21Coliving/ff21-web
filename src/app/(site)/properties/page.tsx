@@ -4,12 +4,14 @@ import { HomesExplorer } from "@/components/homes-explorer";
 import { Accent, Eyebrow, FindHomeBand, IncludedTags, WhoLivesHere } from "@/components/sections";
 import { container, lead, listingTitle, pageTitle } from "@/components/ui";
 import { breadcrumbs, homesList, ldScript } from "@/lib/schema";
+import { properties } from "@/lib/properties";
+import { rent } from "@/lib/site";
 import { landingName, landingPages } from "@/lib/wix-content";
 
 export const metadata: Metadata = {
-  title: "Coliving homes across Bangalore",
-  description:
-    "FF21 coliving homes near Whitefield, Marathahalli, Koramangala, HBR Layout and more. Furnished rooms with meals, WiFi and housekeeping.",
+  // Wording from House of ALT's SEO plan (Dec 2026).
+  title: { absolute: "All FF21 Coliving & PG Homes in Bangalore | FF21" },
+  description: `Compare all ${properties.length} FF21 coliving homes in Whitefield, Marathahalli, Koramangala, Sarjapur, HBR Layout and more. Rents from ${rent}/month with meals and WiFi.`,
   alternates: { canonical: "/properties" },
 };
 
@@ -18,10 +20,10 @@ export default function PropertiesPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], ["Homes", "/properties"]]), homesList()] })} />
       <section className={`${container} pb-20 pt-10 md:pb-28 md:pt-14`}>
-        <Eyebrow>The homes</Eyebrow>
-        <h1 className={`rise mt-5 ${pageTitle}`}>
+        <Eyebrow as="h1">FF21 Coliving Homes Across Bangalore</Eyebrow>
+        <p className={`rise mt-5 ${pageTitle}`}>
           Find your <Accent>home</Accent> in Bangalore.
-        </h1>
+        </p>
         <p className={`rise-2 mt-5 max-w-2xl ${lead}`}>
           Every FF21 home comes furnished, and one rent covers it all. Filter by area or room type, or let us match you.
         </p>

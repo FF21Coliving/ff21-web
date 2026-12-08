@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { FindMyHome } from "@/components/find-home/flow";
+import { rent } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Find my home",
-  description: "Tell us where you work, when you'd like to move in and your budget. We'll match you with an FF21 coliving home in Bangalore and set up a visit.",
+  // Wording from House of ALT's SEO plan (Dec 2026).
+  title: { absolute: "Find a PG Near Your Office in Bangalore | FF21" },
+  description: `Tell us where you work and we will match you with the nearest FF21 coliving home. Furnished rooms with meals, WiFi and housekeeping from ${rent}/month.`,
   alternates: { canonical: "/find-my-home" },
 };
 

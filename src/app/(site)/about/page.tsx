@@ -8,7 +8,7 @@ import { properties } from "@/lib/properties";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `About FF21: coliving in Bangalore since ${site.founded}`,
+  title: { absolute: "About FF21 Coliving | Managed PGs in Bangalore" },
   description: `FF21 opened in ${site.founded} with 33 rooms. Today it runs ${properties.length} coliving homes across Bangalore, and ${site.residents.toLocaleString("en-IN")} FFers have lived in them.`,
   alternates: { canonical: "/about" },
 };
@@ -24,10 +24,10 @@ export default function AboutPage() {
   return (
     <>
       <section className={`${container} pt-10 md:pt-16`}>
-        <Eyebrow>About FF21</Eyebrow>
-        <h1 className={`rise mt-5 max-w-4xl ${pageTitle}`}>
+        <Eyebrow as="h1">About FF21 Coliving</Eyebrow>
+        <p className={`rise mt-5 max-w-4xl ${pageTitle}`}>
           It started with <Accent>33 rooms</Accent>.
-        </h1>
+        </p>
         <div className="rise-2 mt-10 grid max-w-5xl gap-6 text-[17px] leading-[29px] text-ink-2 md:grid-cols-2 md:gap-12 md:text-[18px] md:leading-[30px]">
           <p>
             In {site.founded}, people moving to Bangalore for a new job had two choices: a PG, or a flat of their own. Our founder, Ajay Nemani, saw room for a third. FF21 opened that year in one building with 33 rooms.
