@@ -4,10 +4,11 @@ import Image from "next/image";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { HomeCard } from "@/components/home-card";
-import { FindHomeBand } from "@/components/sections";
+import { FaqSection, FindHomeBand } from "@/components/sections";
 import { container } from "@/components/ui";
 import { WixCopy } from "@/components/wix-copy";
 import { ogImage, photos } from "@/lib/photos";
+import { faqSchema, faqsFor } from "@/lib/faqs";
 import { breadcrumbs } from "@/lib/schema";
 import { site } from "@/lib/site";
 import { articles, getArticle, homesForArticle, relatedArticles, type Article } from "@/lib/wix-content";
@@ -50,7 +51,8 @@ export function articleMetadata(prefix: Prefix, slug: string): Metadata {
 }
 
 // A post's cover has a 1200x630 JPEG beside it for link previews.
-const shareImage = (a: Article) => (a.image ? `${a.image}-og.jpg` : ogImage(photos.rooftopSunset));
+// Posts with FF21's own photo (Dec 2026 on) use that photo's preview size.
+const shareImage = (a: Article) => (a.image?.startsWith("/photos/") ? ogImage({ id: a.image, alt: "" }) : a.image ? `${a.image}-og.jpg` : ogImage(photos.rooftopSunset));
 
 export const formatDate = (d?: string | null) =>
   d ? new Date(`${d}T00:00:00Z`).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }) : undefined;
@@ -58,7 +60,7 @@ export const formatDate = (d?: string | null) =>
 function jsonLd(a: Article) {
   return {
     "@context": "https://schema.org",
-    "@graph": [breadcrumbs([["FF21", "/"], ["Blog", "/blog"], [a.heading, a.url]]), blogPosting(a)],
+    "@graph": [breadcrumbs([["FF21", "/"], ["Blog", "/blog"], [a.heading, a.url]]), blogPosting(a), ...(faqsFor(a.path).length ? [faqSchema(faqsFor(a.path))] : [])],
   };
 }
 
@@ -100,6 +102,8 @@ export function ArticleContent({ article: a }: { article: Article }) {
           <WixCopy blocks={body} className="mt-10" />
         </div>
       </article>
+
+      <FaqSection items={faqsFor(a.path)} />
 
       {near && (
         <section aria-labelledby="near-title" className={`${container} pb-16 md:pb-20`}>

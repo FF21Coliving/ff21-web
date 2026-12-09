@@ -3,14 +3,15 @@ import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
 import { HomeCard } from "@/components/home-card";
-import { Eyebrow, FindHomeBand, IncludedTags } from "@/components/sections";
+import { Eyebrow, FaqSection, FindHomeBand, IncludedTags, ResidentWords } from "@/components/sections";
 import { TrackedLink } from "@/components/tracked-link";
 import { button, container, pageTitle, sectionTitle } from "@/components/ui";
 import { WixCopy } from "@/components/wix-copy";
 import { ogImage, photos } from "@/lib/photos";
 import { whatsappLink } from "@/lib/site";
 import { breadcrumbs, homesList, ldScript } from "@/lib/schema";
-import { getLanding, homesFor, landingName, landingPages, nearbyAreaPages, seoOf, type Landing } from "@/lib/wix-content";
+import { faqSchema, faqsFor } from "@/lib/faqs";
+import { getLanding, homesFor, landingName, landingPages, nearbyAreaPages, seoOf, withoutWixFaq, type Landing } from "@/lib/wix-content";
 
 // The "PG near X" and "coliving in Y" pages from the Wix site, at the same
 // URLs and with the same titles, descriptions and copy, so their search
@@ -56,12 +57,13 @@ function LandingContent({ l }: { l: Landing }) {
   const homes = homesFor(l.path).slice(0, 4);
   const nearby = nearbyAreaPages(l.path);
   const name = landingName(l);
+  const faqs = faqsFor(l.path);
 
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], [name, l.url]]), homesList(homes, homes.length === 1 ? `The FF21 home close to ${name}` : `FF21 homes close to ${name}`)] })}
+        dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], [name, l.url]]), homesList(homes, homes.length === 1 ? `The FF21 home close to ${name}` : `FF21 homes close to ${name}`), ...(faqs.length ? [faqSchema(faqs)] : [])] })}
       />
       <section className={`${container} pt-10 md:pt-14`}>
         <Eyebrow>FF21 Coliving · Bangalore</Eyebrow>
@@ -95,8 +97,12 @@ function LandingContent({ l }: { l: Landing }) {
       {/* Below the homes, each block renders as it scrolls near (cv-children). */}
       <div className="cv-children">
         <article className={`${container} pb-20 pt-14 md:pb-28 md:pt-20`}>
-          <WixCopy blocks={l.blocks} className="max-w-3xl" />
+          <WixCopy blocks={faqs.length ? withoutWixFaq(l.blocks) : l.blocks} className="max-w-3xl" />
         </article>
+
+        <ResidentWords homes={homesFor(l.path).map((p) => p.code)} />
+
+        <FaqSection items={faqs} />
 
         {nearby.length > 0 && (
           <nav aria-labelledby="nearby-areas" className={`${container} pb-20 md:pb-28`}>

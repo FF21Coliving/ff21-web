@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "@/components/link";
-import { Eyebrow } from "@/components/sections";
+import { Eyebrow, FaqSection } from "@/components/sections";
+import { faqSchema, faqsFor } from "@/lib/faqs";
 import { container, lead, pageTitle } from "@/components/ui";
 import { ArticleCard } from "@/components/wix-article";
 import { breadcrumbs, ldScript } from "@/lib/schema";
@@ -22,7 +23,7 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, "-").replace(/^-
 export default function BlogPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], ["Blog", "/blog"]])] })} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], ["Blog", "/blog"]]), faqSchema(faqsFor("/blog"))] })} />
       <section className={`${container} pb-16 pt-10 md:pb-20 md:pt-14`}>
         <Eyebrow>The FF21 blog</Eyebrow>
         <h1 className={`rise mt-5 ${pageTitle}`}>Living in Bangalore</h1>
@@ -71,6 +72,7 @@ export default function BlogPage() {
           ))}
         </div>
       </section>
+      <FaqSection items={faqsFor("/blog")} />
     </>
   );
 }

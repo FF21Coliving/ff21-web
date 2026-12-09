@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Accent, Eyebrow, FindHomeBand, LifeSection, SectionHeader } from "@/components/sections";
+import { Accent, Eyebrow, FaqSection, FindHomeBand, LifeSection, SectionHeader } from "@/components/sections";
+import { faqSchema, faqsFor } from "@/lib/faqs";
+import { ldScript } from "@/lib/schema";
 import { container, pageTitle } from "@/components/ui";
 import { team } from "@/lib/content";
 import { photos } from "@/lib/photos";
@@ -23,6 +25,7 @@ const milestones = [
 export default function AboutPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript(faqSchema(faqsFor("/about")))} />
       <section className={`${container} pt-10 md:pt-16`}>
         <Eyebrow as="h1">About FF21 Coliving</Eyebrow>
         <p className={`rise mt-5 max-w-4xl ${pageTitle}`}>
@@ -74,6 +77,8 @@ export default function AboutPage() {
       </section>
 
       <LifeSection />
+
+      <FaqSection items={faqsFor("/about")} />
 
       <FindHomeBand />
     </>

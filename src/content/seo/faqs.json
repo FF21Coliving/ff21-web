@@ -1,0 +1,2358 @@
+{
+ "/properties": [
+  {
+   "q": "How many FF21 coliving homes are there in Bangalore?",
+   "a": "FF21 has {count} coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Each has fully furnished rooms with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/about": [
+  {
+   "q": "What is FF21 coliving and who runs it?",
+   "a": "FF21 is a Bangalore coliving brand run by Sherwood Longstay Pvt Ltd. It opened in 2017 with 33 rooms, now runs {count} homes, and more than 12,500 residents have lived with FF21."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/blog": [
+  {
+   "q": "Where can I find guides to living in Bangalore as a working professional?",
+   "a": "The FF21 blog covers PG and coliving guides by area and tech park, rent comparisons, food, events and weekend trips for people living in Bangalore."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/properties/wfd-whitefield": [
+  {
+   "q": "Which is the best coliving PG in Whitefield?",
+   "a": "FF21 WFD is FF21's managed coliving home in Whitefield, with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent in Whitefield with food?",
+   "a": "Rooms at FF21 WFD in Whitefield start from {rent:WFD} a month per person, with breakfast and dinner every day, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 WFD in Whitefield?",
+   "a": "FF21 WFD is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Whitefield?",
+   "a": "Yes. At FF21 WFD you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 WFD a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 WFD are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 WFD in Whitefield before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/kdh-kundanahalli": [
+  {
+   "q": "Which is the best coliving PG in Kundanahalli?",
+   "a": "FF21 KDH is FF21's managed coliving home in Kundanahalli, with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent in Kundanahalli with food?",
+   "a": "Rooms at FF21 KDH in Kundanahalli start from {rent:KDH} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 KDH in Kundanahalli?",
+   "a": "FF21 KDH is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Kundanahalli?",
+   "a": "Yes. At FF21 KDH you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 KDH a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 KDH are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 KDH in Kundanahalli before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/pods-marathahalli": [
+  {
+   "q": "Which is the best coliving PG in Marathahalli?",
+   "a": "FF21 PODS is FF21's managed coliving home in Marathahalli, with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent in Marathahalli with food?",
+   "a": "Rooms at FF21 PODS in Marathahalli start from {rent:PODS} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 PODS in Marathahalli?",
+   "a": "FF21 PODS is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Marathahalli?",
+   "a": "Yes. At FF21 PODS you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 PODS a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 PODS are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 PODS in Marathahalli before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/lit-thubarahalli": [
+  {
+   "q": "Which is the best coliving PG in Thubarahalli?",
+   "a": "FF21 LIT is FF21's managed coliving home in Thubarahalli, with fully furnished rooms from {rent:LIT} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Kadubeesanahalli and Marathahalli."
+  },
+  {
+   "q": "What is the PG rent in Thubarahalli with food?",
+   "a": "Rooms at FF21 LIT in Thubarahalli start from {rent:LIT} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 LIT in Thubarahalli?",
+   "a": "FF21 LIT is close to Kadubeesanahalli and Marathahalli. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Thubarahalli?",
+   "a": "Yes. At FF21 LIT you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 LIT a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 LIT are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 LIT in Thubarahalli before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/bgm-doddanekundi": [
+  {
+   "q": "Which is the best coliving PG in Doddanekundi?",
+   "a": "FF21 BGM is FF21's managed coliving home in Doddanekundi, with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent in Doddanekundi with food?",
+   "a": "Rooms at FF21 BGM in Doddanekundi start from {rent:BGM} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 BGM in Doddanekundi?",
+   "a": "FF21 BGM is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Doddanekundi?",
+   "a": "Yes. At FF21 BGM you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 BGM a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 BGM are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 BGM in Doddanekundi before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/pmc-mahadevapura": [
+  {
+   "q": "Which is the best coliving PG in Mahadevapura?",
+   "a": "FF21 PMC is FF21's managed coliving home in Mahadevapura, with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent in Mahadevapura with food?",
+   "a": "Rooms at FF21 PMC in Mahadevapura start from {rent:PMC} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 PMC in Mahadevapura?",
+   "a": "FF21 PMC is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Mahadevapura?",
+   "a": "Yes. At FF21 PMC you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 PMC a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 PMC are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 PMC in Mahadevapura before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/hbr-hennur": [
+  {
+   "q": "Which is the best coliving PG in HBR Layout?",
+   "a": "FF21 HBR is FF21's managed coliving home in HBR Layout, with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent in HBR Layout with food?",
+   "a": "Rooms at FF21 HBR in HBR Layout start from {rent:HBR} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 HBR in HBR Layout?",
+   "a": "FF21 HBR is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in HBR Layout?",
+   "a": "Yes. At FF21 HBR you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 HBR a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 HBR are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 HBR in HBR Layout before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/kora-koramangala": [
+  {
+   "q": "Which is the best coliving PG in Koramangala?",
+   "a": "FF21 KORA is FF21's managed coliving home in Koramangala, with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent in Koramangala with food?",
+   "a": "Rooms at FF21 KORA in Koramangala start from {rent:KORA} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 KORA in Koramangala?",
+   "a": "FF21 KORA is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Koramangala?",
+   "a": "Yes. At FF21 KORA you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 KORA a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 KORA are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 KORA in Koramangala before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties/sjr-sarjapur": [
+  {
+   "q": "Which is the best coliving PG in Sarjapur?",
+   "a": "FF21 SJR is FF21's managed coliving home in Sarjapur, with fully furnished rooms from {rent:SJR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Sarjapur Road, Kodathi and Chikkakannelli."
+  },
+  {
+   "q": "What is the PG rent in Sarjapur with food?",
+   "a": "Rooms at FF21 SJR in Sarjapur start from {rent:SJR} a month per person, with weekday breakfast and dinner included, plus WiFi, housekeeping, laundry, utilities and taxes. There are no separate food or electricity bills."
+  },
+  {
+   "q": "Which tech parks and areas are near FF21 SJR in Sarjapur?",
+   "a": "FF21 SJR is close to Sarjapur Road, Kodathi and Chikkakannelli. Check your office route at peak hours before booking, or ask the FF21 team about the commute from this home."
+  },
+  {
+   "q": "Is there a zero deposit PG in Sarjapur?",
+   "a": "Yes. At FF21 SJR you can choose zero deposit with a rental guarantee, or pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is FF21 SJR a fully furnished PG with WiFi?",
+   "a": "Yes. Rooms at FF21 SJR are fully furnished, and the rent includes high-speed WiFi, housekeeping and laundry, so you can move in with just your bags."
+  },
+  {
+   "q": "Can I visit FF21 SJR in Sarjapur before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/bangalore-student-pg": [
+  {
+   "q": "Which is the best PG for students in Bangalore?",
+   "a": "FF21 coliving homes suit students and interns: furnished rooms, meals, WiFi and quiet work spaces in one rent from {rent} a month, with a three-month minimum stay."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/best-pg-in-sarjapur": [
+  {
+   "q": "Which is the best PG near Sarjapur for working professionals?",
+   "a": "For Sarjapur, the nearest FF21 home is FF21 SJR in Sarjapur, a managed coliving PG with fully furnished rooms from {rent:SJR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Sarjapur Road, Kodathi and Chikkakannelli."
+  },
+  {
+   "q": "What is the PG rent near Sarjapur with food?",
+   "a": "FF21 rooms near Sarjapur start from {rent:SJR} a month per person at FF21 SJR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Sarjapur?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Sarjapur?",
+   "a": "FF21 SJR in Sarjapur is the closest FF21 home to Sarjapur. It is close to Sarjapur Road, Kodathi and Chikkakannelli. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Sarjapur?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Sarjapur."
+  },
+  {
+   "q": "Can I visit a PG near Sarjapur before booking?",
+   "a": "Yes. You can visit FF21 SJR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-near-brookefield": [
+  {
+   "q": "Which is the best PG near Brookefield for working professionals?",
+   "a": "For Brookefield, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Brookefield with food?",
+   "a": "FF21 rooms near Brookefield start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Brookefield?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Brookefield?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Brookefield. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Brookefield?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Brookefield."
+  },
+  {
+   "q": "Can I visit a PG near Brookefield before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-near-kadubeesanahalli": [
+  {
+   "q": "Which is the best PG near Kadubeesanahalli for working professionals?",
+   "a": "For Kadubeesanahalli, the nearest FF21 home is FF21 LIT in Thubarahalli, a managed coliving PG with fully furnished rooms from {rent:LIT} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Kadubeesanahalli and Marathahalli."
+  },
+  {
+   "q": "What is the PG rent near Kadubeesanahalli with food?",
+   "a": "FF21 rooms near Kadubeesanahalli start from {rent:LIT} a month per person at FF21 LIT. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kadubeesanahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kadubeesanahalli?",
+   "a": "FF21 LIT in Thubarahalli is the closest FF21 home to Kadubeesanahalli. It is close to Kadubeesanahalli and Marathahalli. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kadubeesanahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kadubeesanahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kadubeesanahalli before booking?",
+   "a": "Yes. You can visit FF21 LIT any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-near-kaggadasapura": [
+  {
+   "q": "Which is the best PG near Kaggadasapura for working professionals?",
+   "a": "For Kaggadasapura, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Kaggadasapura with food?",
+   "a": "FF21 rooms near Kaggadasapura start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kaggadasapura?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kaggadasapura?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Kaggadasapura. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kaggadasapura?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kaggadasapura."
+  },
+  {
+   "q": "Can I visit a PG near Kaggadasapura before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-near-koramangala": [
+  {
+   "q": "Which is the best PG near Koramangala for working professionals?",
+   "a": "For Koramangala, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near Koramangala with food?",
+   "a": "FF21 rooms near Koramangala start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Koramangala?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Koramangala?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to Koramangala. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Koramangala?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Koramangala."
+  },
+  {
+   "q": "Can I visit a PG near Koramangala before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-near-kundalahalli": [
+  {
+   "q": "Which is the best PG near Kundalahalli for working professionals?",
+   "a": "For Kundalahalli, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Kundalahalli with food?",
+   "a": "FF21 rooms near Kundalahalli start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kundalahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kundalahalli?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Kundalahalli. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kundalahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kundalahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kundalahalli before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-near-kundanahalli": [
+  {
+   "q": "Which is the best PG near Kundanahalli for working professionals?",
+   "a": "For Kundanahalli, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Kundanahalli with food?",
+   "a": "FF21 rooms near Kundanahalli start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kundanahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kundanahalli?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Kundanahalli. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kundanahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kundanahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kundanahalli before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-bangalore-smart-living": [
+  {
+   "q": "What is smart coliving in Bangalore?",
+   "a": "Smart coliving means one monthly rent covers your furnished room, meals, WiFi, housekeeping and laundry, and you manage requests through an app. FF21 runs 9 such homes from {rent} a month."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/coliving-pg-in-bangalore": [
+  {
+   "q": "What is a coliving PG in Bangalore and how much does it cost?",
+   "a": "A coliving PG is a managed shared home where one rent covers a furnished room, meals, WiFi, housekeeping and laundry. At FF21, rooms start from {rent} a month across {count} homes."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/coliving-pg-in-bangalore-flexible-living": [
+  {
+   "q": "Are coliving hostels in Bangalore better than PGs?",
+   "a": "Coliving hostels are managed PGs with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. FF21 runs 9 such homes from {rent} a month."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/coliving-pg-in-kalyan-nagar": [
+  {
+   "q": "Which is the best PG near Kalyan Nagar for working professionals?",
+   "a": "For Kalyan Nagar, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Kalyan Nagar with food?",
+   "a": "FF21 rooms near Kalyan Nagar start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kalyan Nagar?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kalyan Nagar?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Kalyan Nagar. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kalyan Nagar?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kalyan Nagar."
+  },
+  {
+   "q": "Can I visit a PG near Kalyan Nagar before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-in-kr-puram": [
+  {
+   "q": "Which is the best PG near KR Puram for working professionals?",
+   "a": "For KR Puram, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near KR Puram with food?",
+   "a": "FF21 rooms near KR Puram start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near KR Puram?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to KR Puram?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to KR Puram. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near KR Puram?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near KR Puram."
+  },
+  {
+   "q": "Can I visit a PG near KR Puram before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-bagmane-tech-park": [
+  {
+   "q": "Which is the best PG near Bagmane Tech Park for working professionals?",
+   "a": "For Bagmane Tech Park, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Bagmane Tech Park with food?",
+   "a": "FF21 rooms near Bagmane Tech Park start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Bagmane Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Bagmane Tech Park?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Bagmane Tech Park. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Bagmane Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Bagmane Tech Park."
+  },
+  {
+   "q": "Can I visit a PG near Bagmane Tech Park before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-bellandur": [
+  {
+   "q": "Which is the best PG near Bellandur for working professionals?",
+   "a": "For Bellandur, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Bellandur with food?",
+   "a": "FF21 rooms near Bellandur start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Bellandur?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Bellandur?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Bellandur. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Bellandur?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Bellandur."
+  },
+  {
+   "q": "Can I visit a PG near Bellandur before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-brigade-software-park-bangalore": [
+  {
+   "q": "Which is the best PG near Brigade Software Park for working professionals?",
+   "a": "Look for a managed coliving PG near Brigade Software Park where one rent covers the room, meals, WiFi and housekeeping. FF21 runs 9 such homes in Bangalore, with fully furnished rooms from {rent} a month. Use Find my home on ff21.in to see the FF21 home nearest Brigade Software Park."
+  },
+  {
+   "q": "What is the PG rent near Brigade Software Park with food?",
+   "a": "At FF21, rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG near Brigade Software Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Brigade Software Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events, with no separate bills."
+  },
+  {
+   "q": "Can I visit a PG near Brigade Software Park before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-eco-space": [
+  {
+   "q": "Which is the best PG near Ecospace for working professionals?",
+   "a": "For Ecospace, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Ecospace with food?",
+   "a": "FF21 rooms near Ecospace start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Ecospace?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Ecospace?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Ecospace. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Ecospace?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Ecospace."
+  },
+  {
+   "q": "Can I visit a PG near Ecospace before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-mahadevapura": [
+  {
+   "q": "Which is the best PG near Mahadevapura for working professionals?",
+   "a": "For Mahadevapura, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near Mahadevapura with food?",
+   "a": "FF21 rooms near Mahadevapura start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Mahadevapura?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Mahadevapura?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to Mahadevapura. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Mahadevapura?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Mahadevapura."
+  },
+  {
+   "q": "Can I visit a PG near Mahadevapura before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-manyata-tech-park": [
+  {
+   "q": "Which is the best PG near Manyata Tech Park for working professionals?",
+   "a": "For Manyata Tech Park, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Manyata Tech Park with food?",
+   "a": "FF21 rooms near Manyata Tech Park start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Manyata Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Manyata Tech Park?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Manyata Tech Park. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Manyata Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Manyata Tech Park."
+  },
+  {
+   "q": "Can I visit a PG near Manyata Tech Park before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-marathahalli": [
+  {
+   "q": "Which is the best PG near Marathahalli for working professionals?",
+   "a": "For Marathahalli, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Marathahalli with food?",
+   "a": "FF21 rooms near Marathahalli start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Marathahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Marathahalli?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Marathahalli. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Marathahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Marathahalli."
+  },
+  {
+   "q": "Can I visit a PG near Marathahalli before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-phoenix-marketcity-bangalore": [
+  {
+   "q": "Which is the best PG near Phoenix Marketcity for working professionals?",
+   "a": "For Phoenix Marketcity, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near Phoenix Marketcity with food?",
+   "a": "FF21 rooms near Phoenix Marketcity start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Phoenix Marketcity?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Phoenix Marketcity?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to Phoenix Marketcity. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Phoenix Marketcity?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Phoenix Marketcity."
+  },
+  {
+   "q": "Can I visit a PG near Phoenix Marketcity before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pg-near-vr-bengaluru-whitefield": [
+  {
+   "q": "Which is the best PG near VR Bengaluru, Whitefield for working professionals?",
+   "a": "For VR Bengaluru, Whitefield, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near VR Bengaluru, Whitefield with food?",
+   "a": "FF21 rooms near VR Bengaluru, Whitefield start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near VR Bengaluru, Whitefield?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to VR Bengaluru, Whitefield?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to VR Bengaluru, Whitefield. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near VR Bengaluru, Whitefield?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near VR Bengaluru, Whitefield."
+  },
+  {
+   "q": "Can I visit a PG near VR Bengaluru, Whitefield before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-aecs-layout": [
+  {
+   "q": "Which is the best PG near AECS Layout for working professionals?",
+   "a": "For AECS Layout, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near AECS Layout with food?",
+   "a": "FF21 rooms near AECS Layout start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near AECS Layout?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to AECS Layout?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to AECS Layout. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near AECS Layout?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near AECS Layout."
+  },
+  {
+   "q": "Can I visit a PG near AECS Layout before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-beml-layout": [
+  {
+   "q": "Which is the best PG near BEML Layout for working professionals?",
+   "a": "For BEML Layout, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near BEML Layout with food?",
+   "a": "FF21 rooms near BEML Layout start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near BEML Layout?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to BEML Layout?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to BEML Layout. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near BEML Layout?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near BEML Layout."
+  },
+  {
+   "q": "Can I visit a PG near BEML Layout before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-doddanekundi": [
+  {
+   "q": "Which is the best PG near Doddanekundi for working professionals?",
+   "a": "For Doddanekundi, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Doddanekundi with food?",
+   "a": "FF21 rooms near Doddanekundi start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Doddanekundi?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Doddanekundi?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Doddanekundi. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Doddanekundi?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Doddanekundi."
+  },
+  {
+   "q": "Can I visit a PG near Doddanekundi before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-hbr-layout": [
+  {
+   "q": "Which is the best PG near HBR Layout for working professionals?",
+   "a": "For HBR Layout, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near HBR Layout with food?",
+   "a": "FF21 rooms near HBR Layout start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near HBR Layout?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to HBR Layout?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to HBR Layout. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near HBR Layout?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near HBR Layout."
+  },
+  {
+   "q": "Can I visit a PG near HBR Layout before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-hoodi": [
+  {
+   "q": "Which is the best PG near Hoodi for working professionals?",
+   "a": "For Hoodi, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near Hoodi with food?",
+   "a": "FF21 rooms near Hoodi start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Hoodi?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Hoodi?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to Hoodi. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Hoodi?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Hoodi."
+  },
+  {
+   "q": "Can I visit a PG near Hoodi before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-hope-farm": [
+  {
+   "q": "Which is the best PG near Hope Farm for working professionals?",
+   "a": "For Hope Farm, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near Hope Farm with food?",
+   "a": "FF21 rooms near Hope Farm start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Hope Farm?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Hope Farm?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to Hope Farm. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Hope Farm?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Hope Farm."
+  },
+  {
+   "q": "Can I visit a PG near Hope Farm before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-karthik-nagar": [
+  {
+   "q": "Which is the best PG near Karthik Nagar for working professionals?",
+   "a": "For Karthik Nagar, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Karthik Nagar with food?",
+   "a": "FF21 rooms near Karthik Nagar start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Karthik Nagar?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Karthik Nagar?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Karthik Nagar. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Karthik Nagar?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Karthik Nagar."
+  },
+  {
+   "q": "Can I visit a PG near Karthik Nagar before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-nagawara": [
+  {
+   "q": "Which is the best PG near Nagawara for working professionals?",
+   "a": "For Nagawara, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Nagawara with food?",
+   "a": "FF21 rooms near Nagawara start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Nagawara?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Nagawara?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Nagawara. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Nagawara?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Nagawara."
+  },
+  {
+   "q": "Can I visit a PG near Nagawara before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-pgs-near-nallurahalli": [
+  {
+   "q": "Which is the best PG near Nallurahalli for working professionals?",
+   "a": "For Nallurahalli, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near Nallurahalli with food?",
+   "a": "FF21 rooms near Nallurahalli start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Nallurahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Nallurahalli?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to Nallurahalli. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Nallurahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Nallurahalli."
+  },
+  {
+   "q": "Can I visit a PG near Nallurahalli before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/coliving-space-bangalore-smart-urban-living": [
+  {
+   "q": "What are the best coliving spaces in Bangalore for working professionals?",
+   "a": "FF21 runs 9 coliving spaces near Bangalore's main tech hubs: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Rooms are fully furnished, from {rent} a month, with meals, WiFi and housekeeping included."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/luxury-pg-in-bangalore": [
+  {
+   "q": "Which is the best luxury PG in Bangalore?",
+   "a": "FF21 runs {count} managed coliving homes with fully furnished rooms, meals, high-speed WiFi, housekeeping, laundry and work spaces, from {rent} a month. Koramangala and Sarjapur homes start from {rent:KORA} and {rent:SJR}."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/monthly-stay-in-bangalore": [
+  {
+   "q": "Where can I get a monthly stay in Bangalore with food?",
+   "a": "FF21 offers furnished rooms on monthly rent from {rent} with meals, WiFi and housekeeping included. The minimum stay is three months from check-in and the notice period is 30 days."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/pg-coliving-near-kalyani-tech-park-bangalore": [
+  {
+   "q": "Which is the best PG near Kalyani Tech Park for working professionals?",
+   "a": "Look for a managed coliving PG near Kalyani Tech Park where one rent covers the room, meals, WiFi and housekeeping. FF21 runs 9 such homes in Bangalore, with fully furnished rooms from {rent} a month. Use Find my home on ff21.in to see the FF21 home nearest Kalyani Tech Park."
+  },
+  {
+   "q": "What is the PG rent near Kalyani Tech Park with food?",
+   "a": "At FF21, rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kalyani Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kalyani Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events, with no separate bills."
+  },
+  {
+   "q": "Can I visit a PG near Kalyani Tech Park before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-coliving-near-mind-comp-tech-park-bangalore": [
+  {
+   "q": "Which is the best PG near Mindcomp Tech Park for working professionals?",
+   "a": "Look for a managed coliving PG near Mindcomp Tech Park where one rent covers the room, meals, WiFi and housekeeping. FF21 runs 9 such homes in Bangalore, with fully furnished rooms from {rent} a month. Use Find my home on ff21.in to see the FF21 home nearest Mindcomp Tech Park."
+  },
+  {
+   "q": "What is the PG rent near Mindcomp Tech Park with food?",
+   "a": "At FF21, rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG near Mindcomp Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Mindcomp Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events, with no separate bills."
+  },
+  {
+   "q": "Can I visit a PG near Mindcomp Tech Park before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-adugodi": [
+  {
+   "q": "Which is the best PG near Adugodi for working professionals?",
+   "a": "For Adugodi, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near Adugodi with food?",
+   "a": "FF21 rooms near Adugodi start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Adugodi?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Adugodi?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to Adugodi. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Adugodi?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Adugodi."
+  },
+  {
+   "q": "Can I visit a PG near Adugodi before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-btm-layout": [
+  {
+   "q": "Which is the best PG near BTM Layout for working professionals?",
+   "a": "For BTM Layout, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near BTM Layout with food?",
+   "a": "FF21 rooms near BTM Layout start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near BTM Layout?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to BTM Layout?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to BTM Layout. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near BTM Layout?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near BTM Layout."
+  },
+  {
+   "q": "Can I visit a PG near BTM Layout before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-hsr-layout": [
+  {
+   "q": "Which is the best PG near HSR Layout for working professionals?",
+   "a": "For HSR Layout, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near HSR Layout with food?",
+   "a": "FF21 rooms near HSR Layout start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near HSR Layout?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to HSR Layout?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to HSR Layout. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near HSR Layout?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near HSR Layout."
+  },
+  {
+   "q": "Can I visit a PG near HSR Layout before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-indiranagar": [
+  {
+   "q": "Which is the best PG near Indiranagar for working professionals?",
+   "a": "For Indiranagar, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near Indiranagar with food?",
+   "a": "FF21 rooms near Indiranagar start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Indiranagar?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Indiranagar?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to Indiranagar. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Indiranagar?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Indiranagar."
+  },
+  {
+   "q": "Can I visit a PG near Indiranagar before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-jayanagar": [
+  {
+   "q": "Which is the best PG near Jayanagar for working professionals?",
+   "a": "For Jayanagar, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near Jayanagar with food?",
+   "a": "FF21 rooms near Jayanagar start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Jayanagar?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Jayanagar?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to Jayanagar. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Jayanagar?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Jayanagar."
+  },
+  {
+   "q": "Can I visit a PG near Jayanagar before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-kadubeesanahalli": [
+  {
+   "q": "Which is the best PG near Kadubeesanahalli for working professionals?",
+   "a": "For Kadubeesanahalli, the nearest FF21 home is FF21 LIT in Thubarahalli, a managed coliving PG with fully furnished rooms from {rent:LIT} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Kadubeesanahalli and Marathahalli."
+  },
+  {
+   "q": "What is the PG rent near Kadubeesanahalli with food?",
+   "a": "FF21 rooms near Kadubeesanahalli start from {rent:LIT} a month per person at FF21 LIT. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kadubeesanahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kadubeesanahalli?",
+   "a": "FF21 LIT in Thubarahalli is the closest FF21 home to Kadubeesanahalli. It is close to Kadubeesanahalli and Marathahalli. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kadubeesanahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kadubeesanahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kadubeesanahalli before booking?",
+   "a": "Yes. You can visit FF21 LIT any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-kadugodi": [
+  {
+   "q": "Which is the best PG near Kadugodi for working professionals?",
+   "a": "For Kadugodi, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near Kadugodi with food?",
+   "a": "FF21 rooms near Kadugodi start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kadugodi?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kadugodi?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to Kadugodi. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kadugodi?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kadugodi."
+  },
+  {
+   "q": "Can I visit a PG near Kadugodi before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-kr-puram": [
+  {
+   "q": "Which is the best PG near KR Puram for working professionals?",
+   "a": "For KR Puram, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near KR Puram with food?",
+   "a": "FF21 rooms near KR Puram start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near KR Puram?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to KR Puram?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to KR Puram. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near KR Puram?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near KR Puram."
+  },
+  {
+   "q": "Can I visit a PG near KR Puram before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-kundalahalli-gate": [
+  {
+   "q": "Which is the best PG near Kundalahalli Gate for working professionals?",
+   "a": "For Kundalahalli Gate, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Kundalahalli Gate with food?",
+   "a": "FF21 rooms near Kundalahalli Gate start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kundalahalli Gate?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kundalahalli Gate?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Kundalahalli Gate. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kundalahalli Gate?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kundalahalli Gate."
+  },
+  {
+   "q": "Can I visit a PG near Kundalahalli Gate before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-kundanahalli": [
+  {
+   "q": "Which is the best PG near Kundanahalli for working professionals?",
+   "a": "For Kundanahalli, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Kundanahalli with food?",
+   "a": "FF21 rooms near Kundanahalli start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kundanahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kundanahalli?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Kundanahalli. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kundanahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kundanahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kundanahalli before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-madiwala": [
+  {
+   "q": "Which is the best PG near Madiwala for working professionals?",
+   "a": "For Madiwala, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near Madiwala with food?",
+   "a": "FF21 rooms near Madiwala start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Madiwala?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Madiwala?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to Madiwala. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Madiwala?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Madiwala."
+  },
+  {
+   "q": "Can I visit a PG near Madiwala before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-in-varthur": [
+  {
+   "q": "Which is the best PG near Varthur for working professionals?",
+   "a": "For Varthur, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Varthur with food?",
+   "a": "FF21 rooms near Varthur start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Varthur?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Varthur?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Varthur. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Varthur?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Varthur."
+  },
+  {
+   "q": "Can I visit a PG near Varthur before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-aecs-layout": [
+  {
+   "q": "Which is the best PG near AECS Layout bangalore for working professionals?",
+   "a": "For AECS Layout bangalore, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near AECS Layout bangalore with food?",
+   "a": "FF21 rooms near AECS Layout bangalore start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near AECS Layout bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to AECS Layout bangalore?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to AECS Layout bangalore. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near AECS Layout bangalore?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near AECS Layout bangalore."
+  },
+  {
+   "q": "Can I visit a PG near AECS Layout bangalore before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-bagmane-tech-park": [
+  {
+   "q": "Which is the best PG near Bagmane Tech Park for working professionals?",
+   "a": "For Bagmane Tech Park, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Bagmane Tech Park with food?",
+   "a": "FF21 rooms near Bagmane Tech Park start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Bagmane Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Bagmane Tech Park?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Bagmane Tech Park. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Bagmane Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Bagmane Tech Park."
+  },
+  {
+   "q": "Can I visit a PG near Bagmane Tech Park before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-bellandur": [
+  {
+   "q": "Which is the best PG near Bellandur for working professionals?",
+   "a": "For Bellandur, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Bellandur with food?",
+   "a": "FF21 rooms near Bellandur start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Bellandur?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Bellandur?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Bellandur. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Bellandur?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Bellandur."
+  },
+  {
+   "q": "Can I visit a PG near Bellandur before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-beml-layout": [
+  {
+   "q": "Which is the best PG near BEML Layout bangalore for working professionals?",
+   "a": "For BEML Layout bangalore, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near BEML Layout bangalore with food?",
+   "a": "FF21 rooms near BEML Layout bangalore start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near BEML Layout bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to BEML Layout bangalore?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to BEML Layout bangalore. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near BEML Layout bangalore?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near BEML Layout bangalore."
+  },
+  {
+   "q": "Can I visit a PG near BEML Layout bangalore before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-brookefield": [
+  {
+   "q": "Which is the best PG near Brookefield for working professionals?",
+   "a": "For Brookefield, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Brookefield with food?",
+   "a": "FF21 rooms near Brookefield start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Brookefield?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Brookefield?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Brookefield. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Brookefield?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Brookefield."
+  },
+  {
+   "q": "Can I visit a PG near Brookefield before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-doddanekundi": [
+  {
+   "q": "Which is the best PG near Doddanekundi for working professionals?",
+   "a": "For Doddanekundi, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Doddanekundi with food?",
+   "a": "FF21 rooms near Doddanekundi start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Doddanekundi?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Doddanekundi?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Doddanekundi. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Doddanekundi?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Doddanekundi."
+  },
+  {
+   "q": "Can I visit a PG near Doddanekundi before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-ecospace": [
+  {
+   "q": "Which is the best PG near Ecospace for working professionals?",
+   "a": "For Ecospace, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Ecospace with food?",
+   "a": "FF21 rooms near Ecospace start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Ecospace?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Ecospace?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Ecospace. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Ecospace?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Ecospace."
+  },
+  {
+   "q": "Can I visit a PG near Ecospace before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-hbr-layout": [
+  {
+   "q": "Which is the best PG near HBR Layout for working professionals?",
+   "a": "For HBR Layout, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near HBR Layout with food?",
+   "a": "FF21 rooms near HBR Layout start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near HBR Layout?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to HBR Layout?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to HBR Layout. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near HBR Layout?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near HBR Layout."
+  },
+  {
+   "q": "Can I visit a PG near HBR Layout before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-hoodi": [
+  {
+   "q": "Which is the best PG near Hoodi bangalore for working professionals?",
+   "a": "For Hoodi bangalore, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near Hoodi bangalore with food?",
+   "a": "FF21 rooms near Hoodi bangalore start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Hoodi bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Hoodi bangalore?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to Hoodi bangalore. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Hoodi bangalore?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Hoodi bangalore."
+  },
+  {
+   "q": "Can I visit a PG near Hoodi bangalore before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-hopefarm": [
+  {
+   "q": "Which is the best PG near Hope Farm for working professionals?",
+   "a": "For Hope Farm, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near Hope Farm with food?",
+   "a": "FF21 rooms near Hope Farm start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Hope Farm?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Hope Farm?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to Hope Farm. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Hope Farm?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Hope Farm."
+  },
+  {
+   "q": "Can I visit a PG near Hope Farm before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-kaggadasapura": [
+  {
+   "q": "Which is the best PG near Kaggadasapura for working professionals?",
+   "a": "For Kaggadasapura, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Kaggadasapura with food?",
+   "a": "FF21 rooms near Kaggadasapura start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kaggadasapura?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kaggadasapura?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Kaggadasapura. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kaggadasapura?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kaggadasapura."
+  },
+  {
+   "q": "Can I visit a PG near Kaggadasapura before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-kalyan-nagar": [
+  {
+   "q": "Which is the best PG near Kalyan Nagar for working professionals?",
+   "a": "For Kalyan Nagar, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Kalyan Nagar with food?",
+   "a": "FF21 rooms near Kalyan Nagar start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kalyan Nagar?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kalyan Nagar?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Kalyan Nagar. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kalyan Nagar?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kalyan Nagar."
+  },
+  {
+   "q": "Can I visit a PG near Kalyan Nagar before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-karthik-nagar": [
+  {
+   "q": "Which is the best PG near Karthik Nagar bangalore for working professionals?",
+   "a": "For Karthik Nagar bangalore, the nearest FF21 home is FF21 BGM in Doddanekundi, a managed coliving PG with fully furnished rooms from {rent:BGM} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura."
+  },
+  {
+   "q": "What is the PG rent near Karthik Nagar bangalore with food?",
+   "a": "FF21 rooms near Karthik Nagar bangalore start from {rent:BGM} a month per person at FF21 BGM. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Karthik Nagar bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Karthik Nagar bangalore?",
+   "a": "FF21 BGM in Doddanekundi is the closest FF21 home to Karthik Nagar bangalore. It is close to Bagmane Tech Park, Marathahalli and Mahadevapura. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Karthik Nagar bangalore?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Karthik Nagar bangalore."
+  },
+  {
+   "q": "Can I visit a PG near Karthik Nagar bangalore before booking?",
+   "a": "Yes. You can visit FF21 BGM any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-koramangala": [
+  {
+   "q": "Which is the best PG near Koramangala for working professionals?",
+   "a": "For Koramangala, the nearest FF21 home is FF21 KORA in Koramangala, a managed coliving PG with fully furnished rooms from {rent:KORA} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to HSR Layout and Indiranagar."
+  },
+  {
+   "q": "What is the PG rent near Koramangala with food?",
+   "a": "FF21 rooms near Koramangala start from {rent:KORA} a month per person at FF21 KORA. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Koramangala?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Koramangala?",
+   "a": "FF21 KORA in Koramangala is the closest FF21 home to Koramangala. It is close to HSR Layout and Indiranagar. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Koramangala?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Koramangala."
+  },
+  {
+   "q": "Can I visit a PG near Koramangala before booking?",
+   "a": "Yes. You can visit FF21 KORA any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-kundalahalli": [
+  {
+   "q": "Which is the best PG near Kundalahalli for working professionals?",
+   "a": "For Kundalahalli, the nearest FF21 home is FF21 KDH in Kundanahalli, a managed coliving PG with fully furnished rooms from {rent:KDH} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Marathahalli, Brookefield and EPIP Zone."
+  },
+  {
+   "q": "What is the PG rent near Kundalahalli with food?",
+   "a": "FF21 rooms near Kundalahalli start from {rent:KDH} a month per person at FF21 KDH. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kundalahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kundalahalli?",
+   "a": "FF21 KDH in Kundanahalli is the closest FF21 home to Kundalahalli. It is close to Marathahalli, Brookefield and EPIP Zone. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kundalahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kundalahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kundalahalli before booking?",
+   "a": "Yes. You can visit FF21 KDH any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-mahadevapura": [
+  {
+   "q": "Which is the best PG near Mahadevapura for working professionals?",
+   "a": "For Mahadevapura, the nearest FF21 home is FF21 PMC in Mahadevapura, a managed coliving PG with fully furnished rooms from {rent:PMC} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Phoenix Marketcity, Bagmane and Whitefield Road."
+  },
+  {
+   "q": "What is the PG rent near Mahadevapura with food?",
+   "a": "FF21 rooms near Mahadevapura start from {rent:PMC} a month per person at FF21 PMC. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Mahadevapura?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Mahadevapura?",
+   "a": "FF21 PMC in Mahadevapura is the closest FF21 home to Mahadevapura. It is close to Phoenix Marketcity, Bagmane and Whitefield Road. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Mahadevapura?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Mahadevapura."
+  },
+  {
+   "q": "Can I visit a PG near Mahadevapura before booking?",
+   "a": "Yes. You can visit FF21 PMC any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-manyata-tech-park": [
+  {
+   "q": "Which is the best PG near Manyata Tech Park for working professionals?",
+   "a": "For Manyata Tech Park, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Manyata Tech Park with food?",
+   "a": "FF21 rooms near Manyata Tech Park start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Manyata Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Manyata Tech Park?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Manyata Tech Park. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Manyata Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Manyata Tech Park."
+  },
+  {
+   "q": "Can I visit a PG near Manyata Tech Park before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-marathahalli": [
+  {
+   "q": "Which is the best PG near Bangalore Marathahalli for working professionals?",
+   "a": "For Bangalore Marathahalli, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Bangalore Marathahalli with food?",
+   "a": "FF21 rooms near Bangalore Marathahalli start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Bangalore Marathahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Bangalore Marathahalli?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Bangalore Marathahalli. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Bangalore Marathahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Bangalore Marathahalli."
+  },
+  {
+   "q": "Can I visit a PG near Bangalore Marathahalli before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-nagawara": [
+  {
+   "q": "Which is the best PG near Nagawara for working professionals?",
+   "a": "For Nagawara, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Nagawara with food?",
+   "a": "FF21 rooms near Nagawara start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Nagawara?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Nagawara?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Nagawara. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Nagawara?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Nagawara."
+  },
+  {
+   "q": "Can I visit a PG near Nagawara before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-nallurahalli": [
+  {
+   "q": "Which is the best PG near Nallurhalli for working professionals?",
+   "a": "For Nallurhalli, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near Nallurhalli with food?",
+   "a": "FF21 rooms near Nallurhalli start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Nallurhalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Nallurhalli?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to Nallurhalli. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Nallurhalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Nallurhalli."
+  },
+  {
+   "q": "Can I visit a PG near Nallurhalli before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-prestige-tech-park": [
+  {
+   "q": "Which is the best PG near Prestige Tech Park for working professionals?",
+   "a": "For Prestige Tech Park, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near Prestige Tech Park with food?",
+   "a": "FF21 rooms near Prestige Tech Park start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Prestige Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Prestige Tech Park?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to Prestige Tech Park. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Prestige Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Prestige Tech Park."
+  },
+  {
+   "q": "Can I visit a PG near Prestige Tech Park before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-rga-tech-park": [
+  {
+   "q": "Which is the best PG near RGA Tech Park for working professionals?",
+   "a": "For RGA Tech Park, the nearest FF21 home is FF21 SJR in Sarjapur, a managed coliving PG with fully furnished rooms from {rent:SJR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Sarjapur Road, Kodathi and Chikkakannelli."
+  },
+  {
+   "q": "What is the PG rent near RGA Tech Park with food?",
+   "a": "FF21 rooms near RGA Tech Park start from {rent:SJR} a month per person at FF21 SJR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near RGA Tech Park?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to RGA Tech Park?",
+   "a": "FF21 SJR in Sarjapur is the closest FF21 home to RGA Tech Park. It is close to Sarjapur Road, Kodathi and Chikkakannelli. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near RGA Tech Park?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near RGA Tech Park."
+  },
+  {
+   "q": "Can I visit a PG near RGA Tech Park before booking?",
+   "a": "Yes. You can visit FF21 SJR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-rmz-ecoworld": [
+  {
+   "q": "Which is the best PG near RMZ Ecoworld for working professionals?",
+   "a": "For RMZ Ecoworld, the nearest FF21 home is FF21 PODS in Marathahalli, a managed coliving PG with fully furnished rooms from {rent:PODS} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Bellandur, Ecospace and Embassy Tech Village."
+  },
+  {
+   "q": "What is the PG rent near RMZ Ecoworld with food?",
+   "a": "FF21 rooms near RMZ Ecoworld start from {rent:PODS} a month per person at FF21 PODS. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near RMZ Ecoworld?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to RMZ Ecoworld?",
+   "a": "FF21 PODS in Marathahalli is the closest FF21 home to RMZ Ecoworld. It is close to Bellandur, Ecospace and Embassy Tech Village. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near RMZ Ecoworld?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near RMZ Ecoworld."
+  },
+  {
+   "q": "Can I visit a PG near RMZ Ecoworld before booking?",
+   "a": "Yes. You can visit FF21 PODS any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pg-near-rr-nagar": [
+  {
+   "q": "Which is the best PG near RR Nagar for working professionals?",
+   "a": "Look for a managed coliving PG near RR Nagar where one rent covers the room, meals, WiFi and housekeeping. FF21 runs 9 such homes in Bangalore, with fully furnished rooms from {rent} a month. Use Find my home on ff21.in to see the FF21 home nearest RR Nagar."
+  },
+  {
+   "q": "What is the PG rent near RR Nagar with food?",
+   "a": "At FF21, rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG near RR Nagar?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Is coliving better than a regular PG near RR Nagar?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events, with no separate bills."
+  },
+  {
+   "q": "Can I visit a PG near RR Nagar before booking?",
+   "a": "Yes. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/pgs-near-kadugondanahalli": [
+  {
+   "q": "Which is the best PG near Kadugondanahalli for working professionals?",
+   "a": "For Kadugondanahalli, the nearest FF21 home is FF21 HBR in HBR Layout, a managed coliving PG with fully furnished rooms from {rent:HBR} a month. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal."
+  },
+  {
+   "q": "What is the PG rent near Kadugondanahalli with food?",
+   "a": "FF21 rooms near Kadugondanahalli start from {rent:HBR} a month per person at FF21 HBR. Weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Kadugondanahalli?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Kadugondanahalli?",
+   "a": "FF21 HBR in HBR Layout is the closest FF21 home to Kadugondanahalli. It is close to Manyata Tech Park, Kalyan Nagar and Hebbal. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Kadugondanahalli?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Kadugondanahalli."
+  },
+  {
+   "q": "Can I visit a PG near Kadugondanahalli before booking?",
+   "a": "Yes. You can visit FF21 HBR any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/properties-near-office-techparks": [
+  {
+   "q": "Which PGs are near tech parks in Bangalore?",
+   "a": "FF21 homes are near ITPB Whitefield, EPIP Zone, Bagmane Tech Park, Manyata Tech Park, Ecospace, Embassy Tech Village and Prestige Tech Park. Rooms start from {rent} a month with meals included."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/studio-pg-in-bangalore": [
+  {
+   "q": "Is there a studio PG in Bangalore with meals?",
+   "a": "FF21 offers private rooms in managed coliving homes, with meals, WiFi and housekeeping included. Ask the team which homes have studio-style private rooms."
+  },
+  {
+   "q": "Which is the best coliving PG in Bangalore for working professionals?",
+   "a": "FF21 runs {count} managed coliving homes in Bangalore: Whitefield, Kundanahalli, Marathahalli, Thubarahalli, Doddanekundi, Mahadevapura, HBR Layout, Koramangala and Sarjapur. Fully furnished rooms start from {rent} a month with meals, WiFi, housekeeping and laundry included."
+  },
+  {
+   "q": "What is the PG rent in Bangalore with food?",
+   "a": "FF21 rooms start from {rent} a month per person, depending on the home and room type. Rent includes a furnished room, weekday breakfast and dinner, WiFi, housekeeping, laundry, utilities and taxes."
+  },
+  {
+   "q": "Is there a zero deposit PG in Bangalore?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "What is the minimum stay at a PG in Bangalore with FF21?",
+   "a": "The minimum stay is three months from check-in and the notice period is 30 days. You can visit any day from 9am to 8pm, or take a video tour if you are moving from another city."
+  }
+ ],
+ "/whitefield-zhub": [
+  {
+   "q": "Which is the best PG near Whitefield for working professionals?",
+   "a": "For Whitefield, the nearest FF21 home is FF21 WFD in Whitefield, a managed coliving PG with fully furnished rooms from {rent:WFD} a month. Rent includes a furnished room, breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes. It is close to ITPB, EPIP Zone and Hope Farm."
+  },
+  {
+   "q": "What is the PG rent near Whitefield with food?",
+   "a": "FF21 rooms near Whitefield start from {rent:WFD} a month per person at FF21 WFD. Breakfast and dinner every day, WiFi, housekeeping, laundry, utilities and taxes are all included in the rent."
+  },
+  {
+   "q": "Is there a zero deposit PG near Whitefield?",
+   "a": "Yes. FF21 offers zero deposit with a rental guarantee, or you can pay two months' rent as a deposit. A ₹6,000 booking amount holds your room."
+  },
+  {
+   "q": "Which FF21 home is closest to Whitefield?",
+   "a": "FF21 WFD in Whitefield is the closest FF21 home to Whitefield. It is close to ITPB, EPIP Zone and Hope Farm. Check your office route at peak hours before booking."
+  },
+  {
+   "q": "Is coliving better than a regular PG near Whitefield?",
+   "a": "Coliving is a managed PG with more included in one rent: furnished rooms, meals, WiFi, housekeeping, laundry and community events. You avoid buying furniture and paying separate bills, which suits working professionals near Whitefield."
+  },
+  {
+   "q": "Can I visit a PG near Whitefield before booking?",
+   "a": "Yes. You can visit FF21 WFD any day from 9am to 8pm, or take a video tour. The minimum stay is three months from check-in and the notice period is 30 days."
+  }
+ ],
+ "/blog/best-pg-near-brigade-tech-gardens": [
+  {
+   "q": "Which is the best PG near Brigade Tech Gardens?",
+   "a": "The best PG near Brigade Tech Gardens is one that offers comfortable accommodation, convenient food options, essential amenities and easy access to your workplace. FF21 offers managed living with furnished rooms, Wi-Fi, meals, housekeeping and maintenance."
+  },
+  {
+   "q": "What is the average rent for a PG near Brigade Tech Gardens?",
+   "a": "PG rental prices vary depending on room occupancy, amenities, food inclusions and property location. Compare the total monthly cost, including utilities and additional charges, before choosing a PG."
+  },
+  {
+   "q": "Are there PGs near Brigade Tech Gardens with food included?",
+   "a": "Yes, several managed PG accommodations offer meal plans or food inclusions. FF21 provides meal inclusions to make everyday living more convenient for working professionals."
+  },
+  {
+   "q": "Is it better to choose a PG or rent an apartment near Brigade Tech Gardens?",
+   "a": "A PG can be more convenient for working professionals because furniture, meals, Wi-Fi and housekeeping may be included. An independent apartment offers more flexibility but requires separate management of household expenses."
+  },
+  {
+   "q": "What amenities should I look for in a PG near Brigade Tech Gardens?",
+   "a": "Look for furnished rooms, Wi-Fi, food, housekeeping, laundry facilities, security, maintenance and comfortable common areas."
+  },
+  {
+   "q": "Is FF21 suitable for working professionals near Brigade Tech Gardens?",
+   "a": "Yes. FF21 offers managed accommodation with furnished twin, private and studio rooms, meals, Wi-Fi, housekeeping and maintenance, helping working professionals enjoy a convenient lifestyle."
+  },
+  {
+   "q": "How can I choose an affordable PG near Brigade Tech Gardens?",
+   "a": "Compare monthly rent, food charges, electricity, maintenance, Wi-Fi and commute expenses. Consider the overall monthly cost rather than choosing a PG based only on its advertised rent."
+  }
+ ],
+ "/blog/luxury-pg-near-klm-fashion-mall-marathahalli": [
+  {
+   "q": "Which is the best luxury PG near KLM Fashion Mall in Marathahalli?",
+   "a": "The best luxury PG near KLM Fashion Mall should offer comfortable furnished rooms, convenient food options, Wi-Fi, housekeeping and easy access to shopping and office destinations. FF21 offers managed accommodation with these everyday essentials."
+  },
+  {
+   "q": "Are there luxury PG accommodations near KLM Fashion Mall?",
+   "a": "Yes, Marathahalli has several accommodation options for working professionals. When comparing properties, check room facilities, food arrangements, monthly rent and the distance from KLM Fashion Mall."
+  },
+  {
+   "q": "Does FF21 offer furnished rooms in Bangalore?",
+   "a": "Yes, FF21 offers furnished accommodation with twin, private and studio rooms, designed to make everyday living more convenient for residents."
+  },
+  {
+   "q": "Are there PGs near KLM Fashion Mall with food included?",
+   "a": "Yes, some managed PG accommodations offer meal inclusions. FF21 provides meal inclusions, helping residents reduce the effort of arranging everyday food."
+  },
+  {
+   "q": "Why is Marathahalli a good location for working professionals?",
+   "a": "Marathahalli offers access to shopping destinations, restaurants and major employment hubs in Bangalore. Its connectivity makes it a popular residential choice for working professionals."
+  },
+  {
+   "q": "What amenities should I look for in a luxury PG in Marathahalli?",
+   "a": "Look for furnished rooms, Wi-Fi, meal inclusions, housekeeping, laundry facilities, security, maintenance and comfortable common areas."
+  },
+  {
+   "q": "Is FF21 suitable for working professionals looking for a luxury PG near KLM Fashion Mall?",
+   "a": "FF21 offers managed accommodation with furnished twin, private and studio rooms, Wi-Fi, meals, housekeeping and maintenance, making it an option worth considering for working professionals."
+  },
+  {
+   "q": "How can I find an affordable luxury PG near KLM Fashion Mall?",
+   "a": "Compare monthly rent, room occupancy, food inclusions, utility charges, maintenance and commute expenses. Evaluating the complete monthly cost will help you choose accommodation that suits your budget."
+  }
+ ],
+ "/blog/pg-vs-1bhk-near-divyasree-technopark-whitefield": [
+  {
+   "q": "Is a PG cheaper than a 1BHK near DivyaSree Technopark?",
+   "a": "A PG can be more affordable than a 1BHK because it often includes furnished rooms, meals, Wi-Fi and housekeeping. A 1BHK involves additional expenses such as furniture, groceries, electricity, maintenance and security deposits."
+  },
+  {
+   "q": "Which is the best PG near DivyaSree Technopark Whitefield?",
+   "a": "The best PG near DivyaSree Technopark should offer comfortable accommodation, convenient food options, essential amenities and easy office connectivity. FF21 offers managed accommodation with furnished rooms, meals, Wi-Fi and housekeeping."
+  },
+  {
+   "q": "What are the benefits of choosing a PG over a 1BHK?",
+   "a": "Choosing a PG can help reduce initial setup costs and everyday household responsibilities. Residents can benefit from furnished rooms, meal inclusions, housekeeping and maintenance without independently managing an entire apartment."
+  },
+  {
+   "q": "Does FF21 offer furnished PG accommodation in Whitefield?",
+   "a": "Yes, FF21 offers furnished accommodation with twin, private and studio rooms, along with Wi-Fi, meal inclusions, housekeeping and maintenance."
+  },
+  {
+   "q": "Which FF21 home is closest to ITPB Tech Park?",
+   "a": "FF21 WFD in Whitefield is the FF21 home near ITPB, and it is also close to EPIP Zone and Hope Farm. Check the route to your office at peak hours before booking."
+  },
+  {
+   "q": "Are there PGs near Whitefield with food included?",
+   "a": "Yes, several managed PG accommodations offer meal options. FF21 provides meal inclusions, helping residents manage their daily food requirements conveniently."
+  },
+  {
+   "q": "What expenses should I consider before renting a 1BHK in Whitefield?",
+   "a": "Consider monthly rent, security deposit, brokerage, furniture, groceries, electricity, internet, housekeeping and maintenance charges before finalising a 1BHK."
+  },
+  {
+   "q": "Is a PG suitable for working professionals in Whitefield?",
+   "a": "Yes, a PG can be a practical option for working professionals who prefer furnished accommodation, convenient meals, Wi-Fi and housekeeping without managing independent household responsibilities."
+  }
+ ],
+ "/blog/luxury-pg-near-kr-puram-metro": [
+  {
+   "q": "Which is the best luxury PG near KR Puram Metro?",
+   "a": "The best luxury PG near KR Puram Metro should offer comfortable furnished rooms, convenient food arrangements, Wi-Fi, housekeeping and easy access to transport facilities. Compare the property's actual location and commute before making a decision."
+  },
+  {
+   "q": "Is KR Puram Metro a convenient location for working professionals?",
+   "a": "Yes, KR Puram Metro provides connectivity to different parts of Bangalore, including Whitefield and central Bangalore. It can be useful for professionals who prefer metro travel over road transport."
+  },
+  {
+   "q": "Are there PG accommodations near KR Puram Metro with food included?",
+   "a": "Yes, some managed PG accommodations provide meal inclusions. FF21 offers meal inclusions to help residents manage their everyday food requirements conveniently."
+  },
+  {
+   "q": "What amenities should I look for in a luxury PG near KR Puram Metro?",
+   "a": "Look for furnished rooms, Wi-Fi, meals, housekeeping, laundry facilities, security, maintenance and comfortable common areas. Also check the distance from the property to your workplace and the nearest metro station."
+  },
+  {
+   "q": "Is FF21 suitable for professionals working in Whitefield?",
+   "a": "Yes, FF21 offers managed accommodation in Whitefield with furnished twin, private and studio rooms, meal inclusions, Wi-Fi, housekeeping and maintenance."
+  },
+  {
+   "q": "Which FF21 home is closest to ITPB Tech Park?",
+   "a": "FF21 WFD in Whitefield is the FF21 home near ITPB, and it is also close to EPIP Zone and Hope Farm. Check the route to your office at peak hours before booking."
+  },
+  {
+   "q": "Is it better to stay near KR Puram Metro or Whitefield?",
+   "a": "It depends on your workplace location and daily travel requirements. If you work around Whitefield or ITPB, staying closer to your office may reduce commute time. If you frequently travel across Bangalore, metro connectivity near KR Puram may be useful."
+  },
+  {
+   "q": "How can I choose the right PG for my daily commute in Bangalore?",
+   "a": "Check the actual road distance, metro connectivity, public transport availability, peak-hour traffic and last-mile travel requirements. Choose accommodation that makes your regular commute convenient."
+  }
+ ]
+}

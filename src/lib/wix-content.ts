@@ -4,6 +4,7 @@ import blogData from "@/content/wix/blog.json";
 import landingData from "@/content/wix/landing.json";
 import metaData from "@/content/wix/meta.json";
 import areaSeoData from "@/content/seo/area-pages.json";
+import december2026 from "@/content/blog/december-2026.json";
 import { homesNear, places, properties, rentAt, rentShown, roomKinds, type Property } from "./properties";
 import { inr, rent } from "./site";
 
@@ -192,7 +193,10 @@ const underBlog = (a: Article): Article => {
 };
 const blogPaths = new Set(allPosts.filter((a) => a.path.startsWith("/blog/")).map((a) => a.path));
 const posts = allPosts.filter((a) => !(a.path.startsWith("/post/") && blogPaths.has(underBlog(a).path))).map(underBlog);
-export const articles = posts.filter((a) => !takenDown.has(a.path)).map((a) => {
+// Posts written for the new site (House of ALT, Dec 2026), with FF21's own
+// photos; they skip the Wix clean-up above.
+const newPosts = december2026 as unknown as Article[];
+export const articles = [...posts.filter((a) => !takenDown.has(a.path) && !newPosts.some((n) => n.path === a.path)).map((a) => {
   const blocks = withFixes(withAlts(a.blocks.filter((b) => !(b.t === "img" && retired.has(b.id)))), null);
   const image = a.image && retired.has(a.image) ? firstPhoto(blocks) : a.image;
   return {
@@ -200,7 +204,7 @@ export const articles = posts.filter((a) => !takenDown.has(a.path)).map((a) => {
     blocks: blocks.map((b) => (b.t === "img" ? { ...b, id: local(b.id) } : b)),
     image: image ? local(image) : image,
   };
-});
+}), ...newPosts];
 // Titles and descriptions of Wix pages the new site has its own version of.
 export const wixMeta = metaData as unknown as Record<string, { title: string; description?: string | null }>;
 
@@ -448,3 +452,18 @@ export function seoOf(l: Landing): { title: string; description: string | null; 
   };
   return { title: fill(plan.title), description: fill(plan.description), h1: fill(plan.h1) };
 }
+
+// A Wix FAQ block in an area page's copy ("FAQs" up to the next heading of
+// its level or higher). It comes out where the page has its own FAQs, so no
+// page shows two sets.
+export function withoutWixFaq(blocks: Block[]): Block[] {
+  let skipping: "h2" | "h3" | null = null;
+  return blocks.filter((b) => {
+    if (b.t === "h2" || b.t === "h3") {
+      if (skipping && (b.t === "h2" || skipping === "h3")) skipping = null;
+      if (/^\s*(faqs?|frequently asked questions?)\s*:?\s*$/i.test(b.h.replace(/<[^>]+>/g, ""))) skipping = b.t;
+    }
+    return !skipping;
+  });
+}
+
