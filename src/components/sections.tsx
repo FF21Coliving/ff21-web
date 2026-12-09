@@ -20,7 +20,8 @@ import {
 } from "lucide-react";
 import Image from "next/image";
 import Link from "@/components/link";
-import { amenities, faqs, steps, testimonials, type AmenityIcon } from "@/lib/content";
+import { amenities, faqs, stories, steps, testimonials, type AmenityIcon } from "@/lib/content";
+import type { FaqItem } from "@/lib/faqs";
 import { photos, type Photo as PhotoType } from "@/lib/photos";
 import { properties, roomKindLabels, type RoomKind } from "@/lib/properties";
 import { rent, site, terms, whatsappLink } from "@/lib/site";
@@ -762,13 +763,15 @@ export function Reviews() {
 
 /* ---------------------------------------------------------------- questions */
 
-export function Faq() {
+// Answers are in the page's HTML even while closed, so search engines and AI
+// tools read them. Each question is a heading under the section's H2.
+export function Faq({ items = faqs }: { items?: FaqItem[] } = {}) {
   return (
     <div className="space-y-3">
-      {faqs.map((f, i) => (
+      {items.map((f, i) => (
         <details key={f.q} open={i === 0} className="group rounded-2xl bg-mist transition-colors duration-300 open:bg-blue-50 hover:bg-blue-50">
           <summary className="flex cursor-pointer list-none items-center justify-between gap-6 px-6 py-5 text-[17px] font-semibold text-ink md:px-7 md:text-[18px] [&::-webkit-details-marker]:hidden">
-            {f.q}
+            <h3 className="font-sans">{f.q}</h3>
             <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-surface text-ink transition-colors duration-300 group-open:bg-blue group-open:text-on-blue">
               <Plus aria-hidden className="h-4 w-4 transition-transform duration-300 group-open:rotate-45" />
             </span>
@@ -807,6 +810,78 @@ export function VisitInvite({ photo = photos.rooftopDusk }: { photo?: PhotoType 
             <MessageCircle aria-hidden className="h-5 w-5" />
             WhatsApp us
           </TrackedLink>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// A page's FAQs, from House of ALT's FAQ handover (Dec 2026), laid out like
+// the homepage's: the heading stays in view while the questions scroll.
+export function FaqSection({ items }: { items: FaqItem[] }) {
+  if (!items.length) return null;
+  return (
+    <section id="faq" aria-labelledby="faq-title" className={`${container} scroll-mt-24 ${sectionY}`}>
+      <div className="grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-20">
+        <div className="lg:sticky lg:top-32 lg:self-start">
+          <SectionHeader
+            id="faq-title"
+            eyebrow="Questions"
+            title={
+              <>
+                Frequently asked <Accent>questions</Accent>.
+              </>
+            }
+            lead="In plain words. Anything else, ask us on WhatsApp."
+          />
+        </div>
+        <Faq items={items} />
+      </div>
+    </section>
+  );
+}
+
+// What residents say, for an area page, laid out like the review rows on
+// other coliving sites (a scrolling row of cards; Madhvik's reference, Dec
+// 2026): the words of residents of the page's own homes first (from their
+// video stories), then FF21's resident quotes. Only real residents' words;
+// no star ratings or dates until there are real reviews that carry them, and
+// no review markup.
+const avatarTones = ["bg-blue text-on-blue", "bg-sun text-ink", "bg-blue-100 text-blue-ink", "bg-ink text-white"];
+export function ResidentWords({ homes, limit = 8 }: { homes: string[]; limit?: number }) {
+  const own = homes.flatMap((code) => stories.filter((s) => s.home === code && !s.note?.startsWith("after a visit")));
+  const words = [
+    ...own.map((s) => ({ key: s.id, quote: s.quote, name: s.name, note: s.note ? s.note[0].toUpperCase() + s.note.slice(1) : "FF21 resident" })),
+    ...testimonials.map((t) => ({ key: t.name, quote: t.quote, name: t.name, note: "FF21 resident" })),
+  ].slice(0, limit);
+  return (
+    <section aria-labelledby="residents-title" className={`${container} pb-16 md:pb-20`}>
+      <h2 id="residents-title" className="font-display text-[22px] font-bold tracking-[-0.02em] text-ink md:text-[26px]">
+        What our residents say
+      </h2>
+      <div className="mt-5 rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-surface p-4 md:p-5">
+        <ul className="no-scrollbar -mx-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-4 md:-mx-5 md:px-5">
+          {words.map((w, i) => (
+            <li key={w.key} className="w-[82%] shrink-0 snap-start rounded-2xl bg-surface p-5 shadow-[0_1px_2px_rgb(12_24_26/0.06)] sm:w-[340px]">
+              <figure>
+                <figcaption className="flex items-center gap-3">
+                  <span aria-hidden className={`grid h-11 w-11 shrink-0 place-items-center rounded-full text-[16px] font-bold ${avatarTones[i % avatarTones.length]}`}>
+                    {w.name.charAt(0)}
+                  </span>
+                  <span>
+                    <span className="block text-[15.5px] font-semibold text-ink">{w.name}</span>
+                    <span className="block text-[13.5px] text-ink-3">{w.note}</span>
+                  </span>
+                </figcaption>
+                <blockquote className="mt-4 text-[15.5px] leading-[25px] text-ink-2">{w.quote}</blockquote>
+              </figure>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-4 border-t border-blue-100 pt-4">
+          <Link href="/#reviews" className="text-[15px] font-semibold text-blue-ink transition-colors hover:text-ink">
+            Read more from FFers
+          </Link>
         </div>
       </div>
     </section>

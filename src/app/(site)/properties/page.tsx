@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "@/components/link";
 import { HomesExplorer } from "@/components/homes-explorer";
-import { Accent, Eyebrow, FindHomeBand, IncludedTags, WhoLivesHere } from "@/components/sections";
+import { Accent, Eyebrow, FaqSection, FindHomeBand, IncludedTags, WhoLivesHere } from "@/components/sections";
+import { faqSchema, faqsFor } from "@/lib/faqs";
 import { container, lead, listingTitle, pageTitle } from "@/components/ui";
 import { breadcrumbs, homesList, ldScript } from "@/lib/schema";
 import { properties } from "@/lib/properties";
@@ -18,7 +19,7 @@ export const metadata: Metadata = {
 export default function PropertiesPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], ["Homes", "/properties"]]), homesList()] })} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], ["Homes", "/properties"]]), homesList(), faqSchema(faqsFor("/properties"))] })} />
       <section className={`${container} pb-20 pt-10 md:pb-28 md:pt-14`}>
         <Eyebrow as="h1">FF21 Coliving Homes Across Bangalore</Eyebrow>
         <p className={`rise mt-5 ${pageTitle}`}>
@@ -51,6 +52,7 @@ export default function PropertiesPage() {
             ))}
         </ul>
       </section>
+      <FaqSection items={faqsFor("/properties")} />
       <FindHomeBand />
     </>
   );

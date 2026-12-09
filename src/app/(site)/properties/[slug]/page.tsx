@@ -8,7 +8,8 @@ import { BookingCard } from "@/components/booking-card";
 import { HomeCard } from "@/components/home-card";
 import { PhotoGrid } from "@/components/photo-grid";
 import { highlightIcons, included, roomIcons, termIcons } from "@/components/icons";
-import { Accent, AmenityList, Reviews, SectionHeader } from "@/components/sections";
+import { Accent, AmenityList, FaqSection, Reviews, SectionHeader } from "@/components/sections";
+import { faqSchema, faqsFor } from "@/lib/faqs";
 import { SectionNav } from "@/components/section-nav";
 import { StoryVideos } from "@/components/story-videos";
 import { ShareButton } from "@/components/share-button";
@@ -84,6 +85,7 @@ function jsonLd(p: Property) {
           { "@type": "ListItem", position: 2, name: `FF21 ${p.code}`, item: url },
         ],
       },
+      ...(faqsFor(`/properties/${p.slug}`).length ? [faqSchema(faqsFor(`/properties/${p.slug}`))] : []),
     ],
   };
 }
@@ -369,6 +371,8 @@ export default async function PropertyPage({ params }: PageProps<"/properties/[s
           <Reviews />
         </div>
       </section>
+
+      <FaqSection items={faqsFor(`/properties/${p.slug}`)} />
 
       <section aria-labelledby="more" className={`cv-auto ${container} pb-28 md:pb-24`}>
         <SectionHeader id="more" eyebrow="Keep exploring" title={`More PGs and coliving near ${zone.label}.`} lead="And across Bangalore." />

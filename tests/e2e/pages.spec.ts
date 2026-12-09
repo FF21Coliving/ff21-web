@@ -4,6 +4,8 @@ import { stories, storiesFor } from "../../src/lib/content";
 import { photos } from "../../src/lib/photos";
 import { getProperty, highestShownRent, properties, rentAt, rentShown, shownRooms } from "../../src/lib/properties";
 import landing from "../../src/content/wix/landing.json";
+import faqData from "../../src/content/seo/faqs.json";
+import december from "../../src/content/blog/december-2026.json";
 import { prices } from "../../src/lib/site";
 
 // @smoke tests are read-only and also run against the live site after every
@@ -313,6 +315,55 @@ test("home and homepage headings name what each section is about", async ({ requ
   expect(await headings("/properties")).toContain("h1 FF21 Coliving Homes Across Bangalore");
   const page = await (await request.get("/properties/kdh-kundanahalli")).text();
   expect(page).toContain(`<title>FF21 KDH: Coliving PG in Kundanahalli, Bangalore | ${rentAt(getProperty("kdh-kundanahalli")!)}</title>`);
+});
+
+// House of ALT's FAQs (Dec 2026): on every page they were written for, shown
+// in the HTML as an H2 with each question an H3, with one FAQPage block that
+// says the same, word for word; rents filled in; WFD's meals every day.
+test("pages show their FAQs, and their FAQ schema matches @smoke", async ({ request }) => {
+  const unescape = (s: string) => s.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&#x27;|&apos;/g, "'").replace(/&quot;/g, '"').trim();
+  for (const path of Object.keys(faqData)) {
+    const html = await (await request.get(path)).text();
+    const shown = [...html.matchAll(/<h3 class="font-sans">([\s\S]*?)<\/h3>/g)].map((m) => unescape(m[1]));
+    expect(html, path).toContain('id="faq-title"');
+    const blocks = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+    const faqPages = blocks.flatMap((b) => (b["@graph"] ?? [b]).filter((n: { "@type": string }) => n["@type"] === "FAQPage"));
+    expect(faqPages, path).toHaveLength(1);
+    const questions = faqPages[0].mainEntity.map((q: { name: string }) => q.name);
+    expect(questions, path).toEqual(shown);
+    const answers = faqPages[0].mainEntity.map((q: { acceptedAnswer: { text: string } }) => q.acceptedAnswer.text).join(" ");
+    expect(answers, path).not.toMatch(/[{}]|50 metres|double occupancy/);
+    for (const a of faqPages[0].mainEntity) expect(html, `${path}: ${a.name}`).toContain(a.acceptedAnswer.text.replace(/&/g, "&amp;").replace(/'/g, "&#x27;").replace(/"/g, "&quot;"));
+  }
+  const wfd = await (await request.get("/properties/wfd-whitefield")).text();
+  expect(wfd.match(/<section id="faq"[\s\S]*?<\/section>/)![0]).not.toMatch(/weekday/i);
+  expect(Object.keys(faqData).length).toBeGreaterThan(85);
+});
+
+// Area pages carry residents' own words, their homes' residents first, and
+// no made-up ratings (Dec 2026).
+test("area pages show what residents say, from the page's own homes first", async ({ request }) => {
+  const html = await (await request.get("/coliving-near-koramangala")).text();
+  const section = html.match(/<section aria-labelledby="residents-title"[\s\S]*?<\/section>/)![0];
+  expect(section).toContain("What our residents say");
+  expect(section.indexOf("Muskan")).toBeGreaterThan(-1);
+  expect(section.indexOf("Muskan")).toBeLessThan(section.indexOf("Nithees Balaji"));
+  expect(html).not.toMatch(/AggregateRating|"@type":"Review"/);
+});
+
+// December 2026's posts load with their own photo, their FAQs and nothing the
+// site couldn't stand behind.
+test("December posts load with FF21's photos and their FAQs", async ({ request }) => {
+  for (const post of december) {
+    const res = await request.get(post.path);
+    expect(res.status(), post.path).toBe(200);
+    const html = await res.text();
+    expect(html, post.path).toContain(`<title>${post.title.replace(/&/g, "&amp;")}</title>`);
+    expect(html, post.path).toContain(post.image);
+    expect(html, post.path).not.toMatch(/wixstatic|50 metres|double occupancy/);
+  }
+  const blog = await (await request.get("/blog")).text();
+  for (const post of december) expect(blog, post.path).toContain(post.url);
 });
 
 test("search basics: title, description, canonical @smoke", async ({ page }) => {
