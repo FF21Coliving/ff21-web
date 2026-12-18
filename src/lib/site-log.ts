@@ -16,6 +16,9 @@ type LogEvent = {
   source?: string;
   medium?: string;
   campaign?: string;
+  // Only to tell a Meta ad visit (its ids sit here) from other tagged links.
+  content?: string;
+  term?: string;
   click?: "gclid" | "fbclid";
   first?: boolean; // the visit's first page: where it came from
   at: string;
@@ -126,6 +129,8 @@ export function logView(path: string) {
     view.source = url.searchParams.get("utm_source")?.slice(0, 100) ?? undefined;
     view.medium = url.searchParams.get("utm_medium")?.slice(0, 100) ?? undefined;
     view.campaign = url.searchParams.get("utm_campaign")?.slice(0, 150) ?? undefined;
+    view.content = url.searchParams.get("utm_content")?.slice(0, 150) ?? undefined;
+    view.term = url.searchParams.get("utm_term")?.slice(0, 150) ?? undefined;
     view.click = url.searchParams.has("gclid") || url.searchParams.has("gbraid") || url.searchParams.has("wbraid") ? "gclid" : url.searchParams.has("fbclid") ? "fbclid" : undefined;
   }
   push(view);

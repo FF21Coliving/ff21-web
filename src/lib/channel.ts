@@ -12,11 +12,19 @@ const SOCIAL: [RegExp, string][] = [
 
 // Where a visit came from, from its first page: an ad click id or campaign
 // tags first, then the site that linked here, else Direct.
-export function channelOf(e: { ref?: string; source?: string; medium?: string; click?: string }): string {
+// Meta's ad, ad set and campaign ids are long numbers (1202…). Meta ad links
+// that carry one are ads, even when the medium holds the campaign's name, like
+// "HOA | Retargeting | Overall" (18 Dec 2026: ~355 leads a month had been
+// counted as "Tagged link" and sent to Zoho as "Website").
+const META_ID = /^\d{15,}$/;
+
+export function channelOf(e: { ref?: string; source?: string; medium?: string; click?: string; ids?: (string | undefined)[] }): string {
   const src = (e.source ?? "").toLowerCase();
   const med = (e.medium ?? "").toLowerCase();
   const ref = (e.ref ?? "").toLowerCase();
-  const paid = /cpc|ppc|paid|ads?$|display|cpm/.test(med);
+  const metaSource = /facebook|instagram|meta|^(fb|ig)$/.test(src);
+  const metaAdId = metaSource && (e.ids ?? []).some((v) => META_ID.test((v ?? "").trim()));
+  const paid = /cpc|ppc|paid|ads?$|display|cpm/.test(med) || metaAdId;
   if (e.click === "gclid" || (paid && /google|adwords|youtube/.test(src))) return "Google Ads";
   if ((e.click === "fbclid" && paid) || (paid && /facebook|instagram|meta|^(fb|ig)$/.test(src))) return "Meta Ads";
   if (paid) return "Other ads";

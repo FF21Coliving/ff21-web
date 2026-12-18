@@ -287,7 +287,7 @@ export function utmOf(a: Attribution | undefined) {
 export function leadChannel(a: Attribution | undefined): string {
   const t = campaignTouch(a);
   if (!t) return "Direct";
-  return channelOf({ ref: t.referrer, source: t.utm_source, medium: t.utm_medium, click: googleClick(t) ? "gclid" : t.fbclid ? "fbclid" : undefined });
+  return channelOf({ ref: t.referrer, source: t.utm_source, medium: t.utm_medium, click: googleClick(t) ? "gclid" : t.fbclid ? "fbclid" : undefined, ids: [t.utm_campaign, t.utm_content, t.utm_term] });
 }
 
 // Zoho's Lead Source for a website lead (Madhvik, 28 Oct 2026): a tracked ad

@@ -46,6 +46,19 @@ test.describe("Lead attribution", () => {
     expect(inferSource(iphone)).toBe("Google");
   });
 
+  test("Meta ad links count as Meta Ads when the medium is the campaign's name", () => {
+    // How FF21's Meta ads were tagged in Dec 2026: the medium holds the campaign
+    // name and Meta's numeric ids sit in the campaign, content or term.
+    expect(channelOf({ source: "meta", medium: "HOA | Retargeting | Overall", click: "fbclid", ids: ["120250999124380307", "Testimonial 2", "120250999124300307"] })).toBe("Meta Ads");
+    expect(channelOf({ source: "meta", medium: "HOA | Conversion | Z-Hub_23Aug", ids: ["Z-Hub | Open Targeting_26Nov", "120251000034720307"] })).toBe("Meta Ads");
+    const retargeting = { first: { ts: 1, utm_source: "meta", utm_medium: "HOA | Retargeting | Overall", utm_campaign: "120250999124380307", utm_content: "Testimonial 2", fbclid: "x" } };
+    expect(leadSourceFor(retargeting, undefined, "Website")).toBe("Meta Ads");
+    // Not ads: Instagram's bio link, a short number, or a non-Meta source with a long id.
+    expect(channelOf({ source: "ig", medium: "social", ids: [undefined, "link_in_bio"] })).toBe("Instagram");
+    expect(channelOf({ source: "meta", medium: "post", ids: ["2026"] })).toBe("Tagged link");
+    expect(channelOf({ source: "newsletter", medium: "email", ids: ["120250999124380307"] })).toBe("Email");
+  });
+
   test("only Meta's own sources count as Meta Ads", () => {
     expect(channelOf({ source: "digital", medium: "cpc" })).toBe("Other ads");
     expect(channelOf({ source: "ig", medium: "paid" })).toBe("Meta Ads");
