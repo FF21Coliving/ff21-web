@@ -16,6 +16,8 @@ type In = {
   source?: unknown;
   medium?: unknown;
   campaign?: unknown;
+  content?: unknown;
+  term?: unknown;
   click?: unknown;
   at?: unknown;
   first?: unknown;
@@ -61,7 +63,7 @@ export async function POST(request: Request) {
       channel: undefined as string | undefined,
     };
     if (out.kind === "view" && e.first === true) {
-      out.channel = channelOf({ ref: out.ref, source: out.source, medium: out.medium, click: str(e.click, 10) });
+      out.channel = channelOf({ ref: out.ref, source: out.source, medium: out.medium, click: str(e.click, 10), ids: [out.campaign, str(e.content, 150), str(e.term, 150)] });
     }
     return out;
   });
