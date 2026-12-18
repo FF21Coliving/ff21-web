@@ -7,8 +7,8 @@ import { whatsappLink } from "@/lib/site";
 import { TrackedLink } from "./tracked-link";
 
 // Phones keep the two main actions within thumb reach: Find my home big and
-// bold, WhatsApp a round icon beside it (Madhvik, 28 Oct 2026). Home pages
-// show their own booking bar instead.
+// bold, WhatsApp a round icon beside it in the same green (Madhvik, 28 Oct
+// and 18 Dec 2026). Home pages show their own booking bar instead.
 export function MobileBar() {
   const pathname = usePathname();
   if (/^\/properties\/[^/]+$/.test(pathname)) return null;
@@ -21,7 +21,7 @@ export function MobileBar() {
           params={{ placement: "mobile_bar", page: pathname }}
           href={whatsappLink("Hi FF21! I'd like to know more about your homes.")}
           aria-label="WhatsApp FF21"
-          className="grid h-14 w-14 shrink-0 place-items-center rounded-full border border-line-soft text-ink"
+          className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-blue text-on-blue shadow-md"
         >
           <MessageCircle aria-hidden className="h-6 w-6" />
         </TrackedLink>
