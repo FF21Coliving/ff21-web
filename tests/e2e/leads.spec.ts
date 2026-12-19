@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
-import { metaCalls } from "../../src/lib/meta-events";
+import { metaCalls, openaiCalls } from "../../src/lib/meta-events";
 
 // The lead form is the site's job. These run only on our own build (never
 // against the live site): there LEADS_MODE is unset, so leads are checked
@@ -210,6 +210,12 @@ test("Meta gets FindHome_SaveContinue only with a saved lead, under its id", () 
   expect(metaCalls("contact_lead", { form: "find-my-home", lead_id: "abc" })).toEqual([["trackCustom", "FindHome_SaveContinue", { form: "find-my-home" }, { eventID: "abc" }]]);
   expect(metaCalls("generate_lead", { form: "find-my-home" })).toEqual([["track", "Lead", { form: "find-my-home" }]]);
   for (const event of ["form_start", "find_home_step", "video_play"] as const) expect(metaCalls(event)).toEqual([]);
+});
+
+// ChatGPT Ads (OpenAI) counts the same saved lead, at the same moment (19 Dec 2026).
+test("OpenAI's pixel gets lead_created only with a saved lead", () => {
+  expect(openaiCalls("contact_lead")).toEqual([["measure", "lead_created", { type: "customer_action" }]]);
+  for (const event of ["generate_lead", "form_start", "find_home_step", "whatsapp_click", "video_play"] as const) expect(openaiCalls(event)).toEqual([]);
 });
 
 test("Save & continue with errors on the page counts nothing", async ({ page }) => {

@@ -10,6 +10,23 @@ const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
 const ga4Id = process.env.NEXT_PUBLIC_GA4_ID;
 const adsId = process.env.NEXT_PUBLIC_GADS_ID;
 const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+// ChatGPT Ads (OpenAI) pixel, added 19 Dec 2026. Pixel ids are public.
+const openaiPixelId = process.env.NEXT_PUBLIC_OPENAI_PIXEL_ID ?? "7GtxVK69byUn31WtVsNAMd";
+
+// OpenAI's own snippet, at the top of <head> on every page as OpenAI asks. It
+// only queues calls and adds its script async, so it doesn't slow the page.
+// Like the Meta Pixel, it loads only in "direct" mode (the live site).
+export function OpenAIPixel() {
+  if (mode !== "direct" || !openaiPixelId) return null;
+  return (
+    <script
+      id="openai-pixel"
+      dangerouslySetInnerHTML={{
+        __html: `!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"${openaiPixelId}"});`,
+      }}
+    />
+  );
+}
 
 export function Analytics() {
   if (mode === "gtm" && gtmId) {

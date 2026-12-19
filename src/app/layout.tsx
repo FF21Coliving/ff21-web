@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Inter, Instrument_Serif } from "next/font/google";
-import { Analytics } from "@/components/analytics";
+import { Analytics, OpenAIPixel } from "@/components/analytics";
 import { AttributionCapture } from "@/components/attribution-capture";
 import { SiteTracker } from "@/components/site-tracker";
 import { ogImage, photos } from "@/lib/photos";
@@ -54,6 +54,9 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-IN" className={`${display.variable} ${text.variable} ${serif.variable}`}>
+      <head>
+        <OpenAIPixel />
+      </head>
       <body className="min-h-dvh bg-surface text-ink">
         {children}
         <AttributionCapture />
