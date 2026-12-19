@@ -1,6 +1,6 @@
 "use client";
 
-import { metaCalls } from "./meta-events";
+import { metaCalls, openaiCalls } from "./meta-events";
 import { logEvent } from "./site-log";
 
 type Params = Record<string, string | number | undefined>;
@@ -12,6 +12,7 @@ declare global {
     dataLayer?: unknown[];
     gtag?: (...args: unknown[]) => void;
     fbq?: (...args: unknown[]) => void;
+    oaiq?: (...args: unknown[]) => void;
   }
 }
 
@@ -39,4 +40,6 @@ export function track(event: TrackEvent, params: Params = {}) {
   }
   // Meta gets the same lead at the same moment (lib/meta-events.ts).
   for (const call of metaCalls(event, params)) window.fbq?.(...call);
+  // And ChatGPT Ads (OpenAI) too.
+  for (const call of openaiCalls(event)) window.oaiq?.(...call);
 }

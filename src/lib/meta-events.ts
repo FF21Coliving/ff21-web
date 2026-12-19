@@ -27,3 +27,12 @@ export function metaCalls(event: TrackEvent, params: Params = {}): FbqCall[] {
   const name = standard[event];
   return name ? [["track", name, params]] : [];
 }
+
+// What the ChatGPT Ads (OpenAI) pixel gets: one lead, at the same moment as
+// Meta's FindHome_SaveContinue (19 Dec 2026). That is after the form's first
+// page passes its checks and the server says the lead is saved, once per form
+// run; never on the button press itself.
+export type OaiqCall = [method: "measure", name: string, params: { type: string }];
+export function openaiCalls(event: TrackEvent): OaiqCall[] {
+  return event === "contact_lead" ? [["measure", "lead_created", { type: "customer_action" }]] : [];
+}
