@@ -39,6 +39,14 @@ const nextConfig: NextConfig = {
       { source: "/favicon.ico", destination: "/brand/ff21-favicon-48.ico", permanent: true },
       // The old register page now opens Find my home (query string kept).
       { source: "/register", destination: "/find-my-home", permanent: false },
+      // A creator's own link, like ff21.in/c/priya: Find my home tagged with
+      // their name (counted as "Influencers"), their FF15 + name code filled in
+      // (Madhvik, 21 Dec 2026).
+      {
+        source: "/c/:name([A-Za-z0-9]{2,24})",
+        destination: "/find-my-home?utm_source=instagram&utm_medium=influencer&utm_campaign=:name&code=FF15:name",
+        permanent: false,
+      },
       // Addresses people and search engines try that the site has no page for
       // yet. Temporary, so the Contact, FAQ and Pricing pages in House of ALT's
       // SEO plan can take them over later.
