@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Menu, MessageCircle, X } from "lucide-react";
+import { ArrowRight, Menu, X } from "lucide-react";
 import Link from "@/components/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -9,6 +9,7 @@ import { Logo } from "./logo";
 import { SearchPill } from "./search-bar";
 import { TrackedLink } from "./tracked-link";
 import { button } from "./ui";
+import { WhatsAppIcon } from "./whatsapp-icon";
 
 const nav = [
   { href: "/properties", label: "Homes" },
@@ -75,9 +76,9 @@ export function SiteHeader() {
           params={{ placement: "header" }}
           href={whatsappLink("Hi FF21! I'd like to know more about your homes.")}
           aria-label="WhatsApp FF21"
-          className="hidden h-10 w-10 shrink-0 place-items-center rounded-full border border-line text-ink transition-colors hover:border-ink sm:grid md:h-11 md:w-11"
+          className="hidden h-10 w-10 shrink-0 place-items-center rounded-full bg-whatsapp text-white transition-opacity hover:opacity-90 sm:grid md:h-11 md:w-11"
         >
-          <MessageCircle aria-hidden className="h-[18px] w-[18px]" />
+          <WhatsAppIcon className="h-[22px] w-[22px]" />
         </TrackedLink>
         <Link href="/find-my-home" onClick={close} className={`${button.smallPrimary} group max-sm:hidden md:h-11 md:px-5`}>
           Book now
@@ -113,7 +114,7 @@ export function SiteHeader() {
           </nav>
           <div className="space-y-2 px-4 pt-8 text-[15px] text-ink-2">
             <TrackedLink event="whatsapp_click" params={{ placement: "menu" }} href={whatsappLink("Hi FF21! I'd like to know more about your homes.")} className="inline-flex items-center gap-2 font-semibold text-blue-ink">
-              <MessageCircle aria-hidden className="h-4 w-4" />
+              <WhatsAppIcon className="h-4 w-4" />
               WhatsApp {site.whatsappDisplay}
             </TrackedLink>
             <p>Visits {site.visitHours}</p>

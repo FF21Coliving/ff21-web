@@ -8,7 +8,6 @@ import {
   GraduationCap,
   Heart,
   Laptop,
-  MessageCircle,
   Palette,
   PartyPopper,
   Plane,
@@ -31,6 +30,7 @@ import { Tag } from "./tag";
 import { TourRail } from "./tour-player";
 import { TrackedLink } from "./tracked-link";
 import { button, container, lead, sectionTitle, sectionY } from "./ui";
+import { WhatsAppIcon } from "./whatsapp-icon";
 
 /* ---------------------------------------------------------------- headings */
 
@@ -807,7 +807,7 @@ export function VisitInvite({ photo = photos.rooftopDusk }: { photo?: PhotoType 
             Book now
           </Link>
           <TrackedLink event="whatsapp_click" params={{ placement: "visit_invite" }} href={whatsappLink("Hi FF21! I'd like to visit one of your homes.")} className={`${button.onMediaGlass} flex-1 md:flex-none`}>
-            <MessageCircle aria-hidden className="h-5 w-5" />
+            <WhatsAppIcon className="h-5 w-5" />
             WhatsApp us
           </TrackedLink>
         </div>

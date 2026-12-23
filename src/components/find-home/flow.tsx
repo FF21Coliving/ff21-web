@@ -14,6 +14,7 @@ import { site, whatsappLink } from "@/lib/site";
 import { track } from "@/lib/track";
 import { TrackedLink } from "../tracked-link";
 import { button } from "../ui";
+import { WhatsAppIcon } from "../whatsapp-icon";
 
 // Contact details come first, so every answer after them is saved to a lead
 // the team can call, even if the visitor stops halfway.
@@ -750,6 +751,7 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
               </dl>
               <div className="mt-8 flex flex-wrap gap-3">
                 <TrackedLink event="whatsapp_click" params={{ placement: "find_home_done" }} href={whatsappLink(`Hi FF21! I just used Find my home on your website.${done.name ? ` I'm ${done.name}.` : ""}`)} className={button.primary}>
+                  <WhatsAppIcon className="h-4 w-4" />
                   WhatsApp us now
                 </TrackedLink>
                 <Link href="/properties" className={button.secondary}>

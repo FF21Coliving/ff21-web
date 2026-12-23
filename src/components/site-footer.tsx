@@ -1,4 +1,4 @@
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import Link from "@/components/link";
 import { properties } from "@/lib/properties";
@@ -9,6 +9,7 @@ import { Splash } from "./splash";
 import { Tag } from "./tag";
 import { TrackedLink } from "./tracked-link";
 import { button, container } from "./ui";
+import { WhatsAppIcon } from "./whatsapp-icon";
 
 const heading = "text-[12.5px] font-semibold uppercase tracking-[0.14em] text-ink-3";
 // Links move and darken on hover; nothing is underlined.
@@ -58,7 +59,7 @@ export function SiteFooter() {
               Find my home <ArrowRight aria-hidden className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
             </Link>
             <TrackedLink event="whatsapp_click" params={{ placement: "footer_cta" }} href={whatsappLink("Hi FF21! I'd like to know more about your homes.")} className={button.secondary}>
-              <MessageCircle aria-hidden className="h-4 w-4" />
+              <WhatsAppIcon className="h-4 w-4" />
               WhatsApp us
             </TrackedLink>
           </div>
