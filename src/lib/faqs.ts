@@ -1,5 +1,5 @@
 import faqData from "@/content/seo/faqs.json";
-import { properties, rentAt } from "./properties";
+import { properties, rentAt, roomRent } from "./properties";
 import { rent } from "./site";
 
 export type FaqItem = { q: string; a: string };
@@ -13,13 +13,19 @@ export type FaqItem = { q: string; a: string };
 // and /find-my-home, a form, has none.
 const data = faqData as Record<string, FaqItem[]>;
 
+// {rent:KDH} is that home's starting rent, {rent:KDH/Twin studio} that room's.
+// An unknown home, or a room whose rent the site doesn't show, stops the build.
+export const fillHomeRents = (s: string) =>
+  s.replace(/\{rent:(\w+)(?:\/([^}]+))?\}/g, (all, code: string, roomName?: string) => {
+    const home = properties.find((p) => p.code === code);
+    const room = home?.rooms.find((r) => r.name === roomName);
+    const amount = home && (roomName ? room && roomRent(room) : rentAt(home));
+    if (!amount) throw new Error(`No rent to show for ${all}`);
+    return amount;
+  });
+
 const fill = (s: string) =>
-  s
-    .replace(/\{rent:(\w+)\}/g, (_, code: string) => {
-      const home = properties.find((p) => p.code === code);
-      if (!home) throw new Error(`FAQ names an unknown home: ${code}`);
-      return rentAt(home);
-    })
+  fillHomeRents(s)
     .replaceAll("{rent}", rent)
     .replaceAll("{count}", String(properties.length));
 

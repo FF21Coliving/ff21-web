@@ -68,6 +68,8 @@ const nextConfig: NextConfig = {
         // to the page it copied (duplicatePages in wix-content.ts).
         ["/pg-in-kundanhalli-bangalore", "/pg-in-kundanahalli"],
         ["/pgs-near-prestige-tech-park", "/pg-near-prestige-tech-park"],
+        // House of ALT's document gives this new page both addresses.
+        ["/pg-in-outer-ring-road-bangalore", "/pg-on-outer-ring-road-bangalore"],
         // In the old site's menu (not in its sitemap), and its blog feed.
         ["/best-coliving-spaces-bangalore", "/properties"],
         ["/blog-feed.xml", "/blog"],

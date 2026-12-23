@@ -4,6 +4,7 @@ import { stories, storiesFor } from "../../src/lib/content";
 import { photos } from "../../src/lib/photos";
 import { getProperty, highestShownRent, properties, rentAt, rentShown, shownRooms } from "../../src/lib/properties";
 import landing from "../../src/content/wix/landing.json";
+import newAreas from "../../src/content/seo/new-area-pages.json";
 import faqData from "../../src/content/seo/faqs.json";
 import december from "../../src/content/blog/december-2026.json";
 import { prices } from "../../src/lib/site";
@@ -283,7 +284,7 @@ test("a home's structured data lists its rooms and rents, and says what its page
 test("area pages carry the SEO plan's titles, with rents from their own homes @smoke", async ({ request }) => {
   const titles = new Set<string>();
   const descriptions = new Set<string>();
-  for (const { path } of landing as { path: string }[]) {
+  for (const { path } of [...landing, ...newAreas] as { path: string }[]) {
     const res = await request.get(path, { maxRedirects: 0 });
     if (res.status() !== 200) continue; // ITP pages and duplicates redirect
     const html = await res.text();
@@ -338,6 +339,31 @@ test("pages show their FAQs, and their FAQ schema matches @smoke", async ({ requ
   const wfd = await (await request.get("/properties/wfd-whitefield")).text();
   expect(wfd.match(/<section id="faq"[\s\S]*?<\/section>/)![0]).not.toMatch(/weekday/i);
   expect(Object.keys(faqData).length).toBeGreaterThan(85);
+});
+
+// House of ALT's 16 new area pages (Dec 2026): the short answer and at-a-glance
+// table are in the HTML, every rent is one its homes really have, nothing
+// FF21's own facts contradict, and each is linked from its home's page.
+test("new area pages load with their answer, table and true rents @smoke", async ({ request }) => {
+  const linked = (await Promise.all(["kdh-kundanahalli", "sjr-sarjapur", "bgm-doddanekundi"].map(async (s) => (await request.get(`/properties/${s}`)).text()))).join("");
+  const parks = await (await request.get("/properties-near-office-techparks")).text();
+  const llms = await (await request.get("/llms.txt")).text();
+  const rents = new Set([...properties.flatMap((p) => shownRooms(p).map((r) => r.from)), prices.bookingAmount, prices.moveOutCharge]);
+  expect(newAreas).toHaveLength(16);
+  for (const { path } of newAreas) {
+    const res = await request.get(path, { maxRedirects: 0 });
+    expect(res.status(), path).toBe(200);
+    const html = await res.text();
+    const main = html.match(/<main[\s\S]*<\/main>/)![0];
+    expect(main.indexOf("managed coliving"), `${path} answer`).toBeGreaterThan(-1);
+    expect(main, path).toMatch(/<caption>FF21 (KDH|SJR|BGM) at a glance<\/caption>/);
+    expect(main, path).not.toMatch(/\{rent|sky deck|not located within Kasavanahalli/);
+    for (const m of main.matchAll(/₹([\d,]+)/g)) expect(rents.has(Number(m[1].replace(/,/g, ""))), `${path} ${m[0]}`).toBe(true);
+    expect(html, path).toContain(`"@id":"https://www.ff21.in${path}#webpage"`);
+    for (const [where, text] of [["home page", linked], ["office parks page", parks], ["llms.txt", llms]]) expect(text, `${path} in ${where}`).toContain(path);
+  }
+  const old = await request.get("/pg-in-outer-ring-road-bangalore", { maxRedirects: 0 });
+  expect(old.headers()["location"]).toBe("/pg-on-outer-ring-road-bangalore");
 });
 
 // Area pages carry residents' own words, their homes' residents first, and

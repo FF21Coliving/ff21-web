@@ -5,11 +5,11 @@ import { notFound } from "next/navigation";
 import { HomeCard } from "@/components/home-card";
 import { Eyebrow, FaqSection, FindHomeBand, IncludedTags, ResidentWords } from "@/components/sections";
 import { TrackedLink } from "@/components/tracked-link";
-import { button, container, pageTitle, sectionTitle } from "@/components/ui";
+import { button, container, lead, pageTitle, sectionTitle } from "@/components/ui";
 import { WixCopy } from "@/components/wix-copy";
 import { ogImage, photos } from "@/lib/photos";
 import { whatsappLink } from "@/lib/site";
-import { breadcrumbs, homesList, ldScript } from "@/lib/schema";
+import { breadcrumbs, homesList, ldScript, webPage } from "@/lib/schema";
 import { faqSchema, faqsFor } from "@/lib/faqs";
 import { getLanding, homesFor, landingName, landingPages, nearbyAreaPages, seoOf, withoutWixFaq, type Landing } from "@/lib/wix-content";
 
@@ -63,11 +63,12 @@ function LandingContent({ l }: { l: Landing }) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], [name, l.url]]), homesList(homes, homes.length === 1 ? `The FF21 home close to ${name}` : `FF21 homes close to ${name}`), ...(faqs.length ? [faqSchema(faqs)] : [])] })}
+        dangerouslySetInnerHTML={ldScript({ "@graph": [breadcrumbs([["FF21", "/"], [name, l.url]]), homesList(homes, homes.length === 1 ? `The FF21 home close to ${name}` : `FF21 homes close to ${name}`), ...(l.answer ? [webPage(l.url, seoOf(l), homes[0])] : []), ...(faqs.length ? [faqSchema(faqs)] : [])] })}
       />
       <section className={`${container} pt-10 md:pt-14`}>
         <Eyebrow>FF21 Coliving · Bangalore</Eyebrow>
         <h1 className={`rise mt-5 max-w-4xl ${pageTitle}`}>{seoOf(l).h1 ?? name}</h1>
+        {l.answer && <p className={`rise-2 mt-6 max-w-3xl ${lead}`}>{l.answer}</p>}
         <div className="rise-2 mt-7">
           <IncludedTags size="sm" />
         </div>

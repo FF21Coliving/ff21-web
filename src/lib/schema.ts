@@ -42,4 +42,17 @@ export const breadcrumbs = (items: [string, string][]) => ({
   itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: `${site.url}${path}` })),
 });
 
+// An area page and the home it's about, by the home page's own @id, whose
+// structured data has its address, rent and rooms.
+export const webPage = (path: string, seo: { title: string; description: string | null }, about: Property) => ({
+  "@type": "WebPage",
+  "@id": `${site.url}${path}#webpage`,
+  url: `${site.url}${path}`,
+  name: seo.title,
+  description: seo.description,
+  inLanguage: "en-IN",
+  about: { "@type": "LodgingBusiness", "@id": `${homeUrl(about)}#home`, name: `FF21 ${about.code}, ${about.area}`, url: homeUrl(about) },
+  isPartOf: { "@id": `${site.url}/#website` },
+});
+
 export const ldScript = (data: unknown) => ({ __html: JSON.stringify({ "@context": "https://schema.org", ...(data as object) }).replace(/</g, "\\u003c") });
