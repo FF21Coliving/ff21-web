@@ -1,6 +1,7 @@
 import Link from "@/components/link";
 import { Logo } from "@/components/logo";
 import { button, container } from "@/components/ui";
+import { WhatsAppFloat } from "@/components/whatsapp-float";
 
 export default function NotFound() {
   return (
@@ -19,6 +20,7 @@ export default function NotFound() {
           </Link>
         </div>
       </div>
+      <WhatsAppFloat place="bottom-[max(16px,env(safe-area-inset-bottom))] right-4 grid md:hidden" />
     </div>
   );
 }

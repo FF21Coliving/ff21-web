@@ -1101,31 +1101,34 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
         {/* Bottom bar */}
         {status !== "done" && (
           <div className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface/95 px-5 pb-[max(14px,env(safe-area-inset-bottom))] pt-3.5 backdrop-blur md:px-10 lg:right-[44%]">
-            <div className="mx-auto flex max-w-[580px] items-center justify-between gap-4">
+            <div className="mx-auto flex max-w-[580px] items-center gap-2 sm:gap-4">
+              {/* Always in reach, and never over a field. Larger screens have
+                  the floating button instead (whatsapp-float.tsx). */}
+              <TrackedLink event="whatsapp_click" params={{ placement: "find_home_bar" }} href={whatsappLink("Hi FF21! I'm filling in Find my home on your website and have a question.")} aria-label="WhatsApp FF21" className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-whatsapp text-white shadow-md lg:hidden">
+                <WhatsAppIcon className="h-6 w-6" />
+              </TrackedLink>
               {step === "you" ? (
                 <>
-                  <span className="text-[14px] text-ink-3">Your answers save as you go</span>
-                  <button type="submit" form="contact" id="find-home-next-you" className={button.primary}>
+                  <span className="text-[13px] leading-[17px] text-ink-3 max-[374px]:sr-only sm:text-[14px]">Your answers save as you go</span>
+                  <button type="submit" form="contact" id="find-home-next-you" className={`${button.primary} ml-auto max-[359px]:px-4`}>
                     {nextLabels.you}
                   </button>
                 </>
               ) : step === "heard" ? (
                 <>
-                  <span className="truncate text-[14px] text-ink-3">{chosen ? `Visit to FF21 ${chosen.code}` : ""}</span>
-                  <button type="button" id="find-home-book" onClick={submit} disabled={status === "sending" || !answers.source} className={button.primary}>
+                  <span className="min-w-0 truncate text-[14px] text-ink-3">{chosen ? `Visit to FF21 ${chosen.code}` : ""}</span>
+                  <button type="button" id="find-home-book" onClick={submit} disabled={status === "sending" || !answers.source} className={`${button.primary} ml-auto max-[359px]:px-4`}>
                     {status === "sending" ? "Sending…" : "Book now"}
                   </button>
                 </>
               ) : (
                 <>
-                  {step === "where" || step === "movein" || step === "budget" || step === "room" || step === "visit" ? (
-                    <button type="button" id={`find-home-skip-${step}`} onClick={next} className="rounded-full px-4 py-2.5 text-[15px] font-semibold text-ink transition-colors hover:bg-mist">
-                      Skip for now
+                  {(step === "where" || step === "movein" || step === "budget" || step === "room" || step === "visit") && (
+                    <button type="button" id={`find-home-skip-${step}`} onClick={next} className="rounded-full px-3 py-2.5 text-[15px] font-semibold text-ink transition-colors hover:bg-mist sm:px-4">
+                      Skip<span className="max-sm:sr-only"> for now</span>
                     </button>
-                  ) : (
-                    <span />
                   )}
-                  <button type="button" id={`find-home-next-${step}`} onClick={next} disabled={(step === "who" && !answers.gender) || (step === "home" && !answers.property) || (step === "visit" && Boolean(answers.visitDay) && !answers.visitWindow)} className={button.primary}>
+                  <button type="button" id={`find-home-next-${step}`} onClick={next} disabled={(step === "who" && !answers.gender) || (step === "home" && !answers.property) || (step === "visit" && Boolean(answers.visitDay) && !answers.visitWindow)} className={`${button.primary} ml-auto max-[359px]:px-4`}>
                     {nextLabels[step]}
                   </button>
                 </>

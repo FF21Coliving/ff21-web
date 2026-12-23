@@ -3,6 +3,7 @@ import { Bricolage_Grotesque, Inter, Instrument_Serif } from "next/font/google";
 import { Analytics, OpenAIPixel } from "@/components/analytics";
 import { AttributionCapture } from "@/components/attribution-capture";
 import { SiteTracker } from "@/components/site-tracker";
+import { WhatsAppFloat } from "@/components/whatsapp-float";
 import { ogImage, photos } from "@/lib/photos";
 import { site } from "@/lib/site";
 import "./globals.css";
@@ -59,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       </head>
       <body className="min-h-dvh bg-surface text-ink">
         {children}
+        <WhatsAppFloat />
         <AttributionCapture />
         <SiteTracker />
         <Analytics />
