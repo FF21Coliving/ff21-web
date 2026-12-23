@@ -1,4 +1,4 @@
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "@/components/link";
 import { notFound } from "next/navigation";
@@ -6,6 +6,7 @@ import { HomeCard } from "@/components/home-card";
 import { Eyebrow, FaqSection, FindHomeBand, IncludedTags, ResidentWords } from "@/components/sections";
 import { TrackedLink } from "@/components/tracked-link";
 import { button, container, lead, pageTitle, sectionTitle } from "@/components/ui";
+import { WhatsAppIcon } from "@/components/whatsapp-icon";
 import { WixCopy } from "@/components/wix-copy";
 import { ogImage, photos } from "@/lib/photos";
 import { whatsappLink } from "@/lib/site";
@@ -78,7 +79,7 @@ function LandingContent({ l }: { l: Landing }) {
             <ArrowRight aria-hidden className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
           </Link>
           <TrackedLink event="whatsapp_click" params={{ placement: "landing_hero" }} href={whatsappLink(`Hi FF21! I'm looking for a place: ${name}.`)} className={button.secondary}>
-            <MessageCircle aria-hidden className="h-4 w-4" />
+            <WhatsAppIcon className="h-4 w-4" />
             Ask on WhatsApp
           </TrackedLink>
         </div>

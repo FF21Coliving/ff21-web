@@ -1,12 +1,13 @@
 "use client";
 
-import { Check, ChevronDown, MessageCircle } from "lucide-react";
+import { Check, ChevronDown } from "lucide-react";
 import Link from "@/components/link";
 import { useState } from "react";
 import { site, whatsappLink } from "@/lib/site";
 import { included } from "./icons";
 import { TrackedLink } from "./tracked-link";
 import { button } from "./ui";
+import { WhatsAppIcon } from "./whatsapp-icon";
 
 type Props = {
   slug: string;
@@ -87,7 +88,7 @@ export function BookingCard({ slug, code, area, rent, rooms }: Props) {
         href={whatsappLink(`Hi FF21! I'd like to know more about FF21 ${code} in ${area}.`)}
         className={`${button.secondary} mt-2 w-full`}
       >
-        <MessageCircle aria-hidden className="h-4 w-4" />
+        <WhatsAppIcon className="h-4 w-4" />
         Ask on WhatsApp
       </TrackedLink>
       <p className="mt-4 text-center text-[14px] text-ink-3">Visits {site.visitHours}</p>
