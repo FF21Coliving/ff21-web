@@ -3,7 +3,7 @@ import Script from "next/script";
 // Tags are switched by NEXT_PUBLIC_TAG_MODE:
 //   off    – nothing loads (local development, previews)
 //   gtm    – only the GTM container loads; it fires GA4, Ads and Meta
-//   direct – GA4, Google Ads and the Meta Pixel load without GTM
+//   direct – GA4, Google Ads, Meta, OpenAI and LinkedIn load without GTM
 // Never load both, or every visit is counted twice.
 const mode = process.env.NEXT_PUBLIC_TAG_MODE ?? "off";
 const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
@@ -12,6 +12,9 @@ const adsId = process.env.NEXT_PUBLIC_GADS_ID;
 const metaPixelId = process.env.NEXT_PUBLIC_META_PIXEL_ID;
 // ChatGPT Ads (OpenAI) pixel, added 19 Dec 2026. Pixel ids are public.
 const openaiPixelId = process.env.NEXT_PUBLIC_OPENAI_PIXEL_ID ?? "7GtxVK69byUn31WtVsNAMd";
+
+// LinkedIn Insight Tag, added 23 Dec 2026. Partner ids are public too.
+const linkedinPartnerId = process.env.NEXT_PUBLIC_LINKEDIN_PARTNER_ID ?? "10664452";
 
 // OpenAI's own snippet, at the top of <head> on every page as OpenAI asks. It
 // only queues calls and adds its script async, so it doesn't slow the page.
@@ -59,6 +62,18 @@ export function Analytics() {
         <Script id="meta-pixel" strategy="afterInteractive">
           {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${metaPixelId}');fbq('track','PageView');`}
         </Script>
+      )}
+      {linkedinPartnerId && (
+        <>
+          {/* LinkedIn's own snippet, at the end of <body> as LinkedIn asks. */}
+          <Script id="linkedin-insight" strategy="afterInteractive">
+            {`window._linkedin_partner_id="${linkedinPartnerId}";window._linkedin_data_partner_ids=window._linkedin_data_partner_ids||[];window._linkedin_data_partner_ids.push(window._linkedin_partner_id);(function(l){if(!l){window.lintrk=function(a,b){window.lintrk.q.push([a,b])};window.lintrk.q=[]}var s=document.getElementsByTagName("script")[0];var b=document.createElement("script");b.type="text/javascript";b.async=true;b.src="https://snap.licdn.com/li.lms-analytics/insight.min.js";s.parentNode.insertBefore(b,s);})(window.lintrk);`}
+          </Script>
+          <noscript>
+            {/* eslint-disable-next-line @next/next/no-img-element -- a 1x1 tracking pixel */}
+            <img height="1" width="1" style={{ display: "none" }} alt="" src={`https://px.ads.linkedin.com/collect/?pid=${linkedinPartnerId}&fmt=gif`} />
+          </noscript>
+        </>
       )}
     </>
   );

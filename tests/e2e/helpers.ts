@@ -37,7 +37,7 @@ export async function openClean(page: Page, path: string) {
   const problems: string[] = [];
   page.on("pageerror", (e) => problems.push(`page error: ${e.message}`));
   page.on("console", (m) => {
-    if (m.type() === "error" && !/googletagmanager|facebook|doubleclick|google-analytics/.test(m.text())) problems.push(`console: ${m.text()}`);
+    if (m.type() === "error" && !/googletagmanager|facebook|licdn|ads\.linkedin|doubleclick|google-analytics/.test(m.text())) problems.push(`console: ${m.text()}`);
   });
   page.on("response", (r) => {
     const url = new URL(r.url());
