@@ -4,7 +4,9 @@ import blogData from "@/content/wix/blog.json";
 import landingData from "@/content/wix/landing.json";
 import metaData from "@/content/wix/meta.json";
 import areaSeoData from "@/content/seo/area-pages.json";
+import newAreaData from "@/content/seo/new-area-pages.json";
 import december2026 from "@/content/blog/december-2026.json";
+import { fillHomeRents } from "./faqs";
 import { homesNear, places, properties, rentAt, rentShown, roomKinds, type Property } from "./properties";
 import { inr, rent } from "./site";
 
@@ -20,9 +22,11 @@ import { inr, rent } from "./site";
 export type Block =
   | { t: "h2" | "h3" | "p"; h: string }
   | { t: "ul"; items: string[] }
-  | { t: "img"; id: string; alt: string };
+  | { t: "img"; id: string; alt: string }
+  // A two-column "at a glance" table: plain text, [label, value] rows.
+  | { t: "table"; title: string; rows: string[][] };
 
-export type Landing = { path: string; url: string; title: string; description?: string | null; h1?: string | null; image?: string | null; blocks: Block[] };
+export type Landing = { path: string; url: string; title: string; description?: string | null; h1?: string | null; image?: string | null; blocks: Block[]; answer?: string; near?: string[] };
 export type Article = { path: string; url: string; title: string; heading: string; description?: string | null; date?: string | null; image?: string | null; blocks: Block[] };
 
 // Some Wix titles and descriptions carry line breaks or doubled spaces, which
@@ -144,7 +148,7 @@ const withFixes = (blocks: Block[], page: string | null): Block[] => {
   let section: string | undefined;
   let prev = "";
   return blocks.flatMap((b): Block[] => {
-    if (b.t === "img") return [b];
+    if (b.t === "img" || b.t === "table") return [b];
     if (b.t === "h2" || b.t === "h3") {
       const code = homeHeading(b.h);
       if (code || b.t === "h2") section = code;
@@ -165,11 +169,21 @@ const withFixes = (blocks: Block[], page: string | null): Block[] => {
 // (House of ALT's SEO plan, Dec 2026): next.config.ts sends each to the page
 // it copied, so only that one is served and listed in the sitemap.
 export const duplicatePages = new Set(["/pg-in-kundanhalli-bangalore", "/pgs-near-prestige-tech-park"]);
+// 16 area pages written for the new site (House of ALT, Dec 2026), which skip
+// the Wix clean-up. `answer` is the short answer under the H1 and `near` the
+// area pages each links to first. Their titles, descriptions and H1s are in
+// area-pages.json and their FAQs in faqs.json, like every area page's; rents
+// are written {rent:SJR} and filled here. Where the documents disagreed with
+// FF21's own facts, the page follows FF21's: no pods at KDH, no plain twin
+// rooms at SJR, SJR's lounges and rooftops (not a game room or sky deck), and
+// SJR close to Kasavanahalli, where its Google Maps pin is.
+const newAreaPages = (JSON.parse(fillHomeRents(JSON.stringify(newAreaData))) as Omit<Landing, "url" | "title">[]).map((l): Landing => ({ ...l, url: l.path, title: areaSeoData[l.path as keyof typeof areaSeoData].title }));
 export const landingPages = (landingData as unknown as Landing[])
   .filter((l) => !itpPages.has(l.path) && !duplicatePages.has(l.path))
   .map((l) => ({ ...l, blocks: withFixes(withoutItp(l.blocks), pageHome[l.path] ?? "") }))
   .map(tidy)
-  .map(notStudent);
+  .map(notStudent)
+  .concat(newAreaPages);
 // Posts taken down on 24 Oct 2026: they listed made-up "FF21 … PG" homes at
 // rents below FF21's real ones. next.config.ts redirects each to its area.
 export const takenDown = new Set([
@@ -300,6 +314,24 @@ const homesByPage: Record<string, string[] | "all" | "studio"> = {
   "/properties-near-office-techparks": "all",
   "/studio-pg-in-bangalore": "studio",
   "/whitefield-zhub": ["WFD"],
+  // House of ALT's new pages (Dec 2026): the home each is written about, then
+  // the others closest to the place by their Google Maps pins.
+  "/pg-near-brigade-tech-gardens": ["KDH", "LIT", "PODS"],
+  "/pg-near-total-mall-sarjapur-road": ["SJR"],
+  "/pg-near-sakra-world-hospital": ["KDH", "SJR", "PODS"],
+  "/pg-near-manipal-hospital-old-airport-road": ["BGM", "KORA"],
+  "/pg-near-cessna-business-park": ["KDH", "PODS", "SJR"],
+  "/pg-near-bagmane-wtc-constellation": ["BGM", "PMC"],
+  "/pg-near-wipro-sarjapur-road": ["SJR"],
+  "/pg-near-carmelaram-railway-station": ["SJR"],
+  "/pg-near-wipro-junction": ["SJR"],
+  "/pg-on-outer-ring-road-bangalore": ["BGM", "PMC"],
+  "/pg-in-munnekollal": ["KDH", "PODS", "LIT"],
+  "/pg-in-haralur-road": ["SJR"],
+  "/pg-in-carmelaram": ["SJR"],
+  "/pg-in-kasavanahalli": ["SJR"],
+  "/pg-in-kodathi-chikkakannelli": ["SJR"],
+  "/pg-in-agara-ibbalur": ["SJR", "KORA"],
 };
 
 export function homesFor(path: string): Property[] {
@@ -312,8 +344,16 @@ export function homesFor(path: string): Property[] {
 // A short, readable name for a landing page, for link lists, read from its
 // URL: "/pg-near-bagmane-tech-park" is "PG near Bagmane Tech Park".
 const upper = new Set(["pg", "itpl", "hbr", "kr", "rr", "btm", "hsr", "aecs", "beml", "rmz", "rga", "vr"]);
-const lower = new Set(["near", "in", "at", "for"]);
-const landingNames: Record<string, string> = { "/bangalore-student-pg": "PGs in Bangalore" };
+const lower = new Set(["near", "in", "on", "at", "for"]);
+const landingNames: Record<string, string> = {
+  "/bangalore-student-pg": "PGs in Bangalore",
+  "/pg-near-bagmane-wtc-constellation": "PG near Bagmane WTC and Constellation",
+  "/pg-near-wipro-sarjapur-road": "PG near Wipro, Sarjapur Road",
+  "/pg-near-total-mall-sarjapur-road": "PG near Total Mall, Sarjapur Road",
+  "/pg-near-manipal-hospital-old-airport-road": "PG near Manipal Hospital, Old Airport Road",
+  "/pg-in-kodathi-chikkakannelli": "PG in Kodathi and Chikkakannelli",
+  "/pg-in-agara-ibbalur": "PG in Agara and Ibbalur",
+};
 export const landingName = (l: Landing) =>
   landingNames[l.path] ??
   l.path
@@ -342,17 +382,21 @@ export function areaPagesFor(code: string): Landing[] {
   return landingPages.filter((l) => codesOf(l.path)[0] === code).sort((a, b) => landingName(a).localeCompare(landingName(b)));
 }
 
-// Other area pages served by the same homes, most homes in common first.
+// Other area pages: the ones a new page names itself, then those served by the
+// same homes, most homes in common first. The office and tech parks page links
+// to all the new ones.
 export function nearbyAreaPages(path: string, limit = 12): Landing[] {
+  if (path === "/properties-near-office-techparks") return newAreaPages;
   const mine = codesOf(path);
   if (mine.length === 0) return [];
-  return landingPages
-    .filter((l) => l.path !== path)
+  const named = (newAreaPages.find((l) => l.path === path)?.near ?? []).map((n) => landingPages.find((l) => l.path === n)!);
+  const others = landingPages
+    .filter((l) => l.path !== path && !named.includes(l))
     .map((l) => ({ l, shared: codesOf(l.path).filter((c) => mine.includes(c)).length }))
     .filter((x) => x.shared > 0)
     .sort((a, b) => b.shared - a.shared || landingName(a.l).localeCompare(landingName(b.l)))
-    .slice(0, limit)
     .map((x) => x.l);
+  return [...named, ...others].slice(0, limit);
 }
 
 const STOP = new Set("a an and are at bangalore bengaluru best by for from guide how in is it its near of on or the to top what with you your ff21 2024 2025 2026 complete things".split(" "));
@@ -444,7 +488,7 @@ export function seoOf(l: Landing): { title: string; description: string | null; 
   const lead = homes[0];
   const fill = (s: string) => {
     const rent = s.includes("{home}") && lead ? rentAt(lead) : inr(Math.min(...homes.map((p) => p.from)));
-    return s
+    return fillHomeRents(s)
       .replaceAll("{home}", `FF21 ${lead?.code ?? ""}`)
       .replaceAll("{area}", lead?.area ?? "")
       .replaceAll("{rent}", rent)

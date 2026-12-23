@@ -378,5 +378,85 @@
   "title": "Coliving PG in Whitefield: Furnished Rooms | {home}",
   "description": "Coliving PG in Whitefield at {home}, {area}: meals, WiFi & housekeeping from {rent}/month. Zero deposit option. Book your room today.",
   "h1": "Coliving PG in Whitefield"
+ },
+ "/pg-near-brigade-tech-gardens": {
+  "title": "PG near Brigade Tech Gardens with Food | FF21 KDH",
+  "description": "Looking for a PG near Brigade Tech Gardens, Brookefield? FF21 KDH in Kundanahalli offers furnished rooms, meals, WiFi and zero deposit from {rent:KDH}/month.",
+  "h1": "PG near Brigade Tech Gardens: FF21 KDH, Kundanahalli"
+ },
+ "/pg-near-total-mall-sarjapur-road": {
+  "title": "PG near Total Mall Sarjapur Road | FF21 SJR Coliving",
+  "description": "Find a PG near Total Mall, Sarjapur Road: FF21 SJR in Sarjapur has furnished rooms, weekday meals, WiFi and zero deposit, from {rent:SJR} per person a month.",
+  "h1": "PG near Total Mall, Sarjapur Road: FF21 SJR"
+ },
+ "/pg-near-sakra-world-hospital": {
+  "title": "PG near Sakra World Hospital, Bellandur | FF21 KDH",
+  "description": "Searching for a PG near Sakra World Hospital, Bellandur? FF21 KDH in Kundanahalli offers furnished rooms, weekday meals, WiFi and zero deposit from {rent:KDH}.",
+  "h1": "PG near Sakra World Hospital: FF21 KDH for the Bellandur Belt"
+ },
+ "/pg-near-manipal-hospital-old-airport-road": {
+  "title": "PG near Manipal Hospital, Old Airport Road | FF21 BGM",
+  "description": "Looking for a PG near Manipal Hospital, Old Airport Road or HAL? FF21 BGM in Doddanekundi has furnished rooms, meals and WiFi from {rent:BGM} a month.",
+  "h1": "PG near Manipal Hospital, Old Airport Road: FF21 BGM, Doddanekundi"
+ },
+ "/pg-near-cessna-business-park": {
+  "title": "PG near Cessna Business Park with Food | FF21 KDH",
+  "description": "Working at Cessna Business Park, Kadubeesanahalli? FF21 KDH offers furnished rooms, weekday meals, WiFi, laundry and zero deposit from {rent:KDH} a month.",
+  "h1": "PG near Cessna Business Park: FF21 KDH, Kundanahalli"
+ },
+ "/pg-near-bagmane-wtc-constellation": {
+  "title": "PG near Bagmane WTC & Constellation | FF21 BGM",
+  "description": "PG near Bagmane World Technology Centre and Bagmane Constellation: FF21 BGM in Doddanekundi has furnished rooms, meals and WiFi from {rent:BGM} a month.",
+  "h1": "PG near Bagmane WTC and Bagmane Constellation: FF21 BGM"
+ },
+ "/pg-near-wipro-sarjapur-road": {
+  "title": "PG near Wipro, Sarjapur Road with Food | FF21 SJR",
+  "description": "New at Wipro, Sarjapur Road? FF21 SJR in Sarjapur offers furnished rooms, weekday meals, WiFi and zero deposit from {rent:SJR} per person a month.",
+  "h1": "PG near Wipro, Sarjapur Road: FF21 SJR"
+ },
+ "/pg-near-carmelaram-railway-station": {
+  "title": "PG near Carmelaram Railway Station | FF21 SJR Sarjapur",
+  "description": "Need a PG near Carmelaram station? FF21 SJR in Sarjapur offers furnished rooms, weekday meals, WiFi, laundry and zero deposit from {rent:SJR} a month.",
+  "h1": "PG near Carmelaram Railway Station: FF21 SJR, Sarjapur"
+ },
+ "/pg-near-wipro-junction": {
+  "title": "PG near Wipro Junction, Sarjapur Road | FF21 SJR",
+  "description": "Looking for a PG near Wipro Junction on Sarjapur Road? FF21 SJR offers furnished rooms, weekday meals, WiFi and zero deposit from {rent:SJR} per person a month.",
+  "h1": "PG near Wipro Junction: FF21 SJR, Sarjapur"
+ },
+ "/pg-on-outer-ring-road-bangalore": {
+  "title": "PG on Outer Ring Road Bangalore | FF21 BGM Doddanekundi",
+  "description": "Need a PG on Outer Ring Road, Bangalore? FF21 BGM in Doddanekundi offers furnished rooms, weekday meals, WiFi and laundry, near Bagmane and Marathahalli.",
+  "h1": "PG on Outer Ring Road Bangalore: FF21 BGM, Doddanekundi"
+ },
+ "/pg-in-munnekollal": {
+  "title": "PG in Munnekollal & Kundanahalli | FF21 KDH Coliving",
+  "description": "Searching for a PG in Munnekollal? FF21 KDH in nearby Kundanahalli offers furnished rooms, weekday meals, WiFi and zero deposit from {rent:KDH} a month.",
+  "h1": "PG in Munnekollal: FF21 KDH in Nearby Kundanahalli"
+ },
+ "/pg-in-haralur-road": {
+  "title": "PG in Haralur Road & Harlur | FF21 SJR Sarjapur",
+  "description": "Looking for a PG in Haralur Road or Harlur? FF21 SJR in nearby Sarjapur has furnished rooms, weekday meals, WiFi and zero deposit from {rent:SJR} a month.",
+  "h1": "PG in Haralur Road and Harlur: FF21 SJR, Sarjapur"
+ },
+ "/pg-in-carmelaram": {
+  "title": "PG in Carmelaram, Sarjapur Road | FF21 SJR Coliving",
+  "description": "Searching for a PG in Carmelaram? FF21 SJR in Sarjapur, near Chikkakannelli, has furnished rooms, weekday meals, WiFi and zero deposit from {rent:SJR} a month.",
+  "h1": "PG in Carmelaram: FF21 SJR on the Sarjapur Road Corridor"
+ },
+ "/pg-in-kasavanahalli": {
+  "title": "PG in Kasavanahalli, Sarjapur Road | FF21 SJR Coliving",
+  "description": "Looking for a PG in Kasavanahalli? FF21 SJR, close by, offers furnished rooms, weekday meals, WiFi and zero deposit from {rent:SJR} per person a month.",
+  "h1": "PG in Kasavanahalli: FF21 SJR, Sarjapur"
+ },
+ "/pg-in-kodathi-chikkakannelli": {
+  "title": "PG in Kodathi & Chikkakannelli | FF21 SJR Sarjapur",
+  "description": "FF21 SJR is a PG near Kodathi and Chikkakannelli in Sarjapur, with furnished rooms, weekday meals, WiFi, laundry and zero deposit from {rent:SJR} a month.",
+  "h1": "PG in Kodathi and Chikkakannelli: FF21 SJR"
+ },
+ "/pg-in-agara-ibbalur": {
+  "title": "PG in Agara & Ibbalur | FF21 SJR Sarjapur Road Coliving",
+  "description": "Looking for a PG in Agara or Ibbalur? FF21 SJR on the Sarjapur Road corridor offers furnished rooms, weekday meals, WiFi and zero deposit from {rent:SJR}.",
+  "h1": "PG in Agara and Ibbalur: FF21 SJR on Sarjapur Road"
  }
 }

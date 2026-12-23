@@ -30,6 +30,20 @@ export function WixCopy({ blocks, className = "" }: { blocks: Block[]; className
               ))}
             </ul>
           );
+        if (b.t === "table")
+          return (
+            <table key={i}>
+              <caption>{b.title}</caption>
+              <tbody>
+                {b.rows.map(([label, value]) => (
+                  <tr key={label}>
+                    <th scope="row">{label}</th>
+                    <td>{value}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          );
         const Tag = b.t;
         return <Tag key={i} dangerouslySetInnerHTML={{ __html: b.h }} />;
       })}
