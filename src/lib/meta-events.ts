@@ -36,3 +36,11 @@ export type OaiqCall = [method: "measure", name: string, params: { type: string 
 export function openaiCalls(event: TrackEvent): OaiqCall[] {
   return event === "contact_lead" ? [["measure", "lead_created", { type: "customer_action" }]] : [];
 }
+
+// LinkedIn's lead conversion, made in Campaign Manager (24 Dec 2026): the same
+// saved lead, at the same moment. The id is public, like the partner id.
+export const LINKEDIN_LEAD_CONVERSION = 31308612;
+export type LintrkCall = [method: "track", params: { conversion_id: number }];
+export function linkedinCalls(event: TrackEvent): LintrkCall[] {
+  return event === "contact_lead" ? [["track", { conversion_id: LINKEDIN_LEAD_CONVERSION }]] : [];
+}
