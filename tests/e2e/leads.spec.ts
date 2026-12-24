@@ -1,6 +1,6 @@
 import type { Page } from "@playwright/test";
 import { expect, test } from "./fixtures";
-import { metaCalls, openaiCalls } from "../../src/lib/meta-events";
+import { linkedinCalls, metaCalls, openaiCalls } from "../../src/lib/meta-events";
 
 // The lead form is the site's job. These run only on our own build (never
 // against the live site): there LEADS_MODE is unset, so leads are checked
@@ -216,6 +216,12 @@ test("Meta gets FindHome_SaveContinue only with a saved lead, under its id", () 
 test("OpenAI's pixel gets lead_created only with a saved lead", () => {
   expect(openaiCalls("contact_lead")).toEqual([["measure", "lead_created", { type: "customer_action" }]]);
   for (const event of ["generate_lead", "form_start", "find_home_step", "whatsapp_click", "video_play"] as const) expect(openaiCalls(event)).toEqual([]);
+});
+
+// LinkedIn too, with the conversion id from its Campaign Manager (24 Dec 2026).
+test("LinkedIn gets its lead conversion only with a saved lead", () => {
+  expect(linkedinCalls("contact_lead")).toEqual([["track", { conversion_id: 31308612 }]]);
+  for (const event of ["generate_lead", "form_start", "find_home_step", "whatsapp_click", "video_play"] as const) expect(linkedinCalls(event)).toEqual([]);
 });
 
 test("Save & continue with errors on the page counts nothing", async ({ page }) => {
