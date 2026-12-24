@@ -25,6 +25,8 @@ export function channelOf(e: { ref?: string; source?: string; medium?: string; c
   const metaSource = /facebook|instagram|meta|^(fb|ig)$/.test(src);
   const metaAdId = metaSource && (e.ids ?? []).some((v) => META_ID.test((v ?? "").trim()));
   const paid = /cpc|ppc|paid|ads?$|display|cpm/.test(med) || metaAdId;
+  // Creators' own links (ff21.in/c/<name>, Dec 2026 influencer campaign).
+  if (/influencer|creator/.test(med)) return "Influencers";
   if (e.click === "gclid" || (paid && /google|adwords|youtube/.test(src))) return "Google Ads";
   if ((e.click === "fbclid" && paid) || (paid && /facebook|instagram|meta|^(fb|ig)$/.test(src))) return "Meta Ads";
   if (paid) return "Other ads";

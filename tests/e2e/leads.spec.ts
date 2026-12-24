@@ -98,11 +98,11 @@ async function recordEvents(page: Page) {
 const events = (page: Page, name: string) => page.evaluate((n) => (sessionStorage.getItem("test-events") ?? "").split(",").filter((e) => e === n).length, name);
 
 // Fills the contact step, then answers or skips every question up to "Book now".
-async function finishForm(page: Page) {
+async function finishForm(page: Page, url = "/find-my-home?property=kdh-kundanahalli") {
   await page.route("**/api/lead/progress", (route) => route.fulfill({ json: { ok: true, lead: true } }));
   await page.route("**/api/lead", (route) => route.fulfill({ json: { ok: true, mode: "test" } }));
   await page.goto("/");
-  await page.goto("/find-my-home?property=kdh-kundanahalli");
+  await page.goto(url);
   await page.getByLabel("First name").fill("Test");
   await page.locator('input[name="phone"]').fill("9876543210");
   await page.getByLabel("Email").fill("test@example.com");
@@ -302,4 +302,22 @@ test("the coupon code is saved in capitals without spaces, and is optional", asy
   // The final form accepts it too.
   const res = await request.post("/api/lead", { data: { ...lead, couponCode: "WELCOME10" } });
   expect(res.status()).toBe(200);
+});
+
+test("a creator's link opens Find my home tagged with their name and their code filled in", async ({ page, request }) => {
+  const hop = await request.get("/c/priya", { maxRedirects: 0 });
+  expect(hop.status()).toBe(307);
+  const to = new URL(hop.headers()["location"], "http://x");
+  expect(to.pathname).toBe("/find-my-home");
+  expect(Object.fromEntries(to.searchParams)).toEqual({ utm_source: "instagram", utm_medium: "influencer", utm_campaign: "priya", code: "FF15priya" });
+  // Anything that isn't a plain name gets no link.
+  expect((await request.get("/c/a", { maxRedirects: 0 })).status()).toBe(404);
+
+  const sent: Record<string, unknown>[] = [];
+  page.on("request", (r) => {
+    if (r.method() === "POST" && new URL(r.url()).pathname === "/api/lead") sent.push(r.postDataJSON());
+  });
+  await finishForm(page, "/c/priya?property=kdh-kundanahalli");
+  await expect.poll(() => sent.length).toBe(1);
+  expect(sent[0].referralCode).toBe("FF15PRIYA");
 });
