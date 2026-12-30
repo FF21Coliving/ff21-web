@@ -292,14 +292,15 @@ export function leadChannel(a: Attribution | undefined): string {
 
 // Zoho's Lead Source for a website lead (Madhvik, 28 Oct 2026): a tracked ad
 // click decides it (Google Ads as "Google", like the old Wix form; Meta ads as
-// "Meta Ads"; Instagram and other Meta links as "Social Media"); otherwise what
+// "Meta Ads"; Instagram, creators' links and other Meta links as "Social
+// Media", a value Zoho already has); otherwise what
 // the visitor told us, else `fallback`. Their own answer still goes in the
 // notes (see zohoInput), so nothing is lost when the two differ.
 export function leadSourceFor(a: Attribution | undefined, said: string | undefined, fallback?: string): string | undefined {
   const channel = a ? leadChannel(a) : "";
   if (channel === "Google Ads") return "Google";
   if (channel === "Meta Ads") return "Meta Ads";
-  if (["Instagram", "Facebook", "Meta (ads or posts)"].includes(channel)) return "Social Media";
+  if (["Instagram", "Facebook", "Meta (ads or posts)", "Influencers"].includes(channel)) return "Social Media";
   return said ?? fallback;
 }
 

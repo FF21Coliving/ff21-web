@@ -59,6 +59,12 @@ test.describe("Lead attribution", () => {
     expect(channelOf({ source: "newsletter", medium: "email", ids: ["120250999124380307"] })).toBe("Email");
   });
 
+  test("creators' links count as Influencers and reach Zoho as Social Media", () => {
+    expect(channelOf({ source: "instagram", medium: "influencer", ids: ["priya"] })).toBe("Influencers");
+    const viaCreator = { first: { ts: 1, utm_source: "instagram", utm_medium: "influencer", utm_campaign: "priya", referrer: "https://instagram.com/" } };
+    expect(leadSourceFor(viaCreator, "Google", "Website")).toBe("Social Media");
+  });
+
   test("only Meta's own sources count as Meta Ads", () => {
     expect(channelOf({ source: "digital", medium: "cpc" })).toBe("Other ads");
     expect(channelOf({ source: "ig", medium: "paid" })).toBe("Meta Ads");

@@ -383,6 +383,12 @@ function VisitPicker({ answers, onChange }: { answers: Answers; onChange: (patch
   );
 }
 
+// A referral code from the link, if it looks like one: letters and digits only.
+function linkCode(v: string | null): string | undefined {
+  const code = (v ?? "").trim().toUpperCase();
+  return /^[A-Z0-9]{2,30}$/.test(code) ? code : undefined;
+}
+
 export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
   const params = useSearchParams();
   const startProperty = getProperty(params.get("property") ?? "")?.slug;
@@ -412,6 +418,8 @@ export function FindMyHome({ thankYou = false }: { thankYou?: boolean }) {
     moveIn: params.get("movein") ?? undefined,
     room: startRoom === "twin" || startRoom === "private" || startRoom === "studio" ? startRoom : undefined,
     visitType: "Physical",
+    // A creator's link (ff21.in/c/<name>) fills in their code.
+    referralCode: linkCode(params.get("code")),
   }));
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "done" | "error">(thankYou ? "done" : "idle");
