@@ -7,7 +7,7 @@ import landing from "../../src/content/wix/landing.json";
 import newAreas from "../../src/content/seo/new-area-pages.json";
 import faqData from "../../src/content/seo/faqs.json";
 import december from "../../src/content/blog/december-2026.json";
-import { prices } from "../../src/lib/site";
+import { prices, site } from "../../src/lib/site";
 
 // @smoke tests are read-only and also run against the live site after every
 // production deploy and every morning (.github/workflows/production-check.yml).
@@ -357,7 +357,8 @@ test("new area pages load with their answer, table and true rents @smoke", async
     const main = html.match(/<main[\s\S]*<\/main>/)![0];
     expect(main.indexOf("managed coliving"), `${path} answer`).toBeGreaterThan(-1);
     expect(main, path).toMatch(/<caption>FF21 (KDH|SJR|BGM) at a glance<\/caption>/);
-    expect(main, path).not.toMatch(/\{rent|sky deck|not located within Kasavanahalli/);
+    expect(main, path).not.toMatch(/\{rent|\{whatsapp|sky deck|not located within Kasavanahalli/);
+    for (const m of html.matchAll(/WhatsApp (\+91 [\d ]+\d)/g)) expect(m[1], `${path} WhatsApp number`).toBe(site.whatsappDisplay);
     for (const m of main.matchAll(/₹([\d,]+)/g)) expect(rents.has(Number(m[1].replace(/,/g, ""))), `${path} ${m[0]}`).toBe(true);
     expect(html, path).toContain(`"@id":"https://www.ff21.in${path}#webpage"`);
     for (const [where, text] of [["home page", linked], ["office parks page", parks], ["llms.txt", llms]]) expect(text, `${path} in ${where}`).toContain(path);
