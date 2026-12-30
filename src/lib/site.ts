@@ -9,8 +9,10 @@ export const site = {
   // Calls go to the office line; WhatsApp is a separate number.
   phone: "+918031338880",
   phoneDisplay: "+91 80313 38880",
-  whatsappDisplay: "+91 93531 62534",
-  whatsapp: "919353162534",
+  // For now (30 Dec 2026): the usual number, +91 93531 62534, has a fault in
+  // its bot flow. Put it back here once that is fixed.
+  whatsappDisplay: "+91 86181 09589",
+  whatsapp: "918618109589",
   instagram: "https://www.instagram.com/ff21_in/",
   facebook: "https://www.facebook.com/FF21INDIA",
   linkedin: "https://www.linkedin.com/company/sherwood-longstay-pvt-ltd/",

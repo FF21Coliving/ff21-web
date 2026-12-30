@@ -6,7 +6,7 @@ import metaData from "@/content/wix/meta.json";
 import areaSeoData from "@/content/seo/area-pages.json";
 import newAreaData from "@/content/seo/new-area-pages.json";
 import december2026 from "@/content/blog/december-2026.json";
-import { fillHomeRents } from "./faqs";
+import { fillFacts } from "./faqs";
 import { homesNear, places, properties, rentAt, rentShown, roomKinds, type Property } from "./properties";
 import { inr, rent } from "./site";
 
@@ -177,7 +177,7 @@ export const duplicatePages = new Set(["/pg-in-kundanhalli-bangalore", "/pgs-nea
 // FF21's own facts, the page follows FF21's: no pods at KDH, no plain twin
 // rooms at SJR, SJR's lounges and rooftops (not a game room or sky deck), and
 // SJR close to Kasavanahalli, where its Google Maps pin is.
-const newAreaPages = (JSON.parse(fillHomeRents(JSON.stringify(newAreaData))) as Omit<Landing, "url" | "title">[]).map((l): Landing => ({ ...l, url: l.path, title: areaSeoData[l.path as keyof typeof areaSeoData].title }));
+const newAreaPages = (JSON.parse(fillFacts(JSON.stringify(newAreaData))) as Omit<Landing, "url" | "title">[]).map((l): Landing => ({ ...l, url: l.path, title: areaSeoData[l.path as keyof typeof areaSeoData].title }));
 export const landingPages = (landingData as unknown as Landing[])
   .filter((l) => !itpPages.has(l.path) && !duplicatePages.has(l.path))
   .map((l) => ({ ...l, blocks: withFixes(withoutItp(l.blocks), pageHome[l.path] ?? "") }))
@@ -488,7 +488,7 @@ export function seoOf(l: Landing): { title: string; description: string | null; 
   const lead = homes[0];
   const fill = (s: string) => {
     const rent = s.includes("{home}") && lead ? rentAt(lead) : inr(Math.min(...homes.map((p) => p.from)));
-    return fillHomeRents(s)
+    return fillFacts(s)
       .replaceAll("{home}", `FF21 ${lead?.code ?? ""}`)
       .replaceAll("{area}", lead?.area ?? "")
       .replaceAll("{rent}", rent)
